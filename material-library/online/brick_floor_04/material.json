@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:brick_floor_04",
+  "name": "Brick Floor 04",
+  "provider": "Poly Haven",
+  "color": "material-library/online/brick_floor_04/color.jpg",
+  "normal": "material-library/online/brick_floor_04/normal.jpg",
+  "roughness": "material-library/online/brick_floor_04/roughness.jpg",
+  "installedAt": "2026-11-26T17:52:00.975442"
+}

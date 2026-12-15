@@ -1,0 +1,2313 @@
+{
+  "id": "39e09da0-5336-5614-b92b-ce4ef3cc85bb",
+  "name": "Wellness and Cultivation Retreat \u2014 Premium (Concept)",
+  "units": "meters",
+  "walls": [
+    {
+      "id": "d2b92897-cd05-5d99-bebe-8157cac0ceac",
+      "start": {
+        "x": 9.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 16.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "4275afb9-0de5-58a7-9737-d569ac09134c",
+      "start": {
+        "x": 16.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 1.4
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "6a3f4986-56f9-51a5-9091-9a027136742c",
+      "start": {
+        "x": 17.0,
+        "y": 1.4
+      },
+      "end": {
+        "x": 17.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "cf2dce3f-4cd5-56f4-a162-0f024af3a3f4",
+      "start": {
+        "x": 17.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 8.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "d4f036b0-c6b0-5083-bcf1-4c15cf83696c",
+      "start": {
+        "x": 17.0,
+        "y": 8.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 8.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "eeb67e07-2866-5cf0-b928-cc3f8601f722",
+      "start": {
+        "x": 8.0,
+        "y": 8.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 6.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "3c606a4e-9454-5060-b9d2-73b2654a0415",
+      "start": {
+        "x": 8.0,
+        "y": 6.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 1.4
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "41ec3a86-d580-52f8-a40e-47d9ca08f02f",
+      "start": {
+        "x": 8.0,
+        "y": 1.4
+      },
+      "end": {
+        "x": 9.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "cd02ecdc-9275-559c-9b76-f106499af988",
+      "start": {
+        "x": 8.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 1.4
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "471035d7-5a91-56f1-a9ae-2332495b084c",
+      "start": {
+        "x": 8.0,
+        "y": 6.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 6.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "57df57ee-1fbb-57ea-b7a4-e3268dc6fcc1",
+      "start": {
+        "x": 0.0,
+        "y": 6.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "dbeefeca-192a-5cd7-8dee-021970e64b20",
+      "start": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "f9aff055-22ba-5fc2-9e62-74528daed4cd",
+      "start": {
+        "x": 8.0,
+        "y": 8.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 12.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "f13e22f6-35cb-5b63-bad0-fe0ff06a0789",
+      "start": {
+        "x": 8.0,
+        "y": 12.5
+      },
+      "end": {
+        "x": 0.0,
+        "y": 12.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "18ce4577-15ef-52df-aee5-3514aa35b17f",
+      "start": {
+        "x": 0.0,
+        "y": 12.5
+      },
+      "end": {
+        "x": 0.0,
+        "y": 6.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "9c9bb015-0ff6-5087-b561-e5ecd3f882d4",
+      "start": {
+        "x": 8.0,
+        "y": 12.5
+      },
+      "end": {
+        "x": 8.0,
+        "y": 17.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "670c040c-9475-5fd6-b4ba-091d28bd1cad",
+      "start": {
+        "x": 8.0,
+        "y": 17.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 18.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "d70f1d5b-57d9-566d-811f-31fea26f5de4",
+      "start": {
+        "x": 8.0,
+        "y": 18.5
+      },
+      "end": {
+        "x": 0.0,
+        "y": 18.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "e893c862-81e6-5678-926e-cf52bdcf01a1",
+      "start": {
+        "x": 0.0,
+        "y": 18.5
+      },
+      "end": {
+        "x": 0.0,
+        "y": 12.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "b743434d-8e0a-54a1-8484-3b5348ab9cc0",
+      "start": {
+        "x": 8.0,
+        "y": 18.5
+      },
+      "end": {
+        "x": 8.0,
+        "y": 25.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "56eae271-c1d8-5a81-ae92-e6a6f50f8d80",
+      "start": {
+        "x": 8.0,
+        "y": 25.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 25.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "058c13ae-15e4-530c-a37e-d35731d8cf0c",
+      "start": {
+        "x": 0.0,
+        "y": 25.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 18.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "15840d11-b0d4-5bca-96ab-3d5ea23ee2a8",
+      "start": {
+        "x": 17.0,
+        "y": 17.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 19.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "6776e35c-04f2-579c-a426-f3d70ae4fee9",
+      "start": {
+        "x": 17.0,
+        "y": 19.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 25.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "a14596c5-df01-5f7d-91f7-fc2a687c3b75",
+      "start": {
+        "x": 17.0,
+        "y": 25.0
+      },
+      "end": {
+        "x": 8.0,
+        "y": 25.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "1c8887b1-a894-5412-af38-c1cb383fbcd5",
+      "start": {
+        "x": 8.0,
+        "y": 17.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 17.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "08f581a5-c69a-5e4e-8c68-260c890b904a",
+      "start": {
+        "x": 25.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 25.0,
+        "y": 7.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "c6ec152d-b54d-52fd-9cab-c059df050e88",
+      "start": {
+        "x": 25.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "c5ebe6a0-c0d3-58ee-bddc-b9231ef2689f",
+      "start": {
+        "x": 17.0,
+        "y": 1.4
+      },
+      "end": {
+        "x": 17.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "c801c864-4a41-566d-9d13-5cf8ccba96ce",
+      "start": {
+        "x": 17.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 25.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "a66672e8-1183-5365-8f92-9d4a4e54f5ba",
+      "start": {
+        "x": 25.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 25.0,
+        "y": 13.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "88d8aee6-cafb-5dc2-add2-4b8a8713b892",
+      "start": {
+        "x": 25.0,
+        "y": 13.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 13.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "19a61bfc-3ea2-512f-a7dc-335456884f2d",
+      "start": {
+        "x": 17.0,
+        "y": 13.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 8.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "619b3739-98e5-50ac-ae55-67121dec12c1",
+      "start": {
+        "x": 25.0,
+        "y": 13.0
+      },
+      "end": {
+        "x": 25.0,
+        "y": 19.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "e0a1fcf7-cd38-5eac-84a3-dd3ffd8fd898",
+      "start": {
+        "x": 25.0,
+        "y": 19.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 19.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "fae0af52-7112-5c7b-ae1b-17fecddad13f",
+      "start": {
+        "x": 17.0,
+        "y": 17.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 13.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "8a0f4130-d31c-5f99-a2e1-904bb7955d39",
+      "start": {
+        "x": 25.0,
+        "y": 19.0
+      },
+      "end": {
+        "x": 25.0,
+        "y": 25.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "fc879b9a-9a8b-563d-ba8c-f561e8e0c11d",
+      "start": {
+        "x": 25.0,
+        "y": 25.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 25.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    }
+  ],
+  "openings": [
+    {
+      "id": "ed2c62ef-b26e-5738-b9bc-888b5d54083f",
+      "wallId": "6a3f4986-56f9-51a5-9091-9a027136742c",
+      "type": "door",
+      "offset": 1.975,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "37b48250-ca71-50e0-852d-75f67f0bd8c8",
+      "wallId": "3c606a4e-9454-5060-b9d2-73b2654a0415",
+      "type": "door",
+      "offset": 1.775,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "aad2e1e7-c69c-5d8e-ac39-9165e859f330",
+      "wallId": "eeb67e07-2866-5cf0-b928-cc3f8601f722",
+      "type": "door",
+      "offset": 1.0,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "32d640f6-96dd-5645-a0a9-91b5b9cf487f",
+      "wallId": "670c040c-9475-5fd6-b4ba-091d28bd1cad",
+      "type": "door",
+      "offset": 0.75,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "178c99f9-2c7e-594d-b7e2-4f1d99c76541",
+      "wallId": "b743434d-8e0a-54a1-8484-3b5348ab9cc0",
+      "type": "door",
+      "offset": 2.725,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "0cf4bba9-6ea4-5270-ae18-cb8d1c83f1fe",
+      "wallId": "c6ec152d-b54d-52fd-9cab-c059df050e88",
+      "type": "door",
+      "offset": 3.175,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "7cccaea7-82c6-5233-a228-6da2aaf91788",
+      "wallId": "15840d11-b0d4-5bca-96ab-3d5ea23ee2a8",
+      "type": "door",
+      "offset": 1.0,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "8cd4a2d0-fbf4-5d0c-9451-03bda0fc9b45",
+      "wallId": "6776e35c-04f2-579c-a426-f3d70ae4fee9",
+      "type": "door",
+      "offset": 2.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "525267b5-19b3-5cba-84b5-ef7bd522cf20",
+      "wallId": "f13e22f6-35cb-5b63-bad0-fe0ff06a0789",
+      "type": "door",
+      "offset": 3.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "a3801bfa-ebd3-542e-966b-941246185876",
+      "wallId": "d2b92897-cd05-5d99-bebe-8157cac0ceac",
+      "type": "door",
+      "offset": 2.5,
+      "width": 2.0,
+      "height": 2.7,
+      "sillHeight": 0
+    },
+    {
+      "id": "5aa21d9f-0498-5790-8fcc-5127703c52b2",
+      "wallId": "d4f036b0-c6b0-5083-bcf1-4c15cf83696c",
+      "type": "window",
+      "offset": 3.7,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "e0a8c87e-e05b-5ce9-bb0f-19a71fe0c4f1",
+      "wallId": "dbeefeca-192a-5cd7-8dee-021970e64b20",
+      "type": "window",
+      "offset": 2.85,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "a8b82bb5-80c7-53bd-a9ef-8afcf05464ba",
+      "wallId": "18ce4577-15ef-52df-aee5-3514aa35b17f",
+      "type": "window",
+      "offset": 2.1,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "2401f02b-0643-58d7-be70-b6cdcd4952ac",
+      "wallId": "e893c862-81e6-5678-926e-cf52bdcf01a1",
+      "type": "window",
+      "offset": 1.85,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "fd95e837-05de-54ad-86e9-688bb0449929",
+      "wallId": "56eae271-c1d8-5a81-ae92-e6a6f50f8d80",
+      "type": "window",
+      "offset": 3.2,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "51c0f6fa-6d26-5ed3-a7d3-67f3e8b84073",
+      "wallId": "a14596c5-df01-5f7d-91f7-fc2a687c3b75",
+      "type": "window",
+      "offset": 4.5,
+      "width": 5.2,
+      "height": 2.3,
+      "sillHeight": 0.18
+    },
+    {
+      "id": "cedbfab5-9a66-5b83-9a22-81cce6c83cf1",
+      "wallId": "c801c864-4a41-566d-9d13-5cf8ccba96ce",
+      "type": "window",
+      "offset": 3.2,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "3d7dc5c6-e756-535b-8f9c-584217c2e9a8",
+      "wallId": "a66672e8-1183-5365-8f92-9d4a4e54f5ba",
+      "type": "window",
+      "offset": 1.85,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "7e946d4f-abc2-5e47-a681-acbfd49ee18d",
+      "wallId": "619b3739-98e5-50ac-ae55-67121dec12c1",
+      "type": "window",
+      "offset": 1.85,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    }
+  ],
+  "spaces": [
+    {
+      "id": "7276abda-df11-5c75-ae1a-93aff7d10bd0",
+      "name": "Reception \u00b7 Quiet Lobby",
+      "kind": "interior",
+      "techuvoRole": "foyer",
+      "boundary": [
+        {
+          "x": 9.0,
+          "y": 0.0
+        },
+        {
+          "x": 16.0,
+          "y": 0.0
+        },
+        {
+          "x": 17.0,
+          "y": 1.4
+        },
+        {
+          "x": 17.0,
+          "y": 8.0
+        },
+        {
+          "x": 8.0,
+          "y": 8.0
+        },
+        {
+          "x": 8.0,
+          "y": 1.4
+        }
+      ],
+      "floor": {
+        "materialId": "stone-travertine",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "0801a909-3336-5230-bb28-273ee0aed11c",
+      "name": "Treatment Suite One",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": 8.0,
+          "y": 0.0
+        },
+        {
+          "x": 8.0,
+          "y": 6.0
+        },
+        {
+          "x": 0.0,
+          "y": 6.0
+        },
+        {
+          "x": 0.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "dd208c67-7184-546b-b81d-5cb10a0961ca",
+      "name": "Treatment Suite Two",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": 8.0,
+          "y": 6.0
+        },
+        {
+          "x": 8.0,
+          "y": 12.5
+        },
+        {
+          "x": 0.0,
+          "y": 12.5
+        },
+        {
+          "x": 0.0,
+          "y": 6.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "bcfa0c75-7c40-5403-b64a-a1d271a7bdd8",
+      "name": "Therapy Suite Three",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": 8.0,
+          "y": 12.5
+        },
+        {
+          "x": 8.0,
+          "y": 18.5
+        },
+        {
+          "x": 0.0,
+          "y": 18.5
+        },
+        {
+          "x": 0.0,
+          "y": 12.5
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "4abc6fb2-c0cc-5b0e-b47a-40b21ffef0d5",
+      "name": "Spa Bath & Changing",
+      "kind": "interior",
+      "techuvoRole": "bath",
+      "boundary": [
+        {
+          "x": 8.0,
+          "y": 18.5
+        },
+        {
+          "x": 8.0,
+          "y": 25.0
+        },
+        {
+          "x": 0.0,
+          "y": 25.0
+        },
+        {
+          "x": 0.0,
+          "y": 18.5
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "21dcd89f-ddd0-56de-9da7-5604491e5218",
+      "name": "Retail \u00b7 Tea Lounge",
+      "kind": "interior",
+      "techuvoRole": "living",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 17.0
+        },
+        {
+          "x": 17.0,
+          "y": 25.0
+        },
+        {
+          "x": 8.0,
+          "y": 25.0
+        },
+        {
+          "x": 8.0,
+          "y": 17.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "854359af-2b42-550b-b50d-be2854b7fe6b",
+      "name": "Cloistered Garden",
+      "kind": "garden",
+      "techuvoRole": "garden",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 8.0
+        },
+        {
+          "x": 17.0,
+          "y": 17.0
+        },
+        {
+          "x": 8.0,
+          "y": 17.0
+        },
+        {
+          "x": 8.0,
+          "y": 8.0
+        }
+      ],
+      "floor": {
+        "materialId": "outdoor-pavers",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "6a70e853-798b-58f9-824d-a839ad603bd1",
+      "name": "Specialty Crop Conservatory",
+      "kind": "interior",
+      "techuvoRole": "crop",
+      "boundary": [
+        {
+          "x": 25.0,
+          "y": 0.0
+        },
+        {
+          "x": 25.0,
+          "y": 7.0
+        },
+        {
+          "x": 17.0,
+          "y": 7.0
+        },
+        {
+          "x": 17.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "9e0550e0-92e4-5b89-b357-a3e2df6485d0",
+      "name": "Treatment Suite Four",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": 25.0,
+          "y": 7.0
+        },
+        {
+          "x": 25.0,
+          "y": 13.0
+        },
+        {
+          "x": 17.0,
+          "y": 13.0
+        },
+        {
+          "x": 17.0,
+          "y": 7.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "0ac9aa08-64f1-5276-bf2b-4044b05782a2",
+      "name": "Treatment Suite Five",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": 25.0,
+          "y": 13.0
+        },
+        {
+          "x": 25.0,
+          "y": 19.0
+        },
+        {
+          "x": 17.0,
+          "y": 19.0
+        },
+        {
+          "x": 17.0,
+          "y": 13.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "b86c2a61-1c79-5ec1-ae2c-9e4d9613a8bd",
+      "name": "Mechanical \u00b7 Laundry",
+      "kind": "interior",
+      "techuvoRole": "mechanical",
+      "boundary": [
+        {
+          "x": 25.0,
+          "y": 19.0
+        },
+        {
+          "x": 25.0,
+          "y": 25.0
+        },
+        {
+          "x": 17.0,
+          "y": 25.0
+        },
+        {
+          "x": 17.0,
+          "y": 19.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    }
+  ],
+  "sceneObjects": [
+    {
+      "id": "3aae8f16-acb1-55db-9afb-c83647b482f8",
+      "assetId": "modern-sofa",
+      "position": {
+        "x": 12.5,
+        "y": 21.0
+      },
+      "rotation": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": "d77a0a99-4179-5978-8127-1990d4f66204",
+      "assetId": "dining-table",
+      "position": {
+        "x": 15.0,
+        "y": 21.0
+      },
+      "rotation": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": "e6ff6763-ead7-536f-a93c-23ca82aeb950",
+      "assetId": "kitchen-island",
+      "position": {
+        "x": 12.5,
+        "y": 23.5
+      },
+      "rotation": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": "43dffb6a-d91e-576a-9b08-538d96c30d32",
+      "assetId": "queen-bed",
+      "position": {
+        "x": 4.0,
+        "y": 3.0
+      },
+      "rotation": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  ],
+  "levels": [
+    {
+      "id": "85c7f20f-2fdb-524b-a549-b48e80b21a2c",
+      "name": "Ground Floor",
+      "index": 0,
+      "elevation": 0,
+      "height": 3.6,
+      "walls": [
+        {
+          "id": "d2b92897-cd05-5d99-bebe-8157cac0ceac",
+          "start": {
+            "x": 9.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 16.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "4275afb9-0de5-58a7-9737-d569ac09134c",
+          "start": {
+            "x": 16.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 1.4
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "6a3f4986-56f9-51a5-9091-9a027136742c",
+          "start": {
+            "x": 17.0,
+            "y": 1.4
+          },
+          "end": {
+            "x": 17.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "cf2dce3f-4cd5-56f4-a162-0f024af3a3f4",
+          "start": {
+            "x": 17.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 8.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "d4f036b0-c6b0-5083-bcf1-4c15cf83696c",
+          "start": {
+            "x": 17.0,
+            "y": 8.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 8.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "eeb67e07-2866-5cf0-b928-cc3f8601f722",
+          "start": {
+            "x": 8.0,
+            "y": 8.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 6.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "3c606a4e-9454-5060-b9d2-73b2654a0415",
+          "start": {
+            "x": 8.0,
+            "y": 6.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 1.4
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "41ec3a86-d580-52f8-a40e-47d9ca08f02f",
+          "start": {
+            "x": 8.0,
+            "y": 1.4
+          },
+          "end": {
+            "x": 9.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "cd02ecdc-9275-559c-9b76-f106499af988",
+          "start": {
+            "x": 8.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 1.4
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "471035d7-5a91-56f1-a9ae-2332495b084c",
+          "start": {
+            "x": 8.0,
+            "y": 6.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 6.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "57df57ee-1fbb-57ea-b7a4-e3268dc6fcc1",
+          "start": {
+            "x": 0.0,
+            "y": 6.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "dbeefeca-192a-5cd7-8dee-021970e64b20",
+          "start": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "f9aff055-22ba-5fc2-9e62-74528daed4cd",
+          "start": {
+            "x": 8.0,
+            "y": 8.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 12.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "f13e22f6-35cb-5b63-bad0-fe0ff06a0789",
+          "start": {
+            "x": 8.0,
+            "y": 12.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 12.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "18ce4577-15ef-52df-aee5-3514aa35b17f",
+          "start": {
+            "x": 0.0,
+            "y": 12.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 6.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "9c9bb015-0ff6-5087-b561-e5ecd3f882d4",
+          "start": {
+            "x": 8.0,
+            "y": 12.5
+          },
+          "end": {
+            "x": 8.0,
+            "y": 17.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "670c040c-9475-5fd6-b4ba-091d28bd1cad",
+          "start": {
+            "x": 8.0,
+            "y": 17.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 18.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "d70f1d5b-57d9-566d-811f-31fea26f5de4",
+          "start": {
+            "x": 8.0,
+            "y": 18.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 18.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "e893c862-81e6-5678-926e-cf52bdcf01a1",
+          "start": {
+            "x": 0.0,
+            "y": 18.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 12.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "b743434d-8e0a-54a1-8484-3b5348ab9cc0",
+          "start": {
+            "x": 8.0,
+            "y": 18.5
+          },
+          "end": {
+            "x": 8.0,
+            "y": 25.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "56eae271-c1d8-5a81-ae92-e6a6f50f8d80",
+          "start": {
+            "x": 8.0,
+            "y": 25.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 25.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "058c13ae-15e4-530c-a37e-d35731d8cf0c",
+          "start": {
+            "x": 0.0,
+            "y": 25.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 18.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "15840d11-b0d4-5bca-96ab-3d5ea23ee2a8",
+          "start": {
+            "x": 17.0,
+            "y": 17.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 19.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "6776e35c-04f2-579c-a426-f3d70ae4fee9",
+          "start": {
+            "x": 17.0,
+            "y": 19.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 25.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "a14596c5-df01-5f7d-91f7-fc2a687c3b75",
+          "start": {
+            "x": 17.0,
+            "y": 25.0
+          },
+          "end": {
+            "x": 8.0,
+            "y": 25.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "1c8887b1-a894-5412-af38-c1cb383fbcd5",
+          "start": {
+            "x": 8.0,
+            "y": 17.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 17.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "08f581a5-c69a-5e4e-8c68-260c890b904a",
+          "start": {
+            "x": 25.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 25.0,
+            "y": 7.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "c6ec152d-b54d-52fd-9cab-c059df050e88",
+          "start": {
+            "x": 25.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "c5ebe6a0-c0d3-58ee-bddc-b9231ef2689f",
+          "start": {
+            "x": 17.0,
+            "y": 1.4
+          },
+          "end": {
+            "x": 17.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "c801c864-4a41-566d-9d13-5cf8ccba96ce",
+          "start": {
+            "x": 17.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 25.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "a66672e8-1183-5365-8f92-9d4a4e54f5ba",
+          "start": {
+            "x": 25.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 25.0,
+            "y": 13.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "88d8aee6-cafb-5dc2-add2-4b8a8713b892",
+          "start": {
+            "x": 25.0,
+            "y": 13.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 13.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "19a61bfc-3ea2-512f-a7dc-335456884f2d",
+          "start": {
+            "x": 17.0,
+            "y": 13.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 8.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "619b3739-98e5-50ac-ae55-67121dec12c1",
+          "start": {
+            "x": 25.0,
+            "y": 13.0
+          },
+          "end": {
+            "x": 25.0,
+            "y": 19.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "e0a1fcf7-cd38-5eac-84a3-dd3ffd8fd898",
+          "start": {
+            "x": 25.0,
+            "y": 19.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 19.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "fae0af52-7112-5c7b-ae1b-17fecddad13f",
+          "start": {
+            "x": 17.0,
+            "y": 17.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 13.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "8a0f4130-d31c-5f99-a2e1-904bb7955d39",
+          "start": {
+            "x": 25.0,
+            "y": 19.0
+          },
+          "end": {
+            "x": 25.0,
+            "y": 25.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "fc879b9a-9a8b-563d-ba8c-f561e8e0c11d",
+          "start": {
+            "x": 25.0,
+            "y": 25.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 25.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        }
+      ],
+      "openings": [
+        {
+          "id": "ed2c62ef-b26e-5738-b9bc-888b5d54083f",
+          "wallId": "6a3f4986-56f9-51a5-9091-9a027136742c",
+          "type": "door",
+          "offset": 1.975,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "37b48250-ca71-50e0-852d-75f67f0bd8c8",
+          "wallId": "3c606a4e-9454-5060-b9d2-73b2654a0415",
+          "type": "door",
+          "offset": 1.775,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "aad2e1e7-c69c-5d8e-ac39-9165e859f330",
+          "wallId": "eeb67e07-2866-5cf0-b928-cc3f8601f722",
+          "type": "door",
+          "offset": 1.0,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "32d640f6-96dd-5645-a0a9-91b5b9cf487f",
+          "wallId": "670c040c-9475-5fd6-b4ba-091d28bd1cad",
+          "type": "door",
+          "offset": 0.75,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "178c99f9-2c7e-594d-b7e2-4f1d99c76541",
+          "wallId": "b743434d-8e0a-54a1-8484-3b5348ab9cc0",
+          "type": "door",
+          "offset": 2.725,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "0cf4bba9-6ea4-5270-ae18-cb8d1c83f1fe",
+          "wallId": "c6ec152d-b54d-52fd-9cab-c059df050e88",
+          "type": "door",
+          "offset": 3.175,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "7cccaea7-82c6-5233-a228-6da2aaf91788",
+          "wallId": "15840d11-b0d4-5bca-96ab-3d5ea23ee2a8",
+          "type": "door",
+          "offset": 1.0,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "8cd4a2d0-fbf4-5d0c-9451-03bda0fc9b45",
+          "wallId": "6776e35c-04f2-579c-a426-f3d70ae4fee9",
+          "type": "door",
+          "offset": 2.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "525267b5-19b3-5cba-84b5-ef7bd522cf20",
+          "wallId": "f13e22f6-35cb-5b63-bad0-fe0ff06a0789",
+          "type": "door",
+          "offset": 3.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "a3801bfa-ebd3-542e-966b-941246185876",
+          "wallId": "d2b92897-cd05-5d99-bebe-8157cac0ceac",
+          "type": "door",
+          "offset": 2.5,
+          "width": 2.0,
+          "height": 2.7,
+          "sillHeight": 0
+        },
+        {
+          "id": "5aa21d9f-0498-5790-8fcc-5127703c52b2",
+          "wallId": "d4f036b0-c6b0-5083-bcf1-4c15cf83696c",
+          "type": "window",
+          "offset": 3.7,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "e0a8c87e-e05b-5ce9-bb0f-19a71fe0c4f1",
+          "wallId": "dbeefeca-192a-5cd7-8dee-021970e64b20",
+          "type": "window",
+          "offset": 2.85,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "a8b82bb5-80c7-53bd-a9ef-8afcf05464ba",
+          "wallId": "18ce4577-15ef-52df-aee5-3514aa35b17f",
+          "type": "window",
+          "offset": 2.1,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "2401f02b-0643-58d7-be70-b6cdcd4952ac",
+          "wallId": "e893c862-81e6-5678-926e-cf52bdcf01a1",
+          "type": "window",
+          "offset": 1.85,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "fd95e837-05de-54ad-86e9-688bb0449929",
+          "wallId": "56eae271-c1d8-5a81-ae92-e6a6f50f8d80",
+          "type": "window",
+          "offset": 3.2,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "51c0f6fa-6d26-5ed3-a7d3-67f3e8b84073",
+          "wallId": "a14596c5-df01-5f7d-91f7-fc2a687c3b75",
+          "type": "window",
+          "offset": 4.5,
+          "width": 5.2,
+          "height": 2.3,
+          "sillHeight": 0.18
+        },
+        {
+          "id": "cedbfab5-9a66-5b83-9a22-81cce6c83cf1",
+          "wallId": "c801c864-4a41-566d-9d13-5cf8ccba96ce",
+          "type": "window",
+          "offset": 3.2,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "3d7dc5c6-e756-535b-8f9c-584217c2e9a8",
+          "wallId": "a66672e8-1183-5365-8f92-9d4a4e54f5ba",
+          "type": "window",
+          "offset": 1.85,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "7e946d4f-abc2-5e47-a681-acbfd49ee18d",
+          "wallId": "619b3739-98e5-50ac-ae55-67121dec12c1",
+          "type": "window",
+          "offset": 1.85,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        }
+      ],
+      "sceneObjects": [
+        {
+          "id": "3aae8f16-acb1-55db-9afb-c83647b482f8",
+          "assetId": "modern-sofa",
+          "position": {
+            "x": 12.5,
+            "y": 21.0
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "d77a0a99-4179-5978-8127-1990d4f66204",
+          "assetId": "dining-table",
+          "position": {
+            "x": 15.0,
+            "y": 21.0
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "e6ff6763-ead7-536f-a93c-23ca82aeb950",
+          "assetId": "kitchen-island",
+          "position": {
+            "x": 12.5,
+            "y": 23.5
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "43dffb6a-d91e-576a-9b08-538d96c30d32",
+          "assetId": "queen-bed",
+          "position": {
+            "x": 4.0,
+            "y": 3.0
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      ],
+      "spaces": [
+        {
+          "id": "7276abda-df11-5c75-ae1a-93aff7d10bd0",
+          "name": "Reception \u00b7 Quiet Lobby",
+          "kind": "interior",
+          "techuvoRole": "foyer",
+          "boundary": [
+            {
+              "x": 9.0,
+              "y": 0.0
+            },
+            {
+              "x": 16.0,
+              "y": 0.0
+            },
+            {
+              "x": 17.0,
+              "y": 1.4
+            },
+            {
+              "x": 17.0,
+              "y": 8.0
+            },
+            {
+              "x": 8.0,
+              "y": 8.0
+            },
+            {
+              "x": 8.0,
+              "y": 1.4
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "0801a909-3336-5230-bb28-273ee0aed11c",
+          "name": "Treatment Suite One",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 8.0,
+              "y": 0.0
+            },
+            {
+              "x": 8.0,
+              "y": 6.0
+            },
+            {
+              "x": 0.0,
+              "y": 6.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "dd208c67-7184-546b-b81d-5cb10a0961ca",
+          "name": "Treatment Suite Two",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 8.0,
+              "y": 6.0
+            },
+            {
+              "x": 8.0,
+              "y": 12.5
+            },
+            {
+              "x": 0.0,
+              "y": 12.5
+            },
+            {
+              "x": 0.0,
+              "y": 6.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "bcfa0c75-7c40-5403-b64a-a1d271a7bdd8",
+          "name": "Therapy Suite Three",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 8.0,
+              "y": 12.5
+            },
+            {
+              "x": 8.0,
+              "y": 18.5
+            },
+            {
+              "x": 0.0,
+              "y": 18.5
+            },
+            {
+              "x": 0.0,
+              "y": 12.5
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "4abc6fb2-c0cc-5b0e-b47a-40b21ffef0d5",
+          "name": "Spa Bath & Changing",
+          "kind": "interior",
+          "techuvoRole": "bath",
+          "boundary": [
+            {
+              "x": 8.0,
+              "y": 18.5
+            },
+            {
+              "x": 8.0,
+              "y": 25.0
+            },
+            {
+              "x": 0.0,
+              "y": 25.0
+            },
+            {
+              "x": 0.0,
+              "y": 18.5
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "21dcd89f-ddd0-56de-9da7-5604491e5218",
+          "name": "Retail \u00b7 Tea Lounge",
+          "kind": "interior",
+          "techuvoRole": "living",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 17.0
+            },
+            {
+              "x": 17.0,
+              "y": 25.0
+            },
+            {
+              "x": 8.0,
+              "y": 25.0
+            },
+            {
+              "x": 8.0,
+              "y": 17.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "854359af-2b42-550b-b50d-be2854b7fe6b",
+          "name": "Cloistered Garden",
+          "kind": "garden",
+          "techuvoRole": "garden",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 8.0
+            },
+            {
+              "x": 17.0,
+              "y": 17.0
+            },
+            {
+              "x": 8.0,
+              "y": 17.0
+            },
+            {
+              "x": 8.0,
+              "y": 8.0
+            }
+          ],
+          "floor": {
+            "materialId": "outdoor-pavers",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "6a70e853-798b-58f9-824d-a839ad603bd1",
+          "name": "Specialty Crop Conservatory",
+          "kind": "interior",
+          "techuvoRole": "crop",
+          "boundary": [
+            {
+              "x": 25.0,
+              "y": 0.0
+            },
+            {
+              "x": 25.0,
+              "y": 7.0
+            },
+            {
+              "x": 17.0,
+              "y": 7.0
+            },
+            {
+              "x": 17.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "9e0550e0-92e4-5b89-b357-a3e2df6485d0",
+          "name": "Treatment Suite Four",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 25.0,
+              "y": 7.0
+            },
+            {
+              "x": 25.0,
+              "y": 13.0
+            },
+            {
+              "x": 17.0,
+              "y": 13.0
+            },
+            {
+              "x": 17.0,
+              "y": 7.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "0ac9aa08-64f1-5276-bf2b-4044b05782a2",
+          "name": "Treatment Suite Five",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 25.0,
+              "y": 13.0
+            },
+            {
+              "x": 25.0,
+              "y": 19.0
+            },
+            {
+              "x": 17.0,
+              "y": 19.0
+            },
+            {
+              "x": 17.0,
+              "y": 13.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "b86c2a61-1c79-5ec1-ae2c-9e4d9613a8bd",
+          "name": "Mechanical \u00b7 Laundry",
+          "kind": "interior",
+          "techuvoRole": "mechanical",
+          "boundary": [
+            {
+              "x": 25.0,
+              "y": 19.0
+            },
+            {
+              "x": 25.0,
+              "y": 25.0
+            },
+            {
+              "x": 17.0,
+              "y": 25.0
+            },
+            {
+              "x": 17.0,
+              "y": 19.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        }
+      ],
+      "staircases": []
+    }
+  ],
+  "activeLevelId": "85c7f20f-2fdb-524b-a549-b48e80b21a2c",
+  "createdAt": "2026-11-12T00:00:00Z",
+  "updatedAt": "2026-11-12T00:00:00Z",
+  "roof": {
+    "style": "hip",
+    "pitch": 22,
+    "overhang": 0.9,
+    "ridgeDirection": "auto",
+    "finish": "clay-terracotta"
+  },
+  "techuvoDesign": {
+    "masterId": "commercial_wellness",
+    "architecturalIdentity": "Botanical Court",
+    "massing": "Four-sided cloistered courtyard",
+    "finishConcept": "warm plaster / terracotta / hip roof",
+    "catalogVersion": 15,
+    "qualityStatus": "preliminary_concept_qa_required",
+    "programSource": "original_curated_master",
+    "tier": "premium",
+    "furnishingLevel": "staged",
+    "specialtyCropEnabled": true
+  }
+}

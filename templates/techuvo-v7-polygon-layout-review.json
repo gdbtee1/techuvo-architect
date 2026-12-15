@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "id": "res_split_wing_villa_basic",
+      "angledWallSegments": 12,
+      "levels": 1,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "greatRoomSqM": 76.0,
+      "grossConceptAreaSqM": 297.5,
+      "liveWalkthroughStatus": "NOT TESTED",
+      "roofAndBalconyStatus": "INCOMPLETE"
+    },
+    {
+      "id": "res_split_wing_villa_deluxe",
+      "angledWallSegments": 26,
+      "levels": 2,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "greatRoomSqM": 76.0,
+      "grossConceptAreaSqM": 595.0,
+      "liveWalkthroughStatus": "NOT TESTED",
+      "roofAndBalconyStatus": "INCOMPLETE"
+    },
+    {
+      "id": "res_split_wing_villa_premium",
+      "angledWallSegments": 29,
+      "levels": 2,
+      "bedrooms": 6,
+      "bathrooms": 3,
+      "greatRoomSqM": 76.0,
+      "grossConceptAreaSqM": 624.0,
+      "liveWalkthroughStatus": "NOT TESTED",
+      "roofAndBalconyStatus": "INCOMPLETE"
+    }
+  ],
+  "unverified": [
+    "browser walkthrough through all doorways and upper landing",
+    "Rapier stair/opening collider fit and headroom",
+    "real polygon roof junctions and balcony construction",
+    "full catalog spatial re-engineering and code review"
+  ]
+}

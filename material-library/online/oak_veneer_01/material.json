@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:oak_veneer_01",
+  "name": "Oak Veneer 01",
+  "provider": "Poly Haven",
+  "color": "material-library/online/oak_veneer_01/color.jpg",
+  "normal": "material-library/online/oak_veneer_01/normal.jpg",
+  "roughness": "material-library/online/oak_veneer_01/roughness.jpg",
+  "installedAt": "2026-11-14T18:37:12.856424"
+}

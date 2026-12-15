@@ -1,0 +1,30 @@
+{
+  "version": "80.2",
+  "screenshots": {},
+  "stepKeys": [
+    "getting-started.start-project",
+    "getting-started.find-views",
+    "getting-started.save-work",
+    "rooms-walls.select-wall",
+    "rooms-walls.connect-walls",
+    "rooms-walls.inspect-room",
+    "rooms-walls.check-layout",
+    "doors-windows.place-door",
+    "doors-windows.adjust-opening",
+    "doors-windows.place-window",
+    "stairs.choose-levels",
+    "stairs.place-stairs",
+    "stairs.check-stairwell",
+    "roof.open-roof",
+    "roof.review-overhang",
+    "porch-site.open-porch",
+    "porch-site.check-platform",
+    "porch-site.open-site",
+    "finishes.enter-finishes",
+    "finishes.apply-finish",
+    "finishes.walk-check",
+    "print.open-print",
+    "print.check-warnings",
+    "print.print-to-scale"
+  ]
+}

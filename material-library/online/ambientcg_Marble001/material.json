@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Marble001",
+  "name": "Marble 001",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Marble001/color.jpg",
+  "normal": "material-library/online/ambientcg_Marble001/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Marble001/roughness.jpg",
+  "installedAt": "2026-11-01T23:26:23.984903"
+}

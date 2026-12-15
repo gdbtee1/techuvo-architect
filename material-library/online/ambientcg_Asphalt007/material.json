@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Asphalt007",
+  "name": "Asphalt 007",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Asphalt007/color.jpg",
+  "normal": "material-library/online/ambientcg_Asphalt007/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Asphalt007/roughness.jpg",
+  "installedAt": "2026-11-26T15:48:47.256290"
+}

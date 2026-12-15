@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Wood049",
+  "name": "Wood 049",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Wood049/color.jpg",
+  "normal": "material-library/online/ambientcg_Wood049/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Wood049/roughness.jpg",
+  "installedAt": "2026-11-05T17:05:57.014610"
+}

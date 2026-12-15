@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:brick_pavement_03",
+  "name": "Brick Pavement 03",
+  "provider": "Poly Haven",
+  "color": "material-library/online/brick_pavement_03/color.jpg",
+  "normal": "material-library/online/brick_pavement_03/normal.jpg",
+  "roughness": "material-library/online/brick_pavement_03/roughness.jpg",
+  "installedAt": "2026-11-26T17:52:31.095387"
+}

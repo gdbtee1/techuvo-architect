@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:box_profile_metal_sheet",
+  "name": "Box Profile Metal Sheet",
+  "provider": "Poly Haven",
+  "color": "material-library/online/box_profile_metal_sheet/color.jpg",
+  "normal": "material-library/online/box_profile_metal_sheet/normal.jpg",
+  "roughness": "material-library/online/box_profile_metal_sheet/roughness.jpg",
+  "installedAt": "2026-11-04T20:17:29.031182"
+}

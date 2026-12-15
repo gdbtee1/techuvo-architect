@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 15,
+  "units": "meters",
+  "masterShells": [
+    {
+      "id": "res_modern_estate",
+      "name": "Modern Luxury Estate",
+      "category": "residential",
+      "massing": "U-courtyard",
+      "architecturalIdentity": "Montecito Courtyard",
+      "previewImage": "/templates/res_modern_estate-preview.svg",
+      "grossAreasByFloorSqM": [
+        689.0,
+        390.4
+      ],
+      "materials": {
+        "exterior": "plaster-white",
+        "accent": "oak-panel",
+        "roof": "metal-bronze"
+      }
+    },
+    {
+      "id": "res_split_wing_villa",
+      "name": "Contemporary Split-Wing Villa",
+      "category": "residential",
+      "massing": "Angled split-wing courtyard",
+      "architecturalIdentity": "Glass Horizon",
+      "previewImage": "/templates/res_split_wing_villa-preview.svg",
+      "grossAreasByFloorSqM": [
+        400.5,
+        190.9
+      ],
+      "materials": {
+        "exterior": "concrete",
+        "accent": "siding-charcoal",
+        "roof": "metal-black"
+      }
+    },
+    {
+      "id": "farm_modern_compound",
+      "name": "Modern Farmhouse Compound",
+      "category": "agricultural_residential",
+      "massing": "T-shape with glass breezeway",
+      "architecturalIdentity": "Heritage Breezeway",
+      "previewImage": "/templates/farm_modern_compound-preview.svg",
+      "grossAreasByFloorSqM": [
+        572.0,
+        205.4
+      ],
+      "materials": {
+        "exterior": "plaster-white",
+        "accent": "oak-panel",
+        "roof": "metal-black"
+      }
+    },
+    {
+      "id": "farm_barndominium",
+      "name": "Barndominium Estate",
+      "category": "agricultural_residential",
+      "massing": "Offset longhouse with service wing",
+      "architecturalIdentity": "High-Bay Timber",
+      "previewImage": "/templates/farm_barndominium-preview.svg",
+      "grossAreasByFloorSqM": [
+        645.5,
+        219.4
+      ],
+      "materials": {
+        "exterior": "walnut-panel",
+        "accent": "siding-charcoal",
+        "roof": "metal-black"
+      }
+    },
+    {
+      "id": "commercial_agritourism",
+      "name": "Ag-Tourism Lodge and Event Pavilion",
+      "category": "commercial",
+      "massing": "H-shaped double-volume pavilion",
+      "architecturalIdentity": "Vineyard Lodge",
+      "previewImage": "/templates/commercial_agritourism-preview.svg",
+      "grossAreasByFloorSqM": [
+        566.7
+      ],
+      "materials": {
+        "exterior": "limestone",
+        "accent": "walnut-panel",
+        "roof": "metal-bronze"
+      }
+    },
+    {
+      "id": "commercial_wellness",
+      "name": "Wellness and Cultivation Retreat",
+      "category": "commercial",
+      "massing": "Four-sided cloistered courtyard",
+      "architecturalIdentity": "Botanical Court",
+      "previewImage": "/templates/commercial_wellness-preview.svg",
+      "grossAreasByFloorSqM": [
+        542.6
+      ],
+      "materials": {
+        "exterior": "plaster-warm",
+        "accent": "brick-red",
+        "roof": "clay-terracotta"
+      }
+    },
+    {
+      "id": "industrial_linear",
+      "name": "Linear Processing and Grow Facility",
+      "category": "industrial",
+      "massing": "Narrow admin headhouse / wide bays",
+      "architecturalIdentity": "Clean-Room Linear",
+      "previewImage": "/templates/industrial_linear-preview.svg",
+      "grossAreasByFloorSqM": [
+        751.3
+      ],
+      "materials": {
+        "exterior": "plaster-white",
+        "accent": "concrete",
+        "roof": "metal-black"
+      }
+    },
+    {
+      "id": "industrial_hub_spoke",
+      "name": "Hub-and-Spoke Greenhouse Plant",
+      "category": "industrial",
+      "massing": "Processing spine and greenhouse wings",
+      "architecturalIdentity": "Glass Hub",
+      "previewImage": "/templates/industrial_hub_spoke-preview.svg",
+      "grossAreasByFloorSqM": [
+        737.5
+      ],
+      "materials": {
+        "exterior": "concrete",
+        "accent": "siding-charcoal",
+        "roof": "metal-bronze"
+      }
+    }
+  ],
+  "templates": [
+    {
+      "id": "res_modern_estate_basic",
+      "masterId": "res_modern_estate",
+      "name": "Modern Luxury Estate \u2014 Basic",
+      "category": "residential",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/res_modern_estate_basic.json",
+      "previewImage": "/templates/res_modern_estate-preview.svg",
+      "grossAreaSqM": 1079.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "res_modern_estate_deluxe",
+      "masterId": "res_modern_estate",
+      "name": "Modern Luxury Estate \u2014 Deluxe",
+      "category": "residential",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/res_modern_estate_deluxe.json",
+      "previewImage": "/templates/res_modern_estate-preview.svg",
+      "grossAreaSqM": 1079.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "res_modern_estate_premium",
+      "masterId": "res_modern_estate",
+      "name": "Modern Luxury Estate \u2014 Premium",
+      "category": "residential",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/res_modern_estate_premium.json",
+      "previewImage": "/templates/res_modern_estate-preview.svg",
+      "grossAreaSqM": 1079.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    },
+    {
+      "id": "res_split_wing_villa_basic",
+      "masterId": "res_split_wing_villa",
+      "name": "Contemporary Split-Wing Villa \u2014 Basic",
+      "category": "residential",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/res_split_wing_villa_basic.json",
+      "previewImage": "/templates/res_split_wing_villa-preview.svg",
+      "grossAreaSqM": 591.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "res_split_wing_villa_deluxe",
+      "masterId": "res_split_wing_villa",
+      "name": "Contemporary Split-Wing Villa \u2014 Deluxe",
+      "category": "residential",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/res_split_wing_villa_deluxe.json",
+      "previewImage": "/templates/res_split_wing_villa-preview.svg",
+      "grossAreaSqM": 591.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "res_split_wing_villa_premium",
+      "masterId": "res_split_wing_villa",
+      "name": "Contemporary Split-Wing Villa \u2014 Premium",
+      "category": "residential",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/res_split_wing_villa_premium.json",
+      "previewImage": "/templates/res_split_wing_villa-preview.svg",
+      "grossAreaSqM": 591.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    },
+    {
+      "id": "farm_modern_compound_basic",
+      "masterId": "farm_modern_compound",
+      "name": "Modern Farmhouse Compound \u2014 Basic",
+      "category": "agricultural_residential",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/farm_modern_compound_basic.json",
+      "previewImage": "/templates/farm_modern_compound-preview.svg",
+      "grossAreaSqM": 777.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "farm_modern_compound_deluxe",
+      "masterId": "farm_modern_compound",
+      "name": "Modern Farmhouse Compound \u2014 Deluxe",
+      "category": "agricultural_residential",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/farm_modern_compound_deluxe.json",
+      "previewImage": "/templates/farm_modern_compound-preview.svg",
+      "grossAreaSqM": 777.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "farm_modern_compound_premium",
+      "masterId": "farm_modern_compound",
+      "name": "Modern Farmhouse Compound \u2014 Premium",
+      "category": "agricultural_residential",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/farm_modern_compound_premium.json",
+      "previewImage": "/templates/farm_modern_compound-preview.svg",
+      "grossAreaSqM": 777.4,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    },
+    {
+      "id": "farm_barndominium_basic",
+      "masterId": "farm_barndominium",
+      "name": "Barndominium Estate \u2014 Basic",
+      "category": "agricultural_residential",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/farm_barndominium_basic.json",
+      "previewImage": "/templates/farm_barndominium-preview.svg",
+      "grossAreaSqM": 864.9,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "farm_barndominium_deluxe",
+      "masterId": "farm_barndominium",
+      "name": "Barndominium Estate \u2014 Deluxe",
+      "category": "agricultural_residential",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/farm_barndominium_deluxe.json",
+      "previewImage": "/templates/farm_barndominium-preview.svg",
+      "grossAreaSqM": 864.9,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "farm_barndominium_premium",
+      "masterId": "farm_barndominium",
+      "name": "Barndominium Estate \u2014 Premium",
+      "category": "agricultural_residential",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/farm_barndominium_premium.json",
+      "previewImage": "/templates/farm_barndominium-preview.svg",
+      "grossAreaSqM": 864.9,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    },
+    {
+      "id": "commercial_agritourism_basic",
+      "masterId": "commercial_agritourism",
+      "name": "Ag-Tourism Lodge and Event Pavilion \u2014 Basic",
+      "category": "commercial",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/commercial_agritourism_basic.json",
+      "previewImage": "/templates/commercial_agritourism-preview.svg",
+      "grossAreaSqM": 566.7,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "commercial_agritourism_deluxe",
+      "masterId": "commercial_agritourism",
+      "name": "Ag-Tourism Lodge and Event Pavilion \u2014 Deluxe",
+      "category": "commercial",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/commercial_agritourism_deluxe.json",
+      "previewImage": "/templates/commercial_agritourism-preview.svg",
+      "grossAreaSqM": 566.7,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "commercial_agritourism_premium",
+      "masterId": "commercial_agritourism",
+      "name": "Ag-Tourism Lodge and Event Pavilion \u2014 Premium",
+      "category": "commercial",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/commercial_agritourism_premium.json",
+      "previewImage": "/templates/commercial_agritourism-preview.svg",
+      "grossAreaSqM": 566.7,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    },
+    {
+      "id": "commercial_wellness_basic",
+      "masterId": "commercial_wellness",
+      "name": "Wellness and Cultivation Retreat \u2014 Basic",
+      "category": "commercial",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/commercial_wellness_basic.json",
+      "previewImage": "/templates/commercial_wellness-preview.svg",
+      "grossAreaSqM": 542.6,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "commercial_wellness_deluxe",
+      "masterId": "commercial_wellness",
+      "name": "Wellness and Cultivation Retreat \u2014 Deluxe",
+      "category": "commercial",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/commercial_wellness_deluxe.json",
+      "previewImage": "/templates/commercial_wellness-preview.svg",
+      "grossAreaSqM": 542.6,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "commercial_wellness_premium",
+      "masterId": "commercial_wellness",
+      "name": "Wellness and Cultivation Retreat \u2014 Premium",
+      "category": "commercial",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/commercial_wellness_premium.json",
+      "previewImage": "/templates/commercial_wellness-preview.svg",
+      "grossAreaSqM": 542.6,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    },
+    {
+      "id": "industrial_linear_basic",
+      "masterId": "industrial_linear",
+      "name": "Linear Processing and Grow Facility \u2014 Basic",
+      "category": "industrial",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/industrial_linear_basic.json",
+      "previewImage": "/templates/industrial_linear-preview.svg",
+      "grossAreaSqM": 751.3,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "industrial_linear_deluxe",
+      "masterId": "industrial_linear",
+      "name": "Linear Processing and Grow Facility \u2014 Deluxe",
+      "category": "industrial",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/industrial_linear_deluxe.json",
+      "previewImage": "/templates/industrial_linear-preview.svg",
+      "grossAreaSqM": 751.3,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "industrial_linear_premium",
+      "masterId": "industrial_linear",
+      "name": "Linear Processing and Grow Facility \u2014 Premium",
+      "category": "industrial",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/industrial_linear_premium.json",
+      "previewImage": "/templates/industrial_linear-preview.svg",
+      "grossAreaSqM": 751.3,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    },
+    {
+      "id": "industrial_hub_spoke_basic",
+      "masterId": "industrial_hub_spoke",
+      "name": "Hub-and-Spoke Greenhouse Plant \u2014 Basic",
+      "category": "industrial",
+      "tier": "basic",
+      "status": "concept_review_required",
+      "planFile": "/templates/industrial_hub_spoke_basic.json",
+      "previewImage": "/templates/industrial_hub_spoke-preview.svg",
+      "grossAreaSqM": 737.5,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": false,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "industrial_hub_spoke_deluxe",
+      "masterId": "industrial_hub_spoke",
+      "name": "Hub-and-Spoke Greenhouse Plant \u2014 Deluxe",
+      "category": "industrial",
+      "tier": "deluxe",
+      "status": "concept_review_required",
+      "planFile": "/templates/industrial_hub_spoke_deluxe.json",
+      "previewImage": "/templates/industrial_hub_spoke-preview.svg",
+      "grossAreaSqM": 737.5,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": false
+      }
+    },
+    {
+      "id": "industrial_hub_spoke_premium",
+      "masterId": "industrial_hub_spoke",
+      "name": "Hub-and-Spoke Greenhouse Plant \u2014 Premium",
+      "category": "industrial",
+      "tier": "premium",
+      "status": "concept_review_required",
+      "planFile": "/templates/industrial_hub_spoke_premium.json",
+      "previewImage": "/templates/industrial_hub_spoke-preview.svg",
+      "grossAreaSqM": 737.5,
+      "price": null,
+      "validation": "preliminary-geometry-only",
+      "shellInvariant": true,
+      "features": {
+        "furnishings": true,
+        "specialtyCropWingEnabled": true
+      }
+    }
+  ],
+  "disclaimer": "Original editable architectural concepts; not construction documents. Stair, door, egress, structure, service, mechanical and building-code verification required."
+}

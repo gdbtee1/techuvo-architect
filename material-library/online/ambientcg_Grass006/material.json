@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Grass006",
+  "name": "Grass 006",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Grass006/color.jpg",
+  "normal": "material-library/online/ambientcg_Grass006/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Grass006/roughness.jpg",
+  "installedAt": "2026-11-01T23:32:25.154322"
+}

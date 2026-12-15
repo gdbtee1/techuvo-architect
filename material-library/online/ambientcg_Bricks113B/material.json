@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Bricks113B",
+  "name": "Bricks 113 B",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Bricks113B/color.jpg",
+  "normal": "material-library/online/ambientcg_Bricks113B/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Bricks113B/roughness.jpg",
+  "installedAt": "2026-11-02T00:16:32.815544"
+}

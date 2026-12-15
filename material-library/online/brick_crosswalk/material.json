@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:brick_crosswalk",
+  "name": "Brick Crosswalk",
+  "provider": "Poly Haven",
+  "color": "material-library/online/brick_crosswalk/color.jpg",
+  "normal": "material-library/online/brick_crosswalk/normal.jpg",
+  "roughness": "material-library/online/brick_crosswalk/roughness.jpg",
+  "installedAt": "2026-11-26T17:51:32.019389"
+}
