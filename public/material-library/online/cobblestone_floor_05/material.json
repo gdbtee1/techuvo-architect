@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:cobblestone_floor_05",
+  "name": "Cobblestone Floor 05",
+  "provider": "Poly Haven",
+  "color": "material-library/online/cobblestone_floor_05/color.jpg",
+  "normal": "material-library/online/cobblestone_floor_05/normal.jpg",
+  "roughness": "material-library/online/cobblestone_floor_05/roughness.jpg",
+  "installedAt": "2026-11-15T22:00:28.038244"
+}

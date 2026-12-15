@@ -1,0 +1,411 @@
+{
+  "status": "assembled_zones_require_3d_review",
+  "templates": [
+    {
+      "id": "res_modern_estate_basic",
+      "levels": 1,
+      "grossAreaSqM": 239.5,
+      "rooms": 12,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "res_modern_estate_deluxe",
+      "levels": 1,
+      "grossAreaSqM": 266.62,
+      "rooms": 14,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "res_modern_estate_premium",
+      "levels": 2,
+      "grossAreaSqM": 431.8,
+      "rooms": 19,
+      "bedrooms": 5,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Stairwell headroom, stair collider and upstairs landing require actual 3D walkthrough test",
+        "Wet-wall stacking and structural support require licensed designer review",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": true,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "res_split_wing_villa_basic",
+      "levels": 1,
+      "grossAreaSqM": 223.92,
+      "rooms": 12,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "res_split_wing_villa_deluxe",
+      "levels": 2,
+      "grossAreaSqM": 381.88,
+      "rooms": 17,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Stairwell headroom, stair collider and upstairs landing require actual 3D walkthrough test",
+        "Wet-wall stacking and structural support require licensed designer review",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": true,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "res_split_wing_villa_premium",
+      "levels": 2,
+      "grossAreaSqM": 403.74,
+      "rooms": 20,
+      "bedrooms": 6,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Stairwell headroom, stair collider and upstairs landing require actual 3D walkthrough test",
+        "Wet-wall stacking and structural support require licensed designer review",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": true,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "farm_modern_compound_basic",
+      "levels": 1,
+      "grossAreaSqM": 274.66,
+      "rooms": 11,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "farm_modern_compound_deluxe",
+      "levels": 1,
+      "grossAreaSqM": 305.44,
+      "rooms": 13,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "farm_modern_compound_premium",
+      "levels": 2,
+      "grossAreaSqM": 468.0,
+      "rooms": 19,
+      "bedrooms": 6,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Stairwell headroom, stair collider and upstairs landing require actual 3D walkthrough test",
+        "Wet-wall stacking and structural support require licensed designer review",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": true,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "farm_barndominium_basic",
+      "levels": 1,
+      "grossAreaSqM": 287.33,
+      "rooms": 11,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "No safe exterior chamfer candidate; requires manual design review",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "farm_barndominium_deluxe",
+      "levels": 2,
+      "grossAreaSqM": 462.26,
+      "rooms": 16,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Stairwell headroom, stair collider and upstairs landing require actual 3D walkthrough test",
+        "Wet-wall stacking and structural support require licensed designer review",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": true,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "farm_barndominium_premium",
+      "levels": 2,
+      "grossAreaSqM": 490.97,
+      "rooms": 19,
+      "bedrooms": 6,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Stairwell headroom, stair collider and upstairs landing require actual 3D walkthrough test",
+        "Wet-wall stacking and structural support require licensed designer review",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": true,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "commercial_agritourism_basic",
+      "levels": 1,
+      "grossAreaSqM": 496.98,
+      "rooms": 15,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "commercial_agritourism_deluxe",
+      "levels": 1,
+      "grossAreaSqM": 551.32,
+      "rooms": 18,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "No safe exterior chamfer candidate; requires manual design review",
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "commercial_agritourism_premium",
+      "levels": 1,
+      "grossAreaSqM": 598.85,
+      "rooms": 19,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "commercial_wellness_basic",
+      "levels": 1,
+      "grossAreaSqM": 440.78,
+      "rooms": 15,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": true,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "commercial_wellness_deluxe",
+      "levels": 1,
+      "grossAreaSqM": 489.03,
+      "rooms": 18,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "No safe exterior chamfer candidate; requires manual design review",
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "commercial_wellness_premium",
+      "levels": 1,
+      "grossAreaSqM": 531.55,
+      "rooms": 19,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "No safe exterior chamfer candidate; requires manual design review",
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": []
+    },
+    {
+      "id": "industrial_linear_basic",
+      "levels": 1,
+      "grossAreaSqM": 679.12,
+      "rooms": 17,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": [
+        152.02,
+        152.02
+      ]
+    },
+    {
+      "id": "industrial_linear_deluxe",
+      "levels": 1,
+      "grossAreaSqM": 752.76,
+      "rooms": 17,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": [
+        168.5,
+        168.5
+      ]
+    },
+    {
+      "id": "industrial_linear_premium",
+      "levels": 1,
+      "grossAreaSqM": 818.22,
+      "rooms": 17,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": [
+        183.16,
+        183.16
+      ]
+    },
+    {
+      "id": "industrial_hub_spoke_basic",
+      "levels": 1,
+      "grossAreaSqM": 764.93,
+      "rooms": 13,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": [
+        152.17,
+        152.17
+      ]
+    },
+    {
+      "id": "industrial_hub_spoke_deluxe",
+      "levels": 1,
+      "grossAreaSqM": 847.87,
+      "rooms": 13,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": [
+        171.78,
+        171.78
+      ]
+    },
+    {
+      "id": "industrial_hub_spoke_premium",
+      "levels": 1,
+      "grossAreaSqM": 921.6,
+      "rooms": 13,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "issues": [],
+      "warnings": [
+        "Agricultural and commercial occupancy/fire, air handling, equipment, and local code review required",
+        "Preliminary concept only; no permitting/construction certification"
+      ],
+      "facadeChamfer": false,
+      "stairCoreLinked": null,
+      "cropBayAreasSqM": [
+        189.2,
+        189.2
+      ]
+    }
+  ]
+}

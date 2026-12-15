@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:brick_4",
+  "name": "Brick 4",
+  "provider": "Poly Haven",
+  "color": "material-library/online/brick_4/color.jpg",
+  "normal": "material-library/online/brick_4/normal.jpg",
+  "roughness": "material-library/online/brick_4/roughness.jpg",
+  "installedAt": "2026-11-01T23:01:45.364689"
+}

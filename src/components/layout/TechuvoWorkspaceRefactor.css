@@ -1,0 +1,28 @@
+/* Techuvo Architect workspace: tool chrome is part of the layout, not a floating overlay. */
+.techuvo-viewport-layout.mode-split { grid-template-columns:minmax(310px, 35fr) minmax(0, 65fr); }
+.techuvo-viewport-pane--blueprint .techuvo-plan-live { position:absolute; inset:0; visibility:visible; pointer-events:auto; }
+.techuvo-viewport-pane--blueprint .techuvo-contextual-inspector {
+  position:absolute; inset:auto 12px 12px 12px; z-index:16; width:auto;
+  height:auto; max-height:min(46%,420px); overflow-y:auto; box-sizing:border-box;
+  padding:14px 16px; background:rgba(250,251,250,.98); color:#283a40;
+  border:1px solid #d9e2e2; border-radius:10px; box-shadow:0 8px 35px #162b2e28;
+}
+.techuvo-viewport-pane--blueprint .techuvo-contextual-heading {padding-bottom:8px;align-items:center}
+.techuvo-viewport-pane--blueprint .techuvo-contextual-heading h2 {font-size:16px;margin:3px 0 0}
+.techuvo-viewport-pane--blueprint .techuvo-contextual-actions {margin:10px 0;gap:6px}
+.techuvo-viewport-pane--blueprint .techuvo-contextual-actions button {padding:7px 10px;font-size:12px}
+.techuvo-viewport-pane--blueprint .techuvo-contextual-fields {max-width:100%;}
+.techuvo-viewport-pane--blueprint .techuvo-inspector-plan-toggle {top:auto;left:12px;bottom:12px;right:auto;z-index:16;}
+.architect-app .workspace-topbar { display:flex;align-items:center;min-width:0;gap:12px; }
+.techuvo-category-menu {position:relative;z-index:90;flex-shrink:0;color:#263b46}
+.techuvo-category-menu summary {display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer;user-select:none;padding:8px 11px;border:1px solid #d8e0e2;border-radius:6px;background:white;font-size:12px;font-weight:650}
+.techuvo-category-menu summary::-webkit-details-marker {display:none}
+.techuvo-category-menu-content {position:absolute;top:calc(100% + 7px);left:0;width:226px;padding:6px;background:white;border:1px solid #d4dee2;border-radius:8px;box-shadow:0 12px 32px #13252a30;display:grid;gap:2px}
+.techuvo-category-menu-content button {text-align:left;border:0;background:transparent;padding:10px 11px;border-radius:5px;color:#22343d;font-size:12px;cursor:pointer}
+.techuvo-category-menu-content button:hover,.techuvo-category-menu-content button.active {background:#e6eef3}
+.techuvo-category-divider {height:1px;background:#e3e8e9;margin:4px 2px}
+.architect-app .workspace-topbar .breadcrumb {flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Old category overlay, if introduced by a previous stylesheet, must not cover the canvas. */
+.techuvo-workspace-switcher {display:none!important}
+@media(max-width:1050px) {.techuvo-viewport-layout.mode-split{grid-template-columns:minmax(265px,42fr) minmax(0,58fr)} .architect-app .workspace-topbar .breadcrumb{display:none}}
+@media(max-width:900px) {.techuvo-viewport-layout.mode-split {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(260px,1fr) minmax(320px,1.2fr)} .techuvo-viewport-pane--blueprint .techuvo-contextual-inspector{max-height:55%;} }

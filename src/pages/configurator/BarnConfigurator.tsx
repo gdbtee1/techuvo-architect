@@ -22,9 +22,7 @@ import BarnViewToolbar, {
 import BarnViewController from "../../components/configurator/BarnViewController";
 import TrackpadOrbit from "../../components/configurator/TrackpadOrbit";
 import BarnCameraController from "../../components/configurator/BarnCameraController";
-import BarnWalkthrough, {
-  type WalkDirection,
-} from "../../components/configurator/BarnWalkthrough";
+import BarnWalkthrough, { type WalkDirection } from "../../components/configurator/BarnWalkthrough";
 import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 
 const finishes = [
@@ -56,8 +54,8 @@ export default function BarnConfigurator() {
     useState<"in" | "out">("in");
 
   function selectView(view: BarnView) {
-    setInside(false);
     setWalkReady(false);
+    setInside(false);
     setActiveView(view);
     setViewRevision((value) => value + 1);
   }
@@ -71,15 +69,13 @@ export default function BarnConfigurator() {
   const [walkReady, setWalkReady] = useState(false);
   const [resetSignal, setResetSignal] = useState(0);
 
+  const orbitRef = useRef<OrbitControlsImpl>(null);
   const walkInput = useRef<Record<WalkDirection, boolean>>({
-    forward: false,
-    backward: false,
     left: false,
     right: false,
+    forward: false,
+    backward: false,
   });
-
-
-  const orbitRef = useRef<OrbitControlsImpl>(null);
   const [doorsOpen, setDoorsOpen] = useState(false);
   const [windowCount, setWindowCount] = useState<0 | 2 | 4 | 6>(4);
   const [windowStyle, setWindowStyle] =
@@ -182,14 +178,14 @@ export default function BarnConfigurator() {
               position={[0, -0.25, 0]}
             />
 
-            {false && <BarnWalkthrough
+            <BarnWalkthrough
               active={inside && walkReady}
               width={width}
               length={length}
               input={walkInput}
-            />}
+            />
 
-            {false && <BarnCameraController
+            <BarnCameraController
               inside={inside}
               width={width}
               length={length}
@@ -198,7 +194,7 @@ export default function BarnConfigurator() {
               onTransitionComplete={() => {
                 if (inside) setWalkReady(true);
               }}
-            />}
+            />
 
             <TrackpadOrbit
               controls={orbitRef}

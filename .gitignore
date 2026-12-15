@@ -22,3 +22,25 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python reconstruction backend
+backend/.env
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+
+# Local development backups
+.techuvo-backups/
+.techuvo-checkpoints/
+backups/
+*.backup
+*.backup-*
+*.before-*
+*.bak
+*.zip
+__pycache__/
+
+# Credentials
+.env
+.env.*
+!.env.example

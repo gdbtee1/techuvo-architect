@@ -1,0 +1,11 @@
+{
+  "id": "polyhaven:aerial_asphalt_01",
+  "name": "Aerial Asphalt 01",
+  "provider": "Poly Haven",
+  "license": "CC0",
+  "maps": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

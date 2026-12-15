@@ -1,0 +1,14 @@
+/* Contextual inspector replaces left floor plan; right 3D canvas remains visible. */
+.techuvo-viewport-pane--blueprint .techuvo-plan-live,
+.techuvo-viewport-pane--blueprint .techuvo-plan-suspended { position:absolute; inset:0; }
+.techuvo-viewport-pane--blueprint .techuvo-plan-suspended { visibility:hidden; pointer-events:none; }
+.techuvo-contextual-inspector { position:absolute; inset:0; z-index:12; overflow-y:auto; box-sizing:border-box; background:#f6f8f9; padding:22px clamp(16px,3vw,36px) 44px; color:#22333e; }
+.techuvo-contextual-heading { display:flex; justify-content:space-between; align-items:start; gap:12px; border-bottom:1px solid #dce3e6; padding-bottom:18px; }
+.techuvo-contextual-heading span { color:#7c9095; font-size:11px; font-weight:750; letter-spacing:.11em; }
+.techuvo-contextual-heading h2 { font-size:21px; line-height:1.2; margin:8px 0 0; }
+.techuvo-contextual-heading button { border:0; background:transparent; padding:6px; cursor:pointer; }
+.techuvo-contextual-actions { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+.techuvo-contextual-actions button, .techuvo-inspector-plan-toggle button { border:1px solid #bdcbd0; background:white; border-radius:5px; padding:9px 12px; cursor:pointer; color:#244e61; }
+.techuvo-contextual-fields { width:min(100%,440px); }
+.techuvo-inspector-plan-toggle { position:absolute; top:12px; right:12px; z-index:12; }
+@media (max-width:900px) { .techuvo-contextual-inspector { padding:16px; } }

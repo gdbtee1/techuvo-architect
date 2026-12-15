@@ -1,0 +1,60 @@
+/* Consolidated layout correction. Imported LAST: control placement and viewport partition. */
+.architect-app .workspace-topbar {
+  box-sizing:border-box; padding-left:116px!important; padding-right:18px!important;
+  min-height:46px; display:flex!important; align-items:center; gap:14px;
+  position:relative; z-index:45; overflow:visible!important;
+}
+.architect-app .workspace-topbar .techuvo-category-menu {position:relative;z-index:55;margin:0;flex:0 0 auto;}
+.architect-app .workspace-topbar .techuvo-category-menu summary {
+  background:#3b4652!important; border:1px solid #536475!important;
+  color:#f1f5f8!important; min-width:138px; border-radius:6px;
+  font-size:12px; padding:8px 12px;
+}
+.architect-app .workspace-topbar .techuvo-category-menu-content {
+  left:0; top:calc(100% + 8px); width:236px; max-width:calc(100vw - 135px);
+  background:#fff; border:1px solid #d8e0e7; color:#273845;
+  box-shadow:0 16px 40px #14232c3d; z-index:100;
+}
+.architect-app .workspace-topbar .breadcrumb {flex:1;min-width:0;letter-spacing:.06em;font-size:10px;}
+.architect-app .workspace-topbar .workspace-view-actions {margin-left:auto;flex:0 0 auto;}
+/* Visually separate the modeling tools from the header and don't let their dock cover the category selector. */
+.architect-app:not(.explore-active) .drawing-surface.techuvo-coordinated-surface {position:relative;min-width:0;min-height:0;}
+.architect-app:not(.explore-active) .techuvo-viewport-layout.mode-split {grid-template-columns:var(--techuvo-split, minmax(0,42fr) 9px minmax(0,58fr))!important;}
+/* The floor plan remains visible above the native contextual form. No floating full-panel takeover. */
+.architect-app .techuvo-viewport-pane--blueprint {min-height:0;display:block;}
+.architect-app .techuvo-viewport-pane--blueprint.has-selection {
+  display:grid!important;grid-template-rows:minmax(210px, 58fr) minmax(175px,42fr)!important;
+  overflow:hidden!important;
+}
+.architect-app .techuvo-viewport-pane--blueprint .techuvo-plan-live {
+  position:absolute;inset:0;min-width:0;min-height:0;
+}
+.architect-app .techuvo-viewport-pane--blueprint.has-selection .techuvo-plan-live {
+  position:relative!important;inset:auto!important;grid-row:1;overflow:hidden;
+}
+.architect-app .techuvo-viewport-pane--blueprint.has-selection .techuvo-contextual-inspector {
+  position:relative!important;inset:auto!important;grid-row:2;
+  overflow-y:auto;overscroll-behavior:contain;
+  min-height:0;max-height:none!important;height:auto!important;width:100%!important;
+  margin:0!important;padding:12px 18px 24px!important;
+  border:0!important;border-top:1px solid #d7e1e4!important;border-radius:0!important;
+  box-shadow:none!important;background:#fbfcfc!important;
+}
+.architect-app .techuvo-contextual-heading {padding:0 0 8px!important;}
+.architect-app .techuvo-contextual-heading h2 {font-size:15px!important;letter-spacing:-.015em;}
+.architect-app .techuvo-contextual-actions {margin:6px 0 10px!important;}
+.architect-app .techuvo-contextual-fields {width:100%!important;max-width:none!important;}
+.architect-app .techuvo-viewport-pane--blueprint .techuvo-inspector-plan-toggle {position:absolute;left:auto;right:12px;bottom:12px;top:auto;z-index:18;}
+/* Native canvas controls should be small and not compete with property editing. */
+.architect-app .cad-canvas-actions {max-width:calc(100% - 20px);gap:5px;}
+.architect-app .cad-canvas-actions button {font-size:11px;padding:7px 10px;white-space:nowrap;}
+@media(max-width:1200px){
+ .architect-app .workspace-topbar{padding-left:108px!important;gap:8px;}
+ .architect-app .workspace-topbar .breadcrumb{display:none;}
+ .architect-app:not(.explore-active) .techuvo-viewport-layout.mode-split{grid-template-columns:var(--techuvo-split, minmax(0,42fr) 9px minmax(0,58fr))!important;}
+}
+@media(max-width:900px){
+ .architect-app .workspace-topbar{padding-left:92px!important;padding-right:8px!important;flex-wrap:wrap;}
+ .architect-app .workspace-topbar .floorplan-toggle span{display:none;}
+ .architect-app:not(.explore-active) .techuvo-viewport-layout.mode-split{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(300px,1fr) minmax(300px,1fr)!important;}
+}

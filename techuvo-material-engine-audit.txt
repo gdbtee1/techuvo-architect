@@ -1,0 +1,636 @@
+TECHUVO MATERIAL ENGINE — INTEGRATION AUDIT
+
+Total catalog entries: 4424
+Poly Haven: 2387
+Sample record:
+{
+  "id": "polyhaven:aarfontein_dawn_2",
+  "providerId": "aarfontein_dawn_2",
+  "name": "Aarfontein Dawn 2",
+  "type": "hdris",
+  "provider": "Poly Haven",
+  "license": "CC0",
+  "category": "Desert & Arid/Karoo & Scrubland/Rocky Outcrops",
+  "categories": [
+    "outdoor",
+    "nature",
+    "natural light",
+    "low contrast",
+    "medium contrast",
+    "partly cloudy",
+    "sunrise-sunset"
+  ],
+  "tags": [
+    "grass",
+    "hilltop",
+    "arid landscape",
+    "blue hour",
+    "mountain",
+    "view",
+    "horizon glow"
+  ],
+  "description": "Free, unclipped 24K HDRI of a rocky grassland at dawn: soft pre-sunrise glow, pale blue sky with pink clouds, cool ambient light and gentle warm horizon tint.",
+  "thumbnail": "https://cdn.polyhaven.com/asset_img/thumbs/aarfontein_dawn_2.png?width=256&height=256&format=webp&v=9f3e0257",
+  "sourceUrl": "https://polyhaven.com/a/aarfontein_dawn_2",
+  "fileManifestUrl": "https://api.polyhaven.com/files/aarfontein_dawn_2"
+}
+ambientCG: 2037
+Sample record:
+{
+  "id": "ambientcg:AcousticFoam001",
+  "providerId": "AcousticFoam001",
+  "name": "Acoustic Foam 001",
+  "type": "textures",
+  "provider": "ambientCG",
+  "license": "CC0",
+  "category": null,
+  "categories": [],
+  "tags": [
+    "1",
+    "acoustic",
+    "dampening",
+    "foam",
+    "sound",
+    "sponge"
+  ],
+  "description": "",
+  "thumbnail": {
+    "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/AcousticFoam001.png",
+    "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/AcousticFoam001.png",
+    "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/AcousticFoam001.png",
+    "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/AcousticFoam001.png",
+    "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/AcousticFoam001.png",
+    "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/AcousticFoam001.png",
+    "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/AcousticFoam001.jpg",
+    "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/AcousticFoam001.jpg",
+    "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/AcousticFoam001.jpg",
+    "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/AcousticFoam001.jpg",
+    "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/AcousticFoam001.jpg",
+    "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/AcousticFoam001.jpg",
+    "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/AcousticFoam001.jpg",
+    "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/AcousticFoam001.jpg",
+    "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/AcousticFoam001.jpg",
+    "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/AcousticFoam001.jpg",
+    "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/AcousticFoam001.jpg",
+    "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/AcousticFoam001.jpg",
+    "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/AcousticFoam001.webp",
+    "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/AcousticFoam001.webp",
+    "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/AcousticFoam001.webp",
+    "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/AcousticFoam001.webp",
+    "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/AcousticFoam001.webp",
+    "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/AcousticFoam001.webp"
+  },
+  "sourceUrl": "https://ambientcg.com/view?id=AcousticFoam001",
+  "downloadPage": "https://ambientcg.com/view?id=AcousticFoam001"
+}
+
+===========================================================================
+src/components/inspector/MaterialLibraryBrowser.tsx
+===========================================================================
+   1 | import { useMemo, useState } from "react";
+   2 | import materials from "../../data/techuvoMaterialLibrary.json";
+   3 | import "./MaterialLibraryBrowser.css";
+   4 | type Target = "floor" | "wall" | "roof";
+   5 | export default function MaterialLibraryBrowser({target,onSelect,onClose}:{target:Target,onSelect:(id:string)=>void,onClose:()=>void}) {
+   6 |   const [query,setQuery]=useState("");
+   7 |   const [category,setCategory]=useState("All");
+   8 |   const [showAll,setShowAll]=useState(false);
+   9 |   const relevant=useMemo(()=>materials.filter(m=>m.surfaces.includes(target)),[target]);
+  10 |   const categories=["All",...Array.from(new Set(relevant.map(m=>m.category))).sort()];
+  11 |   const filtered=relevant.filter(m=>(category==="All"||m.category===category) && (m.name+" "+m.id+" "+m.category).toLowerCase().includes(query.toLowerCase()));
+  12 |   return <div className="techuvo-material-browser" role="dialog" aria-label="Material library">
+  13 |     <div className="techuvo-material-browser-heading"><strong>Material library <small>{relevant.length} compatible</small></strong><button type="button" onClick={onClose} aria-label="Close material browser">✕</button></div>
+  14 |     <input value={query} onChange={e=>{setQuery(e.target.value);setShowAll(false)}} placeholder="Search oak, marble, tile…" aria-label="Search material library" />
+  15 |     <select value={category} onChange={e=>{setCategory(e.target.value);setShowAll(false)}} aria-label="Filter materials">{categories.map(c=><option key={c}>{c}</option>)}</select>
+  16 |     <div className="techuvo-material-grid">{filtered.slice(0,showAll?filtered.length:72).map(m=><button type="button" key={m.id} onClick={()=>{onSelect(`library:${m.id}`);onClose()}} title={`${m.name} · ${m.category}`}><img loading="lazy" src={m.thumbnail} alt=""/><span>{m.name}</span><small>{m.category}</small></button>)}</div>
+  17 |     {filtered.length>72&&!showAll&&<button type="button" className="techuvo-material-more" onClick={()=>setShowAll(true)}>Show all {filtered.length} matching materials</button>}
+  18 |     {!filtered.length&&<p>No matching materials. Try another term.</p>}
+  19 |     <small className="techuvo-material-footnote">Scanned CC0 textures · Poly Haven. Local development library; publishing requires hosting the selected assets.</small>
+  20 |   </div>
+  21 | }
+
+===========================================================================
+src/components/viewport/ArchitecturalSurfaceMaterial.tsx
+===========================================================================
+   1 | // TECHUVO_SCANNED_PBR_V1 — Poly Haven CC0 assets; see public/materials/scanned/provenance.json
+   2 | import {useMemo, useEffect} from "react";
+   3 | import {useTexture} from "@react-three/drei";
+   4 | import * as THREE from "three";
+   5 | import materialLibrary from "../../data/techuvoMaterialLibrary.json";
+   6 | import type {FloorMaterialId, WallMaterialId} from "../../types/architecture";
+   7 | 
+   8 | type Finish = WallMaterialId | FloorMaterialId;
+   9 | type Props = {finish: Finish; width?: number; height?: number; selected?:boolean; side?: THREE.Side; tint?:string; worldUV?: boolean};
+  10 | const base = import.meta.env.BASE_URL;
+  11 | const wood = "materials/wood-floor/WoodFloor051_1K-JPG_";
+  12 | const spec: Record<string, {albedo:string; normal:string; rough:string; tint:string; roughness:number; tile:number; bump:number; clearcoat?:number; clearcoatRoughness?:number}> = {
+  13 |   "plaster-white": {albedo:"materials/scanned/plaster/color.jpg",normal:"materials/scanned/plaster/normal.jpg",rough:"materials/scanned/plaster/roughness.jpg",tint:"#f7f5f0",roughness:.95,tile:1.25,bump:.22},
+  14 |   "plaster-warm": {albedo:"materials/scanned/plaster/color.jpg",normal:"materials/scanned/plaster/normal.jpg",rough:"materials/scanned/plaster/roughness.jpg",tint:"#d7c5ae",roughness:.95,tile:1.25,bump:.22},
+  15 |   "oak-panel": {albedo:"materials/scanned/oak/color.jpg",normal:"materials/scanned/oak/normal.jpg",rough:"materials/scanned/oak/roughness.jpg",tint:"#d1b58d",roughness:.71,tile:1.5,bump:.26,clearcoat:.06,clearcoatRoughness:.45},
+  16 |   "walnut-panel": {albedo:"materials/scanned/oak/color.jpg",normal:"materials/scanned/oak/normal.jpg",rough:"materials/scanned/oak/roughness.jpg",tint:"#76503b",roughness:.68,tile:1.5,bump:.26,clearcoat:.09,clearcoatRoughness:.45},
+  17 |   "brick-red": {albedo:"materials/scanned/brick/color.jpg",normal:"materials/scanned/brick/normal.jpg",rough:"materials/scanned/brick/roughness.jpg",tint:"#ffffff",roughness:.92,tile:1.0,bump:.48},
+  18 |   "limestone": {albedo:"materials/scanned/limestone/color.jpg",normal:"materials/scanned/limestone/normal.jpg",rough:"materials/scanned/limestone/roughness.jpg",tint:"#ffffff",roughness:.83,tile:1.25,bump:.31},
+  19 |   "concrete": {albedo:"materials/scanned/concrete/color.jpg",normal:"materials/scanned/concrete/normal.jpg",rough:"materials/scanned/concrete/roughness.jpg",tint:"#ffffff",roughness:.81,tile:1.8,bump:.24},
+  20 |   "siding-charcoal": {albedo:"materials/scanned/siding/color.jpg",normal:"materials/scanned/siding/normal.jpg",rough:"materials/scanned/siding/roughness.jpg",tint:"#ffffff",roughness:.77,tile:1.5,bump:.28,clearcoat:.02,clearcoatRoughness:.45},
+  21 |   "oak-natural": {albedo:"materials/scanned/oak/color.jpg",normal:"materials/scanned/oak/normal.jpg",rough:"materials/scanned/oak/roughness.jpg",tint:"#ffffff",roughness:.72,tile:1.35,bump:.28,clearcoat:.06,clearcoatRoughness:.45},
+  22 |   "oak-dark": {albedo:"materials/scanned/oak/color.jpg",normal:"materials/scanned/oak/normal.jpg",rough:"materials/scanned/oak/roughness.jpg",tint:"#725345",roughness:.7,tile:1.35,bump:.28,clearcoat:.08,clearcoatRoughness:.45},
+  23 |   "marble-white": {albedo:"materials/scanned/marble/color.jpg",normal:"materials/scanned/marble/normal.jpg",rough:"materials/scanned/marble/roughness.jpg",tint:"#ffffff",roughness:.38,tile:1.5,bump:.09,clearcoat:.15,clearcoatRoughness:.45},
+  24 |   "concrete-polished": {albedo:"materials/scanned/concrete/color.jpg",normal:"materials/scanned/concrete/normal.jpg",rough:"materials/scanned/concrete/roughness.jpg",tint:"#ffffff",roughness:.54,tile:1.8,bump:.16,clearcoat:.08,clearcoatRoughness:.45},
+  25 |   "ceramic-tile": {albedo:"materials/scanned/tile/color.jpg",normal:"materials/scanned/tile/normal.jpg",rough:"materials/scanned/tile/roughness.jpg",tint:"#ffffff",roughness:.6,tile:.6,bump:.16,clearcoat:.10,clearcoatRoughness:.45},
+  26 |   "stone-travertine": {albedo:"materials/scanned/limestone/color.jpg",normal:"materials/scanned/limestone/normal.jpg",rough:"materials/scanned/limestone/roughness.jpg",tint:"#ded0b7",roughness:.77,tile:1.3,bump:.32},
+  27 |   "outdoor-pavers": {albedo:"materials/scanned/pavers/color.jpg",normal:"materials/scanned/pavers/normal.jpg",rough:"materials/scanned/pavers/roughness.jpg",tint:"#bdb3a6",roughness:.88,tile:.6,bump:.30},
+  28 |   "pool-water": {albedo:"materials/architectural/water-color.png",normal:"materials/architectural/water-normal.png",rough:"materials/architectural/water-roughness.png",tint:"#ffffff",roughness:.16,tile:2.5,bump:.20,clearcoat:.45,clearcoatRoughness:.45},
+  29 |   "custom": {albedo:wood+"Color.jpg",normal:wood+"NormalGL.jpg",rough:wood+"Roughness.jpg",tint:"#ded1bd",roughness:.8,tile:1.5,bump:.25}
+  30 | };
+  31 | export default function ArchitecturalSurfaceMaterial({finish,width=2,height=2,selected=false,side=THREE.FrontSide,tint,worldUV=false}:Props){
+  32 |   const libraryId=finish.startsWith("library:") ? finish.slice(8) : "";
+  33 |   const entry=libraryId ? materialLibrary.find(item=>item.id===libraryId) : undefined;
+  34 |   const dm=entry?.dimensions_mm;
+  35 |   const physicalScale=dm && dm[0] && dm[0]>0 ? Math.max(.1, Math.min(10, dm[0]/1000)) : 1;
+  36 |   const s=entry ? {albedo:`material-library/assets/${entry.id}/color.jpg`,normal:`material-library/assets/${entry.id}/normal.jpg`,rough:`material-library/assets/${entry.id}/roughness.jpg`,tint:"#ffffff",roughness:.85,tile:physicalScale,bump:.25} : spec[finish] ?? spec["plaster-white"];
+  37 |   const paths=[s.albedo,s.normal,s.rough].map(p=>base+p) as [string,string,string];
+  38 |   const source=useTexture(paths);
+  39 |   const maps=useMemo(()=>source.map((src,i)=>{
+  40 |     const tex=src.clone(); tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
+  41 |     tex.repeat.set(worldUV?1/s.tile:Math.max(.1,width/s.tile),worldUV?1/s.tile:Math.max(.1,height/s.tile));
+  42 |     tex.anisotropy=16; if(i===0) tex.colorSpace=THREE.SRGBColorSpace;
+  43 |     tex.needsUpdate=true; return tex;
+  44 |   }),[source,width,height,s.tile,worldUV]);
+  45 |   useEffect(()=>()=>maps.forEach(t=>t.dispose()),[maps]);
+  46 |   return <meshPhysicalMaterial color={selected?"#e8c58a":(tint||s.tint)} map={maps[0]} normalMap={maps[1]}
+  47 |     normalScale={new THREE.Vector2(s.bump,s.bump)} roughnessMap={maps[2]} roughness={s.roughness}
+  48 |     clearcoat={s.clearcoat??0} clearcoatRoughness={s.clearcoatRoughness??.5}
+  49 |     metalness={0} side={side}/>;
+  50 | }
+
+===========================================================================
+src/data/architecturalMaterials.ts
+===========================================================================
+   1 | import type { FloorMaterialId, WallMaterialId } from "../types/architecture";
+   2 | export const WALL_FINISHES: {id: WallMaterialId; name: string}[] = [
+   3 |   {id:"plaster-white",name:"Fine White Plaster"}, {id:"plaster-warm",name:"Warm Plaster"},
+   4 |   {id:"oak-panel",name:"Natural Oak Panel"}, {id:"walnut-panel",name:"Walnut Panel"},
+   5 |   {id:"brick-red",name:"Exposed Brick"}, {id:"limestone",name:"Limestone"},
+   6 |   {id:"concrete",name:"Architectural Concrete"}, {id:"siding-charcoal",name:"Charcoal Cladding"}
+   7 | ];
+   8 | export const FLOOR_FINISHES: {id:FloorMaterialId; name:string}[] = [
+   9 |   {id:"oak-natural",name:"Natural Oak Hardwood"}, {id:"oak-dark",name:"Dark Walnut Hardwood"},
+  10 |   {id:"marble-white",name:"White Marble"}, {id:"concrete-polished",name:"Polished Concrete"},
+  11 |   {id:"ceramic-tile",name:"Ceramic Tile"}, {id:"stone-travertine",name:"Travertine"},
+  12 |   {id:"outdoor-pavers",name:"Outdoor Pavers"}, {id:"pool-water",name:"Water"}
+  13 | ];
+
+===========================================================================
+src/components/inspector/FloorProperties.tsx
+===========================================================================
+   1 | import { useState } from "react";
+   2 | import MaterialLibraryBrowser from "./MaterialLibraryBrowser";
+   3 | import { useArchitectStore } from "../../store/useArchitectStore";
+   4 | import { FLOOR_FINISHES } from "../../data/architecturalMaterials";
+   5 | import type { FloorMaterialId } from "../../types/architecture";
+   6 | 
+   7 | export default function FloorProperties() {
+   8 |   const [browse,setBrowse]=useState(false);
+   9 |   const id = useArchitectStore(state=>state.selectedSpaceId);
+  10 |   const space = useArchitectStore(state=>state.plan.spaces?.find(space=>space.id===id));
+  11 |   const update = useArchitectStore(state=>state.updateFloorMaterial);
+  12 |   if(!space) return null;
+  13 |   return <section style={{padding:16,display:"grid",gap:12}}>
+  14 |     <div style={{fontWeight:600}}>{space.name}</div>
+  15 |     <label style={{display:"grid",gap:8,fontSize:13}}>Floor finish
+  16 |       <select value={space.floor.materialId} onChange={event=>update(event.target.value as FloorMaterialId)}
+  17 |         style={{maxWidth:"100%",width:"100%",padding:10,border:"1px solid #cbd5e1",borderRadius:6,background:"white"}}>
+  18 |         {space.floor.materialId.startsWith("library:")&&<option value={space.floor.materialId}>{space.floor.materialId.slice(8).replaceAll("_"," ")}</option>}
+  19 |         {FLOOR_FINISHES.filter(item=>item.id!=="pool-water").map(item=><option key={item.id} value={item.id}>{item.name}</option>)}
+  20 |       </select>
+  21 |     </label>
+  22 |     <button type="button" onClick={()=>setBrowse(v=>!v)} style={{padding:10,cursor:"pointer"}}>Browse scanned materials</button>
+  23 |     {browse&&<MaterialLibraryBrowser target="floor" onSelect={id=>update(id as FloorMaterialId)} onClose={()=>setBrowse(false)}/>}
+  24 |     <button type="button" onClick={()=>update(space.floor.materialId,true)}
+  25 |       style={{padding:10,background:"#315b4b",color:"white",border:0,borderRadius:6,cursor:"pointer"}}>
+  26 |       Apply to all interior floors
+  27 |     </button>
+  28 |     <p style={{fontSize:12,color:"#63736b"}}>Floor materials are saved with your project and appear in Explore mode.</p>
+  29 |   </section>;
+  30 | }
+
+===========================================================================
+src/components/editor/WallProperties.tsx
+===========================================================================
+   1 | import { useEffect, useState } from "react";
+   2 | import MaterialLibraryBrowser from "../inspector/MaterialLibraryBrowser";
+   3 | import { useArchitectStore } from "../../store/useArchitectStore";
+   4 | import { WALL_FINISHES } from "../../data/architecturalMaterials";
+   5 | import type { Wall, WallMaterialId } from "../../types/architecture";
+   6 | 
+   7 | function getLength(wall: Wall) {
+   8 |   return Math.hypot(
+   9 |     wall.end.x - wall.start.x,
+  10 |     wall.end.y - wall.start.y,
+  11 |   );
+  12 | }
+  13 | 
+  14 | export default function WallProperties() {
+  15 |   const selectedWallId = useArchitectStore((s) => s.selectedWallId);
+  16 |   const walls = useArchitectStore((s) => s.plan.walls);
+  17 |   const updateWall = useArchitectStore((s) => s.updateWall);
+  18 | 
+  19 |   const wall = walls.find((item) => item.id === selectedWallId) ?? null;
+  20 | 
+  21 |   if (!wall) return null;
+  22 | 
+  23 |   return (
+  24 |     <WallPropertiesForm
+  25 |       key={wall.id}
+  26 |       wall={wall}
+  27 |       updateWall={updateWall}
+  28 |     />
+  29 |   );
+  30 | }
+  31 | 
+  32 | function WallPropertiesForm({
+  33 |   wall,
+  34 |   updateWall,
+  35 | }: {
+  36 |   wall: Wall;
+  37 |   updateWall: (id: string, changes: Partial<Wall>) => void;
+  38 | }) {
+  39 |   const [browseMaterials,setBrowseMaterials]=useState(false);
+  40 |   function setFinish(event: React.ChangeEvent<HTMLSelectElement>) {
+  41 |     updateWall(wall.id, { materialId: event.target.value as WallMaterialId });
+  42 |   }
+  43 |   function toggleCurve() {
+  44 |     if (wall.curveControl) {
+  45 |       updateWall(wall.id, {curveControl: undefined});
+  46 |       return;
+  47 |     }
+  48 |     const midX = (wall.start.x + wall.end.x) / 2;
+  49 |     const midY = (wall.start.y + wall.end.y) / 2;
+  50 |     const dx = wall.end.x - wall.start.x;
+  51 |     const dy = wall.end.y - wall.start.y;
+  52 |     const len = Math.hypot(dx,dy) || 1;
+  53 |     updateWall(wall.id, {curveControl: {x:midX-dy/len*Math.min(len*0.3,1.5),y:midY+dx/len*Math.min(len*0.3,1.5)}});
+  54 |   }
+  55 |   const [length, setLength] = useState(() => getLength(wall).toFixed(2));
+  56 |   const [thickness, setThickness] = useState(() => wall.thickness.toString());
+  57 |   const [height, setHeight] = useState(() => wall.height.toString());
+  58 |   /* TECHUVO_PRECISE_WALL_COORDINATES_V1 */
+  59 |   const [startX, setStartX] = useState(() => wall.start.x.toFixed(3));
+  60 |   const [startY, setStartY] = useState(() => wall.start.y.toFixed(3));
+  61 |   const [endX, setEndX] = useState(() => wall.end.x.toFixed(3));
+  62 |   const [endY, setEndY] = useState(() => wall.end.y.toFixed(3));
+  63 |   const [message, setMessage] = useState("");
+  64 |   /* TECHUVO_WALL_INSPECTOR_AUTO_OPEN_V1 */
+  65 |   const [expanded, setExpanded] = useState(true);
+  66 | 
+  67 |   /* TECHUVO_PRECISION_WALL_EDITOR_V2 */
+  68 |   const [editMode, setEditMode] = useState<"coordinates" | "length">(
+  69 |     "coordinates"
+  70 |   );
+  71 | 
+  72 |   const geometryKey = [
+  73 |     wall.start.x, wall.start.y,
+  74 |     wall.end.x, wall.end.y,
+  75 |     wall.thickness, wall.height,
+  76 |   ].join(":");
+  77 | 
+  78 |   function resetFields() {
+  79 |     setStartX(wall.start.x.toFixed(3));
+  80 |     setStartY(wall.start.y.toFixed(3));
+  81 |     setEndX(wall.end.x.toFixed(3));
+  82 |     setEndY(wall.end.y.toFixed(3));
+  83 |     setLength(getLength(wall).toFixed(3));
+  84 |     setThickness(wall.thickness.toString());
+  85 |     setHeight(wall.height.toString());
+  86 |     setMessage("");
+  87 |   }
+  88 | 
+  89 |   useEffect(() => {
+  90 |     resetFields();
+  91 |   }, [geometryKey]);
+  92 | 
+  93 |   function changeMode(mode: "coordinates" | "length") {
+  94 |     resetFields();
+  95 |     setEditMode(mode);
+  96 |   }
+  97 | 
+  98 | 
+  99 |   function applyChanges() {
+ 100 |     const parse = (value: string) =>
+ 101 |       value.trim() === "" ? NaN : Number(value);
+ 102 | 
+ 103 |     const sx = parse(startX);
+ 104 |     const sy = parse(startY);
+ 105 |     const ex = parse(endX);
+ 106 |     const ey = parse(endY);
+ 107 |     const requestedLength = parse(length);
+ 108 |     const nextThickness = parse(thickness);
+ 109 |     const nextHeight = parse(height);
+ 110 | 
+ 111 |     if (
+ 112 |       !Number.isFinite(nextThickness) ||
+ 113 |       !Number.isFinite(nextHeight) ||
+ 114 |       nextThickness < 0.05 ||
+ 115 |       nextThickness > 5 ||
+ 116 |       nextHeight < 0.1 ||
+ 117 |       nextHeight > 100
+ 118 |     ) {
+ 119 |       setMessage("Enter valid wall thickness and height.");
+ 120 |       return;
+ 121 |     }
+ 122 | 
+ 123 |     let start = { ...wall.start };
+ 124 |     let end = { ...wall.end };
+ 125 | 
+ 126 |     if (editMode === "coordinates") {
+ 127 |       if (![sx, sy, ex, ey].every(Number.isFinite)) {
+ 128 |         setMessage("Enter valid start and end coordinates.");
+ 129 |         return;
+ 130 |       }
+ 131 | 
+ 132 |       start = { x: sx, y: sy };
+ 133 |       end = { x: ex, y: ey };
+ 134 | 
+ 135 |       const distance = Math.hypot(ex - sx, ey - sy);
+ 136 |       if (distance < 0.1 || distance > 1000) {
+ 137 |         setMessage("Wall length must be between 0.1 and 1000 meters.");
+ 138 |         return;
+ 139 |       }
+ 140 |     } else {
+ 141 |       if (
+ 142 |         !Number.isFinite(requestedLength) ||
+ 143 |         requestedLength < 0.1 ||
+ 144 |         requestedLength > 1000
+ 145 |       ) {
+ 146 |         setMessage("Enter a length between 0.1 and 1000 meters.");
+ 147 |         return;
+ 148 |       }
+ 149 | 
+ 150 |       const dx = wall.end.x - wall.start.x;
+ 151 |       const dy = wall.end.y - wall.start.y;
+ 152 |       const currentLength = Math.hypot(dx, dy);
+ 153 | 
+ 154 |       if (currentLength < 0.001) {
+ 155 |         setMessage("Cannot resize a wall with invalid geometry.");
+ 156 |         return;
+ 157 |       }
+ 158 | 
+ 159 |       end = {
+ 160 |         x: wall.start.x + (dx / currentLength) * requestedLength,
+ 161 |         y: wall.start.y + (dy / currentLength) * requestedLength,
+ 162 |       };
+ 163 |     }
+ 164 | 
+ 165 |     const before = useArchitectStore.getState().plan.walls.find(
+ 166 |       (item) => item.id === wall.id
+ 167 |     );
+ 168 | 
+ 169 |     if (!before) {
+ 170 |       setMessage("The selected wall no longer exists.");
+ 171 |       return;
+ 172 |     }
+ 173 | 
+ 174 |     const unchanged =
+ 175 |       before.start.x === start.x &&
+ 176 |       before.start.y === start.y &&
+ 177 |       before.end.x === end.x &&
+ 178 |       before.end.y === end.y &&
+ 179 |       before.thickness === nextThickness &&
+ 180 |       before.height === nextHeight;
+ 181 | 
+ 182 |     if (unchanged) {
+ 183 |       setMessage("No changes to apply.");
+ 184 |       return;
+ 185 |     }
+ 186 | 
+ 187 |     updateWall(wall.id, {
+ 188 |       start,
+ 189 |       end,
+ 190 |       thickness: nextThickness,
+ 191 |       height: nextHeight,
+ 192 |     });
+ 193 | 
+ 194 |     const after = useArchitectStore.getState().plan.walls.find(
+ 195 |       (item) => item.id === wall.id
+ 196 |     );
+ 197 | 
+ 198 |     if (
+ 199 |       !after ||
+ 200 |       Math.abs(after.start.x - start.x) > 0.00001 ||
+ 201 |       Math.abs(after.start.y - start.y) > 0.00001 ||
+ 202 |       Math.abs(after.end.x - end.x) > 0.00001 ||
+ 203 |       Math.abs(after.end.y - end.y) > 0.00001 ||
+ 204 |       after.thickness !== nextThickness ||
+ 205 |       after.height !== nextHeight
+ 206 |     ) {
+ 207 |       setMessage("Update rejected by geometry validation.");
+ 208 |       return;
+ 209 |     }
+ 210 | 
+ 211 |     setStartX(after.start.x.toFixed(3));
+ 212 |     setStartY(after.start.y.toFixed(3));
+ 213 |     setEndX(after.end.x.toFixed(3));
+ 214 |     setEndY(after.end.y.toFixed(3));
+ 215 |     setLength(getLength(after).toFixed(3));
+ 216 |     setThickness(after.thickness.toString());
+ 217 |     setHeight(after.height.toString());
+ 218 |     setMessage("Wall updated.");
+ 219 |   }
+ 220 | 
+ 221 |   const fieldStyle: React.CSSProperties = {
+ 222 |     width: "100%",
+ 223 |     boxSizing: "border-box",
+ 224 |     padding: "8px 9px",
+ 225 |     border: "1px solid #d7e0da",
+ 226 |     borderRadius: 6,
+ 227 |     fontSize: 13,
+ 228 |     color: "#17251d",
+ 229 |     background: "#fff",
+ 230 |   };
+ 231 | 
+ 232 |   return (
+ 233 |     <details
+ 234 |       open={expanded}
+ 235 |       aria-label="Wall properties"
+ 236 |       style={{
+ 237 |         position: "relative",
+ 238 |         width: "100%",
+ 239 |         boxSizing: "border-box",
+ 240 |         padding: 14,
+ 241 |         border: "1px solid #d7e0da",
+ 242 |         borderRadius: 10,
+ 243 |         background: "#fff",
+ 244 |         color: "#17251d",
+ 245 |         boxShadow: "0 4px 18px rgba(15, 35, 23, 0.12)",
+ 246 |         fontFamily: "Arial, sans-serif",
+ 247 |       }}
+ 248 |     >
+ 249 |       <summary
+ 250 |         onClick={(event) => {
+ 251 |           event.preventDefault();
+ 252 |           setExpanded((value) => !value);
+ 253 |         }}
+ 254 |         style={{ cursor: "pointer", fontSize: 14, fontWeight: 700 }}
+ 255 |       >
+ 256 |         Wall Properties
+ 257 |       </summary>
+ 258 |       <label style={{display:"grid",gap:6,margin:"12px 0",fontSize:12,fontWeight:600}}>
+ 259 |         Wall finish
+ 260 |         <select aria-label="Wall material" value={wall.materialId ?? "plaster-white"} onChange={setFinish}
+ 261 |           style={{padding:10,borderRadius:6,border:"1px solid #d4ded8",background:"#fff",color:"#21352b",maxWidth:"100%"}}>
+ 262 |           {wall.materialId?.startsWith("library:")&&<option value={wall.materialId}>{wall.materialId.slice(8).replaceAll("_"," ")}</option>}
+ 263 |           {WALL_FINISHES.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}
+ 264 |         </select>
+ 265 |         <button type="button" onClick={()=>setBrowseMaterials(v=>!v)} style={{padding:9,cursor:"pointer",width:"100%",marginTop:8}}>Browse scanned materials</button>
+ 266 |         {browseMaterials&&<MaterialLibraryBrowser target="wall" onSelect={id=>updateWall(wall.id,{materialId:id as WallMaterialId})} onClose={()=>setBrowseMaterials(false)}/>}
+ 267 |       </label>
+ 268 |       <button type="button" onClick={toggleCurve} style={{padding:"9px 12px",marginBottom:10,background:"#0f766e",color:"white",border:0,borderRadius:5,cursor:"pointer"}}>
+ 269 |         {wall.curveControl ? "Straighten wall" : "Convert to Curve"}
+ 270 |       </button>
+ 271 |       {wall.curveControl && <div style={{fontSize:11,marginBottom:8}}>Drag the teal control point in 2D to reshape the curve. Openings are not supported on curved walls yet.</div>}
+ 272 | 
+ 273 |       <div style={{ marginTop: 4, marginBottom: 12, fontSize: 11, color: "#64746a" }}>
+ 274 |         Edit dimensions in meters
+ 275 |       </div>
+ 276 | 
+ 277 |       <div style={{ display: "grid", gap: 10 }}>
+ 278 |         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 6 }}>
+ 279 |           {(["coordinates", "length"] as const).map((mode) => (
+ 280 |             <button
+ 281 |               key={mode}
+ 282 |               type="button"
+ 283 |               aria-pressed={editMode === mode}
+ 284 |               onClick={() => changeMode(mode)}
+ 285 |               style={{
+ 286 |                 padding: "9px 6px",
+ 287 |                 border: "1px solid #d7e0da",
+ 288 |                 borderRadius: 6,
+ 289 |                 background: editMode === mode ? "#164f41" : "#fff",
+ 290 |                 color: editMode === mode ? "#fff" : "#17251d",
+ 291 |                 fontWeight: 700,
+ 292 |                 fontSize: 11,
+ 293 |                 cursor: "pointer",
+ 294 |               }}
+ 295 |             >
+ 296 |               {mode === "coordinates" ? "Coordinates" : "Length"}
+ 297 |             </button>
+ 298 |           ))}
+ 299 |         </div>
+ 300 |         <div style={{ fontSize: 11, color: "#64746a", lineHeight: 1.5 }}>
+ 301 |           {editMode === "coordinates"
+ 302 |             ? "Set exact endpoints. Length updates automatically."
+ 303 |             : "Resize from the starting point, preserving direction."}
+ 304 |         </div>
+ 305 | 
+ 306 |         {editMode === "coordinates" && (
+ 307 |         <div style={{ fontSize: 11, fontWeight: 700, color: "#64746a" }}>
+ 308 |           POSITION — METERS
+ 309 |         </div>
+ 310 |         )}
+ 311 |         {editMode === "coordinates" && ([
+ 312 |           ["Start X", startX, setStartX],
+ 313 |           ["Start Y", startY, setStartY],
+ 314 |           ["End X", endX, setEndX],
+ 315 |           ["End Y", endY, setEndY],
+ 316 |         ] as const).map(([label, value, setter]) => (
+ 317 |           <label
+ 318 |             key={label}
+ 319 |             style={{ display: "grid", gap: 5, fontSize: 12, fontWeight: 600 }}
+ 320 |           >
+ 321 |             {label}
+ 322 |             <input
+ 323 |               type="number"
+ 324 |               step="0.001"
+ 325 |               value={value}
+ 326 |               onChange={(event) => setter(event.target.value)}
+ 327 |               style={fieldStyle}
+ 328 |             />
+ 329 |           </label>
+ 330 |         ))}
+ 331 | 
+ 332 |         {editMode === "length" && (
+ 333 |         <label style={{ display: "grid", gap: 5, fontSize: 12, fontWeight: 600 }}>
+ 334 |           Length (m)
+ 335 |           <input
+ 336 |             aria-label="Wall length in meters"
+ 337 |             type="number"
+ 338 |             min="0.1"
+ 339 |             max="1000"
+ 340 |             step="0.05"
+ 341 |             value={length}
+ 342 |             onChange={(event) => setLength(event.target.value)}
+ 343 |             style={fieldStyle}
+ 344 |           />
+ 345 |         </label>
+ 346 |         )}
+ 347 | 
+ 348 |         <label style={{ display: "grid", gap: 5, fontSize: 12, fontWeight: 600 }}>
+ 349 |           Thickness (m)
+ 350 |           <input
+ 351 |             aria-label="Wall thickness in meters"
+ 352 |             type="number"
+ 353 |             min="0.05"
+ 354 |             max="5"
+ 355 |             step="0.01"
+ 356 |             value={thickness}
+ 357 |             onChange={(event) => setThickness(event.target.value)}
+ 358 |             style={fieldStyle}
+ 359 |           />
+ 360 |         </label>
+ 361 | 
+ 362 |         <label style={{ display: "grid", gap: 5, fontSize: 12, fontWeight: 600 }}>
+ 363 |           Height (m)
+ 364 |           <input
+ 365 |             aria-label="Wall height in meters"
+ 366 |             type="number"
+ 367 |             min="0.1"
+ 368 |             max="100"
+ 369 |             step="0.1"
+ 370 |             value={height}
+ 371 |             onChange={(event) => setHeight(event.target.value)}
+ 372 |             style={fieldStyle}
+ 373 |           />
+ 374 |         </label>
+ 375 | 
+ 376 |         <button
+ 377 |           type="button"
+ 378 |           onClick={applyChanges}
+ 379 |           style={{
+ 380 |             padding: "10px 12px",
+ 381 |             border: 0,
+ 382 |             borderRadius: 6,
+ 383 |             background: "#164f41",
+ 384 |             color: "#fff",
+ 385 |             fontSize: 12,
+ 386 |             fontWeight: 700,
+ 387 |             cursor: "pointer",
+ 388 |           }}
+ 389 |         >
+ 390 |           Apply changes
+ 391 |         </button>
+ 392 |         <button
+ 393 |           type="button"
+ 394 |           onClick={resetFields}
+ 395 |           style={{
+ 396 |             padding: "9px 12px",
+ 397 |             border: "1px solid #d7e0da",
+ 398 |             borderRadius: 6,
+ 399 |             background: "#fff",
+ 400 |             color: "#17251d",
+ 401 |             fontSize: 12,
+ 402 |             fontWeight: 600,
+ 403 |             cursor: "pointer",
+ 404 |           }}
+ 405 |         >
+ 406 |           Reset changes
+ 407 |         </button>
+ 408 | 
+ 409 |         {message && (
+ 410 |           <div role="status" style={{ fontSize: 11, lineHeight: 1.5, color: message === "Wall updated." ? "#166534" : "#b45309" }}>
+ 411 |             {message}
+ 412 |           </div>
+ 413 |         )}
+ 414 |       </div>
+ 415 |     </details>
+ 416 |   );
+ 417 | }

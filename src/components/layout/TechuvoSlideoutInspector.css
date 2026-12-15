@@ -1,0 +1,48 @@
+/* Dedicated left-viewport inspector. Overrides legacy inspector layouts without altering geometry. */
+.architect-app .techuvo-viewport-pane--blueprint.techuvo-slideout-workspace {
+  display:block !important; position:relative !important; overflow:hidden !important;
+  min-width:0; min-height:0; background:#f8faf9;
+}
+.architect-app .techuvo-slideout-workspace > .techuvo-plan-live {
+  position:absolute !important; inset:44px 0 0 !important; width:100% !important;
+  height:auto !important; max-height:none !important; min-height:0 !important;
+  display:block !important; visibility:visible !important; pointer-events:auto !important;
+}
+.architect-app .techuvo-slideout-plan-header {
+  position:absolute; inset:0 0 auto; height:44px; z-index:8;
+  display:flex; align-items:center; justify-content:space-between; gap:8px;
+  padding:0 12px; box-sizing:border-box; border-bottom:1px solid #dfe5e5;
+  background:#f9faf9; color:#263a36; font-size:13px; font-weight:650;
+}
+.architect-app .techuvo-slideout-plan-tools {display:flex; align-items:center; gap:6px;}
+.architect-app .techuvo-slideout-plan-tools button,
+.architect-app .techuvo-slideout-heading button {
+  background:#fff; color:#31463f; border:1px solid #dce3e1;
+  border-radius:8px; min-height:30px; padding:5px 9px; cursor:pointer;
+  font:inherit; font-size:12px;
+}
+.architect-app .techuvo-slideout-inspector {
+  position:absolute !important; inset:44px 0 0 auto !important;
+  z-index:20 !important; width:min(340px, 85%) !important;
+  height:auto !important; max-height:none !important; min-height:0 !important;
+  box-sizing:border-box; display:flex !important; flex-direction:column;
+  padding:0 !important; margin:0 !important;
+  background:#fff; color:#273830;
+  border-left:1px solid #dbe2df; border-radius:0 !important;
+  box-shadow:-12px 0 30px rgba(25,40,34,.10); overflow:hidden !important;
+}
+.architect-app .techuvo-slideout-heading {
+  flex:0 0 64px; display:flex; align-items:center; justify-content:space-between;
+  gap:8px; padding:10px 14px; box-sizing:border-box;
+  border-bottom:1px solid #ebefed;
+}
+.architect-app .techuvo-slideout-heading span {font-size:9px; letter-spacing:.10em; font-weight:700; color:#7a8b83;}
+.architect-app .techuvo-slideout-heading h2 {font-size:17px; margin:3px 0 0; line-height:1.2; color:#24352d;}
+.architect-app .techuvo-slideout-heading button {padding:5px; display:grid; place-items:center; min-width:30px;}
+.architect-app .techuvo-slideout-content {flex:1; min-height:0; overflow-y:auto; overscroll-behavior:contain; padding:16px 14px 32px; box-sizing:border-box;}
+.architect-app .techuvo-slideout-content * {max-width:100%;box-sizing:border-box;}
+.architect-app .techuvo-slideout-content input, .architect-app .techuvo-slideout-content select {min-width:0;}
+.architect-app .techuvo-slideout-delete {margin-top:22px; padding:10px 0; background:transparent; color:#ad3333; border:0; font-size:12px; cursor:pointer;}
+@media(max-width:650px) {
+  .architect-app .techuvo-slideout-inspector {width:min(340px, 94%) !important;}
+}

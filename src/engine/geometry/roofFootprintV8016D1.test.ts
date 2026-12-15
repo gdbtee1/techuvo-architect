@@ -1,0 +1,13 @@
+import {it,expect} from 'vitest';
+import type {FloorPlan,Wall} from '../../types/architecture';
+import {compileRoofFootprintV8016D1 as compile} from './roofFootprintV8016D1';
+const loop=(p:number[][]):Wall[]=>p.map((a,i)=>({id:`w${i}`,start:{x:a[0],y:a[1]},end:{x:p[(i+1)%p.length][0],y:p[(i+1)%p.length][1]},height:3,thickness:.2}));
+const rect=(w=10)=>loop([[0,0],[w,0],[w,10],[0,10]]);
+const plan=(walls:Wall[]):FloorPlan=>({id:'p',name:'Custom',units:'meters',walls,openings:[],sceneObjects:[],createdAt:'x',updatedAt:'x'});
+it('accepts rectangular footprint',()=>{const r=compile(plan(rect()));expect(r.accepted).toBe(true);expect(r.levels[0].enclosedArea).toBeCloseTo(100);});
+it('preserves concave footprint',()=>{const r=compile(plan(loop([[0,0],[10,0],[10,4],[4,4],[4,10],[0,10]])));expect(r.accepted).toBe(true);expect(r.levels[0].enclosedArea).toBeCloseTo(64);});
+it('preserves angled footprint',()=>{const r=compile(plan(loop([[0,0],[6,2],[4,8],[-2,6]])));expect(r.accepted).toBe(true);expect(r.levels[0].enclosedArea).toBeCloseTo(40);});
+it('rejects open sketch',()=>expect(compile(plan(rect().slice(0,3))).accepted).toBe(false));
+it('uses live active geometry',()=>{const p=plan(rect(12));p.activeLevelId='g';p.levels=[{id:'g',name:'Ground',index:0,elevation:0,height:3,walls:rect(),openings:[],sceneObjects:[]}];const r=compile(p);expect(r.accepted).toBe(true);expect(r.levels[0].enclosedArea).toBeCloseTo(120);});
+it('rejects invalid level height',()=>{const p=plan(rect());p.activeLevelId='g';p.levels=[{id:'g',name:'Ground',index:0,elevation:0,height:0,walls:rect(),openings:[],sceneObjects:[]}];expect(compile(p).accepted).toBe(false);});
+it('does not mutate source',()=>{const p=plan(rect());const before=JSON.stringify(p);compile(p);expect(JSON.stringify(p)).toBe(before);});

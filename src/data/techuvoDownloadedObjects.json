@@ -1,0 +1,702 @@
+[
+  {
+    "id": "Chandelier_01",
+    "name": "Chandelier 01",
+    "category": "Lighting",
+    "path": "asset-library/models/Chandelier_01/Chandelier_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Chandelier_01"
+  },
+  {
+    "id": "ArmChair_01",
+    "name": "Arm Chair 01",
+    "category": "Furniture",
+    "path": "asset-library/models/ArmChair_01/ArmChair_01_1k.gltf",
+    "source": "https://polyhaven.com/a/ArmChair_01"
+  },
+  {
+    "id": "BarberShopChair_01",
+    "name": "Barber Shop Chair 01",
+    "category": "Furniture",
+    "path": "asset-library/models/BarberShopChair_01/BarberShopChair_01_1k.gltf",
+    "source": "https://polyhaven.com/a/BarberShopChair_01"
+  },
+  {
+    "id": "Barrel_01",
+    "name": "Barrel_01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/Barrel_01/Barrel_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Barrel_01"
+  },
+  {
+    "id": "Barrel_02",
+    "name": "Barrel 02",
+    "category": "Decor & Other",
+    "path": "asset-library/models/Barrel_02/Barrel_02_1k.gltf",
+    "source": "https://polyhaven.com/a/Barrel_02"
+  },
+  {
+    "id": "Camera_01",
+    "name": "Camera 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/Camera_01/Camera_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Camera_01"
+  },
+  {
+    "id": "CashRegister_01",
+    "name": "Cash Register 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/CashRegister_01/CashRegister_01_1k.gltf",
+    "source": "https://polyhaven.com/a/CashRegister_01"
+  },
+  {
+    "id": "Chandelier_02",
+    "name": "Chandelier 02",
+    "category": "Lighting",
+    "path": "asset-library/models/Chandelier_02/Chandelier_02_1k.gltf",
+    "source": "https://polyhaven.com/a/Chandelier_02"
+  },
+  {
+    "id": "Chandelier_03",
+    "name": "Chandelier 03",
+    "category": "Lighting",
+    "path": "asset-library/models/Chandelier_03/Chandelier_03_1k.gltf",
+    "source": "https://polyhaven.com/a/Chandelier_03"
+  },
+  {
+    "id": "CheeseBox_01",
+    "name": "CheeseBox_01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/CheeseBox_01/CheeseBox_01_1k.gltf",
+    "source": "https://polyhaven.com/a/CheeseBox_01"
+  },
+  {
+    "id": "ClassicConsole_01",
+    "name": "Classic Console 01",
+    "category": "Furniture",
+    "path": "asset-library/models/ClassicConsole_01/ClassicConsole_01_1k.gltf",
+    "source": "https://polyhaven.com/a/ClassicConsole_01"
+  },
+  {
+    "id": "ClassicNightstand_01",
+    "name": "Classic Nightstand 01",
+    "category": "Bedroom",
+    "path": "asset-library/models/ClassicNightstand_01/ClassicNightstand_01_1k.gltf",
+    "source": "https://polyhaven.com/a/ClassicNightstand_01"
+  },
+  {
+    "id": "CoffeeCart_01",
+    "name": "Coffee Cart 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/CoffeeCart_01/CoffeeCart_01_1k.gltf",
+    "source": "https://polyhaven.com/a/CoffeeCart_01"
+  },
+  {
+    "id": "CoffeeTable_01",
+    "name": "Coffee Table 01",
+    "category": "Furniture",
+    "path": "asset-library/models/CoffeeTable_01/CoffeeTable_01_1k.gltf",
+    "source": "https://polyhaven.com/a/CoffeeTable_01"
+  },
+  {
+    "id": "Drill_01",
+    "name": "Drill 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/Drill_01/Drill_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Drill_01"
+  },
+  {
+    "id": "GothicBed_01",
+    "name": "Gothic Bed 01",
+    "category": "Bedroom",
+    "path": "asset-library/models/GothicBed_01/GothicBed_01_1k.gltf",
+    "source": "https://polyhaven.com/a/GothicBed_01"
+  },
+  {
+    "id": "GothicCabinet_01",
+    "name": "Gothic Cabinet 01",
+    "category": "Furniture",
+    "path": "asset-library/models/GothicCabinet_01/GothicCabinet_01_1k.gltf",
+    "source": "https://polyhaven.com/a/GothicCabinet_01"
+  },
+  {
+    "id": "GothicCommode_01",
+    "name": "Gothic Commode 01",
+    "category": "Bedroom",
+    "path": "asset-library/models/GothicCommode_01/GothicCommode_01_1k.gltf",
+    "source": "https://polyhaven.com/a/GothicCommode_01"
+  },
+  {
+    "id": "GreenChair_01",
+    "name": "Green Chair 01",
+    "category": "Furniture",
+    "path": "asset-library/models/GreenChair_01/GreenChair_01_1k.gltf",
+    "source": "https://polyhaven.com/a/GreenChair_01"
+  },
+  {
+    "id": "Lantern_01",
+    "name": "Lantern 01",
+    "category": "Lighting",
+    "path": "asset-library/models/Lantern_01/Lantern_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Lantern_01"
+  },
+  {
+    "id": "Megaphone_01",
+    "name": "Megaphone 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/Megaphone_01/Megaphone_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Megaphone_01"
+  },
+  {
+    "id": "Ottoman_01",
+    "name": "Ottoman 01",
+    "category": "Furniture",
+    "path": "asset-library/models/Ottoman_01/Ottoman_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Ottoman_01"
+  },
+  {
+    "id": "Rockingchair_01",
+    "name": "Rockingchair 01",
+    "category": "Furniture",
+    "path": "asset-library/models/Rockingchair_01/Rockingchair_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Rockingchair_01"
+  },
+  {
+    "id": "SchoolChair_01",
+    "name": "School Chair 01",
+    "category": "Furniture",
+    "path": "asset-library/models/SchoolChair_01/SchoolChair_01_1k.gltf",
+    "source": "https://polyhaven.com/a/SchoolChair_01"
+  },
+  {
+    "id": "SchoolDesk_01",
+    "name": "School Desk 01",
+    "category": "Furniture",
+    "path": "asset-library/models/SchoolDesk_01/SchoolDesk_01_1k.gltf",
+    "source": "https://polyhaven.com/a/SchoolDesk_01"
+  },
+  {
+    "id": "Shelf_01",
+    "name": "Shelf 01",
+    "category": "Furniture",
+    "path": "asset-library/models/Shelf_01/Shelf_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Shelf_01"
+  },
+  {
+    "id": "Sofa_01",
+    "name": "Sofa 01",
+    "category": "Furniture",
+    "path": "asset-library/models/Sofa_01/Sofa_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Sofa_01"
+  },
+  {
+    "id": "Television_01",
+    "name": "Television 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/Television_01/Television_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Television_01"
+  },
+  {
+    "id": "Ukulele_01",
+    "name": "Ukulele 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/Ukulele_01/Ukulele_01_1k.gltf",
+    "source": "https://polyhaven.com/a/Ukulele_01"
+  },
+  {
+    "id": "WetFloorSign_01",
+    "name": "Wet Floor Sign 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/WetFloorSign_01/WetFloorSign_01_1k.gltf",
+    "source": "https://polyhaven.com/a/WetFloorSign_01"
+  },
+  {
+    "id": "WoodenChair_01",
+    "name": "Wooden Chair 01",
+    "category": "Furniture",
+    "path": "asset-library/models/WoodenChair_01/WoodenChair_01_1k.gltf",
+    "source": "https://polyhaven.com/a/WoodenChair_01"
+  },
+  {
+    "id": "WoodenTable_01",
+    "name": "Wooden Table 01",
+    "category": "Furniture",
+    "path": "asset-library/models/WoodenTable_01/WoodenTable_01_1k.gltf",
+    "source": "https://polyhaven.com/a/WoodenTable_01"
+  },
+  {
+    "id": "WoodenTable_02",
+    "name": "Wooden Table 02",
+    "category": "Furniture",
+    "path": "asset-library/models/WoodenTable_02/WoodenTable_02_1k.gltf",
+    "source": "https://polyhaven.com/a/WoodenTable_02"
+  },
+  {
+    "id": "WoodenTable_03",
+    "name": "Wooden Table 03",
+    "category": "Furniture",
+    "path": "asset-library/models/WoodenTable_03/WoodenTable_03_1k.gltf",
+    "source": "https://polyhaven.com/a/WoodenTable_03"
+  },
+  {
+    "id": "adjustable_wrench",
+    "name": "Adjustable Wrench",
+    "category": "Furniture",
+    "path": "asset-library/models/adjustable_wrench/adjustable_wrench_1k.gltf",
+    "source": "https://polyhaven.com/a/adjustable_wrench"
+  },
+  {
+    "id": "alarm_clock_01",
+    "name": "Alarm Clock 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/alarm_clock_01/alarm_clock_01_1k.gltf",
+    "source": "https://polyhaven.com/a/alarm_clock_01"
+  },
+  {
+    "id": "all_purpose_cleaner",
+    "name": "All Purpose Cleaner",
+    "category": "Decor & Other",
+    "path": "asset-library/models/all_purpose_cleaner/all_purpose_cleaner_1k.gltf",
+    "source": "https://polyhaven.com/a/all_purpose_cleaner"
+  },
+  {
+    "id": "american_football",
+    "name": "American Football",
+    "category": "Decor & Other",
+    "path": "asset-library/models/american_football/american_football_1k.gltf",
+    "source": "https://polyhaven.com/a/american_football"
+  },
+  {
+    "id": "ammo_box",
+    "name": "Ammo Box",
+    "category": "Decor & Other",
+    "path": "asset-library/models/ammo_box/ammo_box_1k.gltf",
+    "source": "https://polyhaven.com/a/ammo_box"
+  },
+  {
+    "id": "anthurium_botany_01",
+    "name": "Anthurium Botany 01",
+    "category": "Landscape",
+    "path": "asset-library/models/anthurium_botany_01/anthurium_botany_01_1k.gltf",
+    "source": "https://polyhaven.com/a/anthurium_botany_01"
+  },
+  {
+    "id": "antique_ceramic_vase_01",
+    "name": "Antique Ceramic Vase 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/antique_ceramic_vase_01/antique_ceramic_vase_01_1k.gltf",
+    "source": "https://polyhaven.com/a/antique_ceramic_vase_01"
+  },
+  {
+    "id": "antique_estoc",
+    "name": "Antique Estoc",
+    "category": "Decor & Other",
+    "path": "asset-library/models/antique_estoc/antique_estoc_1k.gltf",
+    "source": "https://polyhaven.com/a/antique_estoc"
+  },
+  {
+    "id": "antique_katana_01",
+    "name": "Antique Katana 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/antique_katana_01/antique_katana_01_1k.gltf",
+    "source": "https://polyhaven.com/a/antique_katana_01"
+  },
+  {
+    "id": "bananas",
+    "name": "Bananas",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bananas/bananas_1k.gltf",
+    "source": "https://polyhaven.com/a/bananas"
+  },
+  {
+    "id": "bar_chair_round_01",
+    "name": "Bar Chair Round 01",
+    "category": "Furniture",
+    "path": "asset-library/models/bar_chair_round_01/bar_chair_round_01_1k.gltf",
+    "source": "https://polyhaven.com/a/bar_chair_round_01"
+  },
+  {
+    "id": "bark_debris_01",
+    "name": "Bark Debris 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bark_debris_01/bark_debris_01_1k.gltf",
+    "source": "https://polyhaven.com/a/bark_debris_01"
+  },
+  {
+    "id": "barrel_03",
+    "name": "Barrel 03",
+    "category": "Decor & Other",
+    "path": "asset-library/models/barrel_03/barrel_03_1k.gltf",
+    "source": "https://polyhaven.com/a/barrel_03"
+  },
+  {
+    "id": "barrel_stove",
+    "name": "Barrel Stove",
+    "category": "Decor & Other",
+    "path": "asset-library/models/barrel_stove/barrel_stove_1k.gltf",
+    "source": "https://polyhaven.com/a/barrel_stove"
+  },
+  {
+    "id": "baseball_01",
+    "name": "Baseball 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/baseball_01/baseball_01_1k.gltf",
+    "source": "https://polyhaven.com/a/baseball_01"
+  },
+  {
+    "id": "baseball_bat",
+    "name": "Baseball Bat",
+    "category": "Decor & Other",
+    "path": "asset-library/models/baseball_bat/baseball_bat_1k.gltf",
+    "source": "https://polyhaven.com/a/baseball_bat"
+  },
+  {
+    "id": "bench_vice_01",
+    "name": "Bench Vice 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bench_vice_01/bench_vice_01_1k.gltf",
+    "source": "https://polyhaven.com/a/bench_vice_01"
+  },
+  {
+    "id": "binder_notebook",
+    "name": "Binder Notebook",
+    "category": "Decor & Other",
+    "path": "asset-library/models/binder_notebook/binder_notebook_1k.gltf",
+    "source": "https://polyhaven.com/a/binder_notebook"
+  },
+  {
+    "id": "binoculars",
+    "name": "Binoculars",
+    "category": "Decor & Other",
+    "path": "asset-library/models/binoculars/binoculars_1k.gltf",
+    "source": "https://polyhaven.com/a/binoculars"
+  },
+  {
+    "id": "bleach_bottle",
+    "name": "Bleach Bottle",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bleach_bottle/bleach_bottle_1k.gltf",
+    "source": "https://polyhaven.com/a/bleach_bottle"
+  },
+  {
+    "id": "bolt_action_rifle_7_62",
+    "name": "Bolt Action Rifle 7.62",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bolt_action_rifle_7_62/bolt_action_rifle_7_62_1k.gltf",
+    "source": "https://polyhaven.com/a/bolt_action_rifle_7_62"
+  },
+  {
+    "id": "bolt_cutters_01",
+    "name": "Bolt Cutters 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bolt_cutters_01/bolt_cutters_01_1k.gltf",
+    "source": "https://polyhaven.com/a/bolt_cutters_01"
+  },
+  {
+    "id": "book_encyclopedia_set_01",
+    "name": "Book Encyclopedia Set 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf",
+    "source": "https://polyhaven.com/a/book_encyclopedia_set_01"
+  },
+  {
+    "id": "boombox",
+    "name": "Boombox",
+    "category": "Decor & Other",
+    "path": "asset-library/models/boombox/boombox_1k.gltf",
+    "source": "https://polyhaven.com/a/boombox"
+  },
+  {
+    "id": "boulder_01",
+    "name": "Boulder 01",
+    "category": "Landscape",
+    "path": "asset-library/models/boulder_01/boulder_01_1k.gltf",
+    "source": "https://polyhaven.com/a/boulder_01"
+  },
+  {
+    "id": "brass_blowtorch",
+    "name": "Brass Blowtorch",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_blowtorch/brass_blowtorch_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_blowtorch"
+  },
+  {
+    "id": "brass_candleholders",
+    "name": "Brass Candleholders",
+    "category": "Lighting",
+    "path": "asset-library/models/brass_candleholders/brass_candleholders_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_candleholders"
+  },
+  {
+    "id": "brass_diya_lantern",
+    "name": "Brass Diya Lantern",
+    "category": "Lighting",
+    "path": "asset-library/models/brass_diya_lantern/brass_diya_lantern_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_diya_lantern"
+  },
+  {
+    "id": "brass_goblets",
+    "name": "Brass Goblets",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_goblets/brass_goblets_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_goblets"
+  },
+  {
+    "id": "brass_pan_01",
+    "name": "Brass Pan 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_pan_01/brass_pan_01_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_pan_01"
+  },
+  {
+    "id": "brass_pot_01",
+    "name": "Brass Pot 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_pot_01/brass_pot_01_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_pot_01"
+  },
+  {
+    "id": "brass_pot_02",
+    "name": "Brass Pot 02",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_pot_02/brass_pot_02_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_pot_02"
+  },
+  {
+    "id": "brass_vase_01",
+    "name": "Brass Vase 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_vase_01/brass_vase_01_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_vase_01"
+  },
+  {
+    "id": "brass_vase_02",
+    "name": "Brass Vase 02",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_vase_02/brass_vase_02_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_vase_02"
+  },
+  {
+    "id": "brass_vase_03",
+    "name": "Brass Vase 03",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_vase_03/brass_vase_03_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_vase_03"
+  },
+  {
+    "id": "brass_vase_04",
+    "name": "Brass Vase 04",
+    "category": "Decor & Other",
+    "path": "asset-library/models/brass_vase_04/brass_vase_04_1k.gltf",
+    "source": "https://polyhaven.com/a/brass_vase_04"
+  },
+  {
+    "id": "bronze_ray_statue",
+    "name": "Bronze Ray Statue",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bronze_ray_statue/bronze_ray_statue_1k.gltf",
+    "source": "https://polyhaven.com/a/bronze_ray_statue"
+  },
+  {
+    "id": "bronze_shark_statue",
+    "name": "Bronze Shark Statue",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bronze_shark_statue/bronze_shark_statue_1k.gltf",
+    "source": "https://polyhaven.com/a/bronze_shark_statue"
+  },
+  {
+    "id": "bronze_whale_statue",
+    "name": "Bronze Whale Statue",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bronze_whale_statue/bronze_whale_statue_1k.gltf",
+    "source": "https://polyhaven.com/a/bronze_whale_statue"
+  },
+  {
+    "id": "bull_head",
+    "name": "Bull Head",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bull_head/bull_head_1k.gltf",
+    "source": "https://polyhaven.com/a/bull_head"
+  },
+  {
+    "id": "bunsen_burner",
+    "name": "Bunsen Burner",
+    "category": "Decor & Other",
+    "path": "asset-library/models/bunsen_burner/bunsen_burner_1k.gltf",
+    "source": "https://polyhaven.com/a/bunsen_burner"
+  },
+  {
+    "id": "caged_hanging_light",
+    "name": "Caged Hanging Light",
+    "category": "Lighting",
+    "path": "asset-library/models/caged_hanging_light/caged_hanging_light_1k.gltf",
+    "source": "https://polyhaven.com/a/caged_hanging_light"
+  },
+  {
+    "id": "calathea_orbifolia_01",
+    "name": "Calathea Orbifolia 01",
+    "category": "Landscape",
+    "path": "asset-library/models/calathea_orbifolia_01/calathea_orbifolia_01_1k.gltf",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  {
+    "id": "can_rusted",
+    "name": "Can Rusted",
+    "category": "Decor & Other",
+    "path": "asset-library/models/can_rusted/can_rusted_1k.gltf",
+    "source": "https://polyhaven.com/a/can_rusted"
+  },
+  {
+    "id": "cannon_01",
+    "name": "Cannon 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/cannon_01/cannon_01_1k.gltf",
+    "source": "https://polyhaven.com/a/cannon_01"
+  },
+  {
+    "id": "cardboard_box_01",
+    "name": "Cardboard Box 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/cardboard_box_01/cardboard_box_01_1k.gltf",
+    "source": "https://polyhaven.com/a/cardboard_box_01"
+  },
+  {
+    "id": "carrot_cake",
+    "name": "Carrot Cake",
+    "category": "Decor & Other",
+    "path": "asset-library/models/carrot_cake/carrot_cake_1k.gltf",
+    "source": "https://polyhaven.com/a/carrot_cake"
+  },
+  {
+    "id": "carved_wooden_elephant",
+    "name": "Carved Wooden Elephant",
+    "category": "Decor & Other",
+    "path": "asset-library/models/carved_wooden_elephant/carved_wooden_elephant_1k.gltf",
+    "source": "https://polyhaven.com/a/carved_wooden_elephant"
+  },
+  {
+    "id": "carved_wooden_plate",
+    "name": "Carved Wooden Plate",
+    "category": "Decor & Other",
+    "path": "asset-library/models/carved_wooden_plate/carved_wooden_plate_1k.gltf",
+    "source": "https://polyhaven.com/a/carved_wooden_plate"
+  },
+  {
+    "id": "cassette_player",
+    "name": "Cassette Player",
+    "category": "Decor & Other",
+    "path": "asset-library/models/cassette_player/cassette_player_1k.gltf",
+    "source": "https://polyhaven.com/a/cassette_player"
+  },
+  {
+    "id": "ceiling_fan",
+    "name": "Ceiling Fan",
+    "category": "Decor & Other",
+    "path": "asset-library/models/ceiling_fan/ceiling_fan_1k.gltf",
+    "source": "https://polyhaven.com/a/ceiling_fan"
+  },
+  {
+    "id": "celandine_01",
+    "name": "Celandine 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/celandine_01/celandine_01_1k.gltf",
+    "source": "https://polyhaven.com/a/celandine_01"
+  },
+  {
+    "id": "cement_bag",
+    "name": "Cement Bag",
+    "category": "Decor & Other",
+    "path": "asset-library/models/cement_bag/cement_bag_1k.gltf",
+    "source": "https://polyhaven.com/a/cement_bag"
+  },
+  {
+    "id": "ceramic_pot",
+    "name": "Ceramic Pot",
+    "category": "Decor & Other",
+    "path": "asset-library/models/ceramic_pot/ceramic_pot_1k.gltf",
+    "source": "https://polyhaven.com/a/ceramic_pot"
+  },
+  {
+    "id": "ceramic_vase_01",
+    "name": "Ceramic Vase 01",
+    "category": "Decor & Other",
+    "path": "asset-library/models/ceramic_vase_01/ceramic_vase_01_1k.gltf",
+    "source": "https://polyhaven.com/a/ceramic_vase_01"
+  },
+  {
+    "id": "ceramic_vase_02",
+    "name": "Ceramic Vase 02",
+    "category": "Decor & Other",
+    "path": "asset-library/models/ceramic_vase_02/ceramic_vase_02_1k.gltf",
+    "source": "https://polyhaven.com/a/ceramic_vase_02"
+  },
+  {
+    "id": "ceramic_vase_03",
+    "name": "Ceramic Vase 03",
+    "category": "Decor & Other",
+    "path": "asset-library/models/ceramic_vase_03/ceramic_vase_03_1k.gltf",
+    "source": "https://polyhaven.com/a/ceramic_vase_03"
+  },
+  {
+    "id": "ceramic_vase_04",
+    "name": "Ceramic Vase 04",
+    "category": "Decor & Other",
+    "path": "asset-library/models/ceramic_vase_04/ceramic_vase_04_1k.gltf",
+    "source": "https://polyhaven.com/a/ceramic_vase_04"
+  },
+  {
+    "id": "cheiridopsis_succulent",
+    "name": "Cheiridopsis Succulent",
+    "category": "Landscape",
+    "path": "asset-library/models/cheiridopsis_succulent/cheiridopsis_succulent_1k.gltf",
+    "source": "https://polyhaven.com/a/cheiridopsis_succulent"
+  },
+  {
+    "id": "chemistry_set",
+    "name": "Chemistry Set",
+    "category": "Decor & Other",
+    "path": "asset-library/models/chemistry_set/chemistry_set_1k.gltf",
+    "source": "https://polyhaven.com/a/chemistry_set"
+  },
+  {
+    "id": "chess_set",
+    "name": "Chess Set",
+    "category": "Decor & Other",
+    "path": "asset-library/models/chess_set/chess_set_1k.gltf",
+    "source": "https://polyhaven.com/a/chess_set"
+  },
+  {
+    "id": "chinese_armchair",
+    "name": "Chinese Armchair",
+    "category": "Furniture",
+    "path": "asset-library/models/chinese_armchair/chinese_armchair_1k.gltf",
+    "source": "https://polyhaven.com/a/chinese_armchair"
+  },
+  {
+    "id": "chinese_cabinet",
+    "name": "Chinese Cabinet",
+    "category": "Furniture",
+    "path": "asset-library/models/chinese_cabinet/chinese_cabinet_1k.gltf",
+    "source": "https://polyhaven.com/a/chinese_cabinet"
+  },
+  {
+    "id": "chinese_chandelier",
+    "name": "Chinese Chandelier",
+    "category": "Lighting",
+    "path": "asset-library/models/chinese_chandelier/chinese_chandelier_1k.gltf",
+    "source": "https://polyhaven.com/a/chinese_chandelier"
+  },
+  {
+    "id": "chinese_commode",
+    "name": "Chinese Commode",
+    "category": "Bedroom",
+    "path": "asset-library/models/chinese_commode/chinese_commode_1k.gltf",
+    "source": "https://polyhaven.com/a/chinese_commode"
+  },
+  {
+    "id": "chinese_console_table",
+    "name": "Chinese Console Table",
+    "category": "Furniture",
+    "path": "asset-library/models/chinese_console_table/chinese_console_table_1k.gltf",
+    "source": "https://polyhaven.com/a/chinese_console_table"
+  }
+]

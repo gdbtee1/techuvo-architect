@@ -1,0 +1,3296 @@
+{
+  "id": "de2c9054-d666-5f9c-b0ff-ddc4af8c0f92",
+  "name": "Barndominium Estate \u2014 Deluxe (Concept)",
+  "units": "meters",
+  "walls": [
+    {
+      "id": "ff73c0d4-dc46-50ee-baf3-cc27c072c197",
+      "start": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "end": {
+        "x": 5.5,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "cf77a0c5-5694-5512-b823-4224e35c19e8",
+      "start": {
+        "x": 5.5,
+        "y": 0.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 1.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "c2f9862c-ca92-546a-a138-f1e19992926d",
+      "start": {
+        "x": 6.0,
+        "y": 1.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "db6ade40-6b20-5946-8e40-bf5e319ce5f1",
+      "start": {
+        "x": 6.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "c34fd22b-a506-5bd6-8efb-5cb954dd5018",
+      "start": {
+        "x": 0.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "9cb8e6c3-c3f1-5feb-be61-7ce685688d3a",
+      "start": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "end": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "b2916e21-0591-516a-a28d-4f8642569d9d",
+      "start": {
+        "x": 10.5,
+        "y": 0.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 4.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "9a308977-7815-5c52-a466-0de0703392d2",
+      "start": {
+        "x": 10.5,
+        "y": 4.5
+      },
+      "end": {
+        "x": 10.5,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "8500c3dc-794f-577e-8e1c-9e7f9eddae6f",
+      "start": {
+        "x": 10.5,
+        "y": 7.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 12.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "d1bd5750-c87b-50bc-8426-29ed27dc817b",
+      "start": {
+        "x": 10.5,
+        "y": 12.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 12.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "5a658435-344d-5211-b4a9-e893b962cb94",
+      "start": {
+        "x": 6.0,
+        "y": 12.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "6324589b-55c4-54fe-8928-b933ae82ba37",
+      "start": {
+        "x": 6.0,
+        "y": 1.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "8e06145d-decb-5818-8cba-56bc82c02bb0",
+      "start": {
+        "x": 6.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "bdf98b34-3678-5a50-a6be-fe009cfd87b3",
+      "start": {
+        "x": 13.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 13.0,
+        "y": 4.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "7676661b-70ca-5aa0-9d7a-1fa46739f337",
+      "start": {
+        "x": 13.0,
+        "y": 4.5
+      },
+      "end": {
+        "x": 10.5,
+        "y": 4.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "64b7588b-d22f-54c8-8b63-84c087808efa",
+      "start": {
+        "x": 10.5,
+        "y": 0.0
+      },
+      "end": {
+        "x": 13.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "db99958d-39d6-52cb-a3a1-35892a326356",
+      "start": {
+        "x": 13.0,
+        "y": 4.5
+      },
+      "end": {
+        "x": 13.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "dc5d0ebc-7521-5172-a706-f6478a15da22",
+      "start": {
+        "x": 13.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "435b006e-439c-5614-8922-a6e4b3d9b702",
+      "start": {
+        "x": 0.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 19.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "1a06f3e5-9860-59ce-afd1-624422e27fd5",
+      "start": {
+        "x": 0.0,
+        "y": 19.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 19.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "29a5c538-5eea-5bf3-8e13-5853a63301e2",
+      "start": {
+        "x": 6.0,
+        "y": 19.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 19.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "9f37b722-f716-570a-b9d8-209e250af5bb",
+      "start": {
+        "x": 10.5,
+        "y": 19.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 12.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "1e8884ef-dc02-50a9-8455-da45877446dd",
+      "start": {
+        "x": 13.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 13.0,
+        "y": 26.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "11586621-2293-5c0e-a9da-7ab274a66d29",
+      "start": {
+        "x": 13.0,
+        "y": 26.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 26.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "c29892aa-9136-5a07-9177-1061b9e13882",
+      "start": {
+        "x": 10.5,
+        "y": 26.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 23.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "31e23694-f456-575b-abbe-131dfd567880",
+      "start": {
+        "x": 10.5,
+        "y": 23.0
+      },
+      "end": {
+        "x": 10.5,
+        "y": 19.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "860553d1-539f-5294-9cae-09f48aea2ccc",
+      "start": {
+        "x": 6.0,
+        "y": 19.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 23.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "90ca2522-1186-54e4-8749-88b6bcf57ea4",
+      "start": {
+        "x": 6.0,
+        "y": 23.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 26.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "d73419e1-a4a5-5596-991d-6d2e0403e169",
+      "start": {
+        "x": 6.0,
+        "y": 26.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 26.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "0fa36661-75d1-5161-b608-63b44964a35b",
+      "start": {
+        "x": 0.0,
+        "y": 26.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 19.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "c40de720-1166-506d-852c-6809f0cd73fc",
+      "start": {
+        "x": 10.5,
+        "y": 23.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 23.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "698f9db0-23cd-5e2d-bd05-4971692f38e3",
+      "start": {
+        "x": 10.5,
+        "y": 26.0
+      },
+      "end": {
+        "x": 6.0,
+        "y": 26.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "4f2d874f-ab3f-5a2c-9dd6-0610afb73bd3",
+      "start": {
+        "x": 19.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 19.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "70953657-9516-50af-af2d-cd0af9ad9ee7",
+      "start": {
+        "x": 19.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 13.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "f58a0883-7b66-5c9c-903e-b22327ec57f8",
+      "start": {
+        "x": 13.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 19.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "962bb8b4-3177-5f0b-b454-ac17c70484e2",
+      "start": {
+        "x": 27.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 27.0,
+        "y": 7.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "6547bf63-071d-5a45-93cb-24aea66b349c",
+      "start": {
+        "x": 27.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 19.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "985c17fa-66f6-5f25-aba8-5a24837562f4",
+      "start": {
+        "x": 19.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 27.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "a2dacd75-b3ed-5e47-a36d-213cd48df441",
+      "start": {
+        "x": 27.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 27.0,
+        "y": 26.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    },
+    {
+      "id": "f922abf0-aa08-5eb5-8b9a-8d1b7a75d9a6",
+      "start": {
+        "x": 27.0,
+        "y": 26.0
+      },
+      "end": {
+        "x": 13.0,
+        "y": 26.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "walnut-panel"
+    }
+  ],
+  "openings": [
+    {
+      "id": "b8b883e1-90f3-5600-a526-b963d352e86c",
+      "wallId": "c2f9862c-ca92-546a-a138-f1e19992926d",
+      "type": "door",
+      "offset": 2.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "af39e18a-6335-5bb6-9490-55fe964003e1",
+      "wallId": "b2916e21-0591-516a-a28d-4f8642569d9d",
+      "type": "door",
+      "offset": 1.725,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "9114b6c4-a435-5739-b328-7a4f22009ed2",
+      "wallId": "9a308977-7815-5c52-a466-0de0703392d2",
+      "type": "door",
+      "offset": 0.725,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "33a4b7fe-835e-5a01-9c38-1359f3b135ca",
+      "wallId": "db6ade40-6b20-5946-8e40-bf5e319ce5f1",
+      "type": "door",
+      "offset": 2.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "3979b2e1-be50-5000-828d-2b115575cbf6",
+      "wallId": "8500c3dc-794f-577e-8e1c-9e7f9eddae6f",
+      "type": "door",
+      "offset": 1.975,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "065a5d08-32ff-52f8-abf2-2d92abf983bc",
+      "wallId": "1a06f3e5-9860-59ce-afd1-624422e27fd5",
+      "type": "door",
+      "offset": 2.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "937bd736-4713-5a54-87bf-e83dc7840d74",
+      "wallId": "29a5c538-5eea-5bf3-8e13-5853a63301e2",
+      "type": "door",
+      "offset": 1.725,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "f1e4f247-7a36-5b78-812c-fabc1e8d9309",
+      "wallId": "c29892aa-9136-5a07-9177-1061b9e13882",
+      "type": "door",
+      "offset": 0.975,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "95e71045-7ae8-528c-8041-2f05c23240c6",
+      "wallId": "db99958d-39d6-52cb-a3a1-35892a326356",
+      "type": "door",
+      "offset": 0.725,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "47ae4767-5ce4-5767-b9f6-8fee03b8a819",
+      "wallId": "4f2d874f-ab3f-5a2c-9dd6-0610afb73bd3",
+      "type": "door",
+      "offset": 2.675,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "94fd5f27-0170-5aff-83f4-7edd7888282c",
+      "wallId": "1e8884ef-dc02-50a9-8455-da45877446dd",
+      "type": "door",
+      "offset": 8.675,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "ea9f4f63-b0fe-53bf-9319-0c3730d88860",
+      "wallId": "ff73c0d4-dc46-50ee-baf3-cc27c072c197",
+      "type": "door",
+      "offset": 1.5,
+      "width": 2.0,
+      "height": 2.7,
+      "sillHeight": 0
+    },
+    {
+      "id": "42e46b04-8fdc-5051-a112-1030b8b5e3d3",
+      "wallId": "c34fd22b-a506-5bd6-8efb-5cb954dd5018",
+      "type": "window",
+      "offset": 2.2,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "3759bec6-7ffb-5a72-9351-8d4d047335c7",
+      "wallId": "435b006e-439c-5614-8922-a6e4b3d9b702",
+      "type": "window",
+      "offset": 3.4,
+      "width": 5.2,
+      "height": 2.3,
+      "sillHeight": 0.18
+    },
+    {
+      "id": "f1299a3a-3a68-53c7-b8a8-64682eb862cb",
+      "wallId": "11586621-2293-5c0e-a9da-7ab274a66d29",
+      "type": "window",
+      "offset": 1.25,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "2bac7176-67c8-5c36-9704-448bb3ea0713",
+      "wallId": "0fa36661-75d1-5161-b608-63b44964a35b",
+      "type": "window",
+      "offset": 2.35,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "c3ef3434-f613-5f2a-8e47-5b2c59c06f54",
+      "wallId": "f58a0883-7b66-5c9c-903e-b22327ec57f8",
+      "type": "window",
+      "offset": 2.2,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "6be862dd-c63d-50e9-8413-ceb519d4cbd5",
+      "wallId": "a2dacd75-b3ed-5e47-a36d-213cd48df441",
+      "type": "window",
+      "offset": 8.7,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    }
+  ],
+  "spaces": [
+    {
+      "id": "7a3e34f5-164f-5542-a2cb-9cf53e1ba4cf",
+      "name": "Barn Arrival & Entry",
+      "kind": "interior",
+      "techuvoRole": "foyer",
+      "boundary": [
+        {
+          "x": 0.5,
+          "y": 0.0
+        },
+        {
+          "x": 5.5,
+          "y": 0.0
+        },
+        {
+          "x": 6.0,
+          "y": 1.0
+        },
+        {
+          "x": 6.0,
+          "y": 7.0
+        },
+        {
+          "x": 0.0,
+          "y": 7.0
+        },
+        {
+          "x": 0.0,
+          "y": 1.0
+        }
+      ],
+      "floor": {
+        "materialId": "stone-travertine",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "84439f1b-b343-50b5-a6a4-6b62c4124852",
+      "name": "Residential Stair Hall",
+      "kind": "interior",
+      "techuvoRole": "stair",
+      "boundary": [
+        {
+          "x": 10.5,
+          "y": 0.0
+        },
+        {
+          "x": 10.5,
+          "y": 12.0
+        },
+        {
+          "x": 6.0,
+          "y": 12.0
+        },
+        {
+          "x": 6.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "stone-travertine",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": true,
+      "visible": true
+    },
+    {
+      "id": "daa995f8-83ef-5c10-b416-966fa905993b",
+      "name": "Butler Pantry",
+      "kind": "interior",
+      "techuvoRole": "pantry",
+      "boundary": [
+        {
+          "x": 13.0,
+          "y": 0.0
+        },
+        {
+          "x": 13.0,
+          "y": 4.5
+        },
+        {
+          "x": 10.5,
+          "y": 4.5
+        },
+        {
+          "x": 10.5,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "ba5581d7-481f-5985-8392-6555944de51e",
+      "name": "Barn Mudroom",
+      "kind": "interior",
+      "techuvoRole": "mudroom",
+      "boundary": [
+        {
+          "x": 13.0,
+          "y": 4.5
+        },
+        {
+          "x": 13.0,
+          "y": 7.0
+        },
+        {
+          "x": 10.5,
+          "y": 7.0
+        },
+        {
+          "x": 10.5,
+          "y": 4.5
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "07206d07-7210-533f-91f5-6e4c9976e146",
+      "name": "Open High-Bay Living \u00b7 Kitchen \u00b7 Hearth",
+      "kind": "interior",
+      "techuvoRole": "living",
+      "boundary": [
+        {
+          "x": 6.0,
+          "y": 12.0
+        },
+        {
+          "x": 10.5,
+          "y": 12.0
+        },
+        {
+          "x": 10.5,
+          "y": 19.0
+        },
+        {
+          "x": 6.0,
+          "y": 19.0
+        },
+        {
+          "x": 0.0,
+          "y": 19.0
+        },
+        {
+          "x": 0.0,
+          "y": 7.0
+        },
+        {
+          "x": 6.0,
+          "y": 7.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "19dbef77-f339-54c7-9a7d-260aef9749ef",
+      "name": "Residential Gallery",
+      "kind": "interior",
+      "techuvoRole": "hall",
+      "boundary": [
+        {
+          "x": 13.0,
+          "y": 7.0
+        },
+        {
+          "x": 13.0,
+          "y": 26.0
+        },
+        {
+          "x": 10.5,
+          "y": 26.0
+        },
+        {
+          "x": 10.5,
+          "y": 7.0
+        }
+      ],
+      "floor": {
+        "materialId": "stone-travertine",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "306058e3-1f83-5a74-aedd-e60a1ca698a2",
+      "name": "Primary Bedroom",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": 6.0,
+          "y": 19.0
+        },
+        {
+          "x": 6.0,
+          "y": 26.0
+        },
+        {
+          "x": 0.0,
+          "y": 26.0
+        },
+        {
+          "x": 0.0,
+          "y": 19.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "1f0e841e-54b2-5b5d-adaf-c35d5a7a5834",
+      "name": "Primary Spa",
+      "kind": "interior",
+      "techuvoRole": "bath",
+      "boundary": [
+        {
+          "x": 10.5,
+          "y": 19.0
+        },
+        {
+          "x": 10.5,
+          "y": 23.0
+        },
+        {
+          "x": 6.0,
+          "y": 23.0
+        },
+        {
+          "x": 6.0,
+          "y": 19.0
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "4e36daeb-5f4e-5068-b844-bd9039544f85",
+      "name": "Walk-In Wardrobe",
+      "kind": "interior",
+      "techuvoRole": "closet",
+      "boundary": [
+        {
+          "x": 10.5,
+          "y": 23.0
+        },
+        {
+          "x": 10.5,
+          "y": 26.0
+        },
+        {
+          "x": 6.0,
+          "y": 26.0
+        },
+        {
+          "x": 6.0,
+          "y": 23.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "392c9a86-2161-5b06-b0d4-1e3bf386d402",
+      "name": "Security & Equipment Office",
+      "kind": "interior",
+      "techuvoRole": "office",
+      "boundary": [
+        {
+          "x": 19.0,
+          "y": 0.0
+        },
+        {
+          "x": 19.0,
+          "y": 7.0
+        },
+        {
+          "x": 13.0,
+          "y": 7.0
+        },
+        {
+          "x": 13.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "e55bdc81-7a8f-5ff3-90b7-532fcb2ed481",
+      "name": "Equipment Workshop",
+      "kind": "garage",
+      "techuvoRole": "garage",
+      "boundary": [
+        {
+          "x": 27.0,
+          "y": 0.0
+        },
+        {
+          "x": 27.0,
+          "y": 7.0
+        },
+        {
+          "x": 19.0,
+          "y": 7.0
+        },
+        {
+          "x": 19.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "8a2db0dd-bc39-59ac-ab06-d8b4cdf89009",
+      "name": "Future Flexible Studio / Crop-Ready Wing",
+      "kind": "interior",
+      "techuvoRole": "crop",
+      "boundary": [
+        {
+          "x": 27.0,
+          "y": 7.0
+        },
+        {
+          "x": 27.0,
+          "y": 26.0
+        },
+        {
+          "x": 13.0,
+          "y": 26.0
+        },
+        {
+          "x": 13.0,
+          "y": 7.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "39dcf3c4-239c-55fd-89c7-a2d73c37dbd8",
+      "name": "Rear Covered Loading",
+      "kind": "patio",
+      "techuvoRole": "patio",
+      "boundary": [
+        {
+          "x": 27.0,
+          "y": 26.0
+        },
+        {
+          "x": 27.0,
+          "y": 30.0
+        },
+        {
+          "x": 13.0,
+          "y": 30.0
+        },
+        {
+          "x": 13.0,
+          "y": 26.0
+        }
+      ],
+      "floor": {
+        "materialId": "outdoor-pavers",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    }
+  ],
+  "sceneObjects": [
+    {
+      "id": "bd66c18b-251d-5472-9b34-b034dcfbc6d9",
+      "assetId": "modern-sofa",
+      "position": {
+        "x": 5.571,
+        "y": 13.571
+      },
+      "rotation": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  ],
+  "levels": [
+    {
+      "id": "18a5c8ba-d37b-574f-bfd1-4eb9afa112e8",
+      "name": "Ground Floor",
+      "index": 0,
+      "elevation": 0,
+      "height": 3.6,
+      "walls": [
+        {
+          "id": "ff73c0d4-dc46-50ee-baf3-cc27c072c197",
+          "start": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "end": {
+            "x": 5.5,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "cf77a0c5-5694-5512-b823-4224e35c19e8",
+          "start": {
+            "x": 5.5,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 1.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "c2f9862c-ca92-546a-a138-f1e19992926d",
+          "start": {
+            "x": 6.0,
+            "y": 1.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "db6ade40-6b20-5946-8e40-bf5e319ce5f1",
+          "start": {
+            "x": 6.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "c34fd22b-a506-5bd6-8efb-5cb954dd5018",
+          "start": {
+            "x": 0.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "9cb8e6c3-c3f1-5feb-be61-7ce685688d3a",
+          "start": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "end": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "b2916e21-0591-516a-a28d-4f8642569d9d",
+          "start": {
+            "x": 10.5,
+            "y": 0.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 4.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "9a308977-7815-5c52-a466-0de0703392d2",
+          "start": {
+            "x": 10.5,
+            "y": 4.5
+          },
+          "end": {
+            "x": 10.5,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "8500c3dc-794f-577e-8e1c-9e7f9eddae6f",
+          "start": {
+            "x": 10.5,
+            "y": 7.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "d1bd5750-c87b-50bc-8426-29ed27dc817b",
+          "start": {
+            "x": 10.5,
+            "y": 12.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "5a658435-344d-5211-b4a9-e893b962cb94",
+          "start": {
+            "x": 6.0,
+            "y": 12.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "6324589b-55c4-54fe-8928-b933ae82ba37",
+          "start": {
+            "x": 6.0,
+            "y": 1.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "8e06145d-decb-5818-8cba-56bc82c02bb0",
+          "start": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "bdf98b34-3678-5a50-a6be-fe009cfd87b3",
+          "start": {
+            "x": 13.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 13.0,
+            "y": 4.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "7676661b-70ca-5aa0-9d7a-1fa46739f337",
+          "start": {
+            "x": 13.0,
+            "y": 4.5
+          },
+          "end": {
+            "x": 10.5,
+            "y": 4.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "64b7588b-d22f-54c8-8b63-84c087808efa",
+          "start": {
+            "x": 10.5,
+            "y": 0.0
+          },
+          "end": {
+            "x": 13.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "db99958d-39d6-52cb-a3a1-35892a326356",
+          "start": {
+            "x": 13.0,
+            "y": 4.5
+          },
+          "end": {
+            "x": 13.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "dc5d0ebc-7521-5172-a706-f6478a15da22",
+          "start": {
+            "x": 13.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "435b006e-439c-5614-8922-a6e4b3d9b702",
+          "start": {
+            "x": 0.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 19.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "1a06f3e5-9860-59ce-afd1-624422e27fd5",
+          "start": {
+            "x": 0.0,
+            "y": 19.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 19.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "29a5c538-5eea-5bf3-8e13-5853a63301e2",
+          "start": {
+            "x": 6.0,
+            "y": 19.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 19.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "9f37b722-f716-570a-b9d8-209e250af5bb",
+          "start": {
+            "x": 10.5,
+            "y": 19.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "1e8884ef-dc02-50a9-8455-da45877446dd",
+          "start": {
+            "x": 13.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 13.0,
+            "y": 26.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "11586621-2293-5c0e-a9da-7ab274a66d29",
+          "start": {
+            "x": 13.0,
+            "y": 26.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 26.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "c29892aa-9136-5a07-9177-1061b9e13882",
+          "start": {
+            "x": 10.5,
+            "y": 26.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 23.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "31e23694-f456-575b-abbe-131dfd567880",
+          "start": {
+            "x": 10.5,
+            "y": 23.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 19.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "860553d1-539f-5294-9cae-09f48aea2ccc",
+          "start": {
+            "x": 6.0,
+            "y": 19.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 23.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "90ca2522-1186-54e4-8749-88b6bcf57ea4",
+          "start": {
+            "x": 6.0,
+            "y": 23.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 26.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "d73419e1-a4a5-5596-991d-6d2e0403e169",
+          "start": {
+            "x": 6.0,
+            "y": 26.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 26.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "0fa36661-75d1-5161-b608-63b44964a35b",
+          "start": {
+            "x": 0.0,
+            "y": 26.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 19.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "c40de720-1166-506d-852c-6809f0cd73fc",
+          "start": {
+            "x": 10.5,
+            "y": 23.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 23.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "698f9db0-23cd-5e2d-bd05-4971692f38e3",
+          "start": {
+            "x": 10.5,
+            "y": 26.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 26.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "4f2d874f-ab3f-5a2c-9dd6-0610afb73bd3",
+          "start": {
+            "x": 19.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 19.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "70953657-9516-50af-af2d-cd0af9ad9ee7",
+          "start": {
+            "x": 19.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 13.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "f58a0883-7b66-5c9c-903e-b22327ec57f8",
+          "start": {
+            "x": 13.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 19.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "962bb8b4-3177-5f0b-b454-ac17c70484e2",
+          "start": {
+            "x": 27.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 27.0,
+            "y": 7.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "6547bf63-071d-5a45-93cb-24aea66b349c",
+          "start": {
+            "x": 27.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 19.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "985c17fa-66f6-5f25-aba8-5a24837562f4",
+          "start": {
+            "x": 19.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 27.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "a2dacd75-b3ed-5e47-a36d-213cd48df441",
+          "start": {
+            "x": 27.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 27.0,
+            "y": 26.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "f922abf0-aa08-5eb5-8b9a-8d1b7a75d9a6",
+          "start": {
+            "x": 27.0,
+            "y": 26.0
+          },
+          "end": {
+            "x": 13.0,
+            "y": 26.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "walnut-panel"
+        }
+      ],
+      "openings": [
+        {
+          "id": "b8b883e1-90f3-5600-a526-b963d352e86c",
+          "wallId": "c2f9862c-ca92-546a-a138-f1e19992926d",
+          "type": "door",
+          "offset": 2.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "af39e18a-6335-5bb6-9490-55fe964003e1",
+          "wallId": "b2916e21-0591-516a-a28d-4f8642569d9d",
+          "type": "door",
+          "offset": 1.725,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "9114b6c4-a435-5739-b328-7a4f22009ed2",
+          "wallId": "9a308977-7815-5c52-a466-0de0703392d2",
+          "type": "door",
+          "offset": 0.725,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "33a4b7fe-835e-5a01-9c38-1359f3b135ca",
+          "wallId": "db6ade40-6b20-5946-8e40-bf5e319ce5f1",
+          "type": "door",
+          "offset": 2.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "3979b2e1-be50-5000-828d-2b115575cbf6",
+          "wallId": "8500c3dc-794f-577e-8e1c-9e7f9eddae6f",
+          "type": "door",
+          "offset": 1.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "065a5d08-32ff-52f8-abf2-2d92abf983bc",
+          "wallId": "1a06f3e5-9860-59ce-afd1-624422e27fd5",
+          "type": "door",
+          "offset": 2.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "937bd736-4713-5a54-87bf-e83dc7840d74",
+          "wallId": "29a5c538-5eea-5bf3-8e13-5853a63301e2",
+          "type": "door",
+          "offset": 1.725,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "f1e4f247-7a36-5b78-812c-fabc1e8d9309",
+          "wallId": "c29892aa-9136-5a07-9177-1061b9e13882",
+          "type": "door",
+          "offset": 0.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "95e71045-7ae8-528c-8041-2f05c23240c6",
+          "wallId": "db99958d-39d6-52cb-a3a1-35892a326356",
+          "type": "door",
+          "offset": 0.725,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "47ae4767-5ce4-5767-b9f6-8fee03b8a819",
+          "wallId": "4f2d874f-ab3f-5a2c-9dd6-0610afb73bd3",
+          "type": "door",
+          "offset": 2.675,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "94fd5f27-0170-5aff-83f4-7edd7888282c",
+          "wallId": "1e8884ef-dc02-50a9-8455-da45877446dd",
+          "type": "door",
+          "offset": 8.675,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "ea9f4f63-b0fe-53bf-9319-0c3730d88860",
+          "wallId": "ff73c0d4-dc46-50ee-baf3-cc27c072c197",
+          "type": "door",
+          "offset": 1.5,
+          "width": 2.0,
+          "height": 2.7,
+          "sillHeight": 0
+        },
+        {
+          "id": "42e46b04-8fdc-5051-a112-1030b8b5e3d3",
+          "wallId": "c34fd22b-a506-5bd6-8efb-5cb954dd5018",
+          "type": "window",
+          "offset": 2.2,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "3759bec6-7ffb-5a72-9351-8d4d047335c7",
+          "wallId": "435b006e-439c-5614-8922-a6e4b3d9b702",
+          "type": "window",
+          "offset": 3.4,
+          "width": 5.2,
+          "height": 2.3,
+          "sillHeight": 0.18
+        },
+        {
+          "id": "f1299a3a-3a68-53c7-b8a8-64682eb862cb",
+          "wallId": "11586621-2293-5c0e-a9da-7ab274a66d29",
+          "type": "window",
+          "offset": 1.25,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "2bac7176-67c8-5c36-9704-448bb3ea0713",
+          "wallId": "0fa36661-75d1-5161-b608-63b44964a35b",
+          "type": "window",
+          "offset": 2.35,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "c3ef3434-f613-5f2a-8e47-5b2c59c06f54",
+          "wallId": "f58a0883-7b66-5c9c-903e-b22327ec57f8",
+          "type": "window",
+          "offset": 2.2,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "6be862dd-c63d-50e9-8413-ceb519d4cbd5",
+          "wallId": "a2dacd75-b3ed-5e47-a36d-213cd48df441",
+          "type": "window",
+          "offset": 8.7,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        }
+      ],
+      "sceneObjects": [
+        {
+          "id": "bd66c18b-251d-5472-9b34-b034dcfbc6d9",
+          "assetId": "modern-sofa",
+          "position": {
+            "x": 5.571,
+            "y": 13.571
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      ],
+      "spaces": [
+        {
+          "id": "7a3e34f5-164f-5542-a2cb-9cf53e1ba4cf",
+          "name": "Barn Arrival & Entry",
+          "kind": "interior",
+          "techuvoRole": "foyer",
+          "boundary": [
+            {
+              "x": 0.5,
+              "y": 0.0
+            },
+            {
+              "x": 5.5,
+              "y": 0.0
+            },
+            {
+              "x": 6.0,
+              "y": 1.0
+            },
+            {
+              "x": 6.0,
+              "y": 7.0
+            },
+            {
+              "x": 0.0,
+              "y": 7.0
+            },
+            {
+              "x": 0.0,
+              "y": 1.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "84439f1b-b343-50b5-a6a4-6b62c4124852",
+          "name": "Residential Stair Hall",
+          "kind": "interior",
+          "techuvoRole": "stair",
+          "boundary": [
+            {
+              "x": 10.5,
+              "y": 0.0
+            },
+            {
+              "x": 10.5,
+              "y": 12.0
+            },
+            {
+              "x": 6.0,
+              "y": 12.0
+            },
+            {
+              "x": 6.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": true,
+          "visible": true
+        },
+        {
+          "id": "daa995f8-83ef-5c10-b416-966fa905993b",
+          "name": "Butler Pantry",
+          "kind": "interior",
+          "techuvoRole": "pantry",
+          "boundary": [
+            {
+              "x": 13.0,
+              "y": 0.0
+            },
+            {
+              "x": 13.0,
+              "y": 4.5
+            },
+            {
+              "x": 10.5,
+              "y": 4.5
+            },
+            {
+              "x": 10.5,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "ba5581d7-481f-5985-8392-6555944de51e",
+          "name": "Barn Mudroom",
+          "kind": "interior",
+          "techuvoRole": "mudroom",
+          "boundary": [
+            {
+              "x": 13.0,
+              "y": 4.5
+            },
+            {
+              "x": 13.0,
+              "y": 7.0
+            },
+            {
+              "x": 10.5,
+              "y": 7.0
+            },
+            {
+              "x": 10.5,
+              "y": 4.5
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "07206d07-7210-533f-91f5-6e4c9976e146",
+          "name": "Open High-Bay Living \u00b7 Kitchen \u00b7 Hearth",
+          "kind": "interior",
+          "techuvoRole": "living",
+          "boundary": [
+            {
+              "x": 6.0,
+              "y": 12.0
+            },
+            {
+              "x": 10.5,
+              "y": 12.0
+            },
+            {
+              "x": 10.5,
+              "y": 19.0
+            },
+            {
+              "x": 6.0,
+              "y": 19.0
+            },
+            {
+              "x": 0.0,
+              "y": 19.0
+            },
+            {
+              "x": 0.0,
+              "y": 7.0
+            },
+            {
+              "x": 6.0,
+              "y": 7.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "19dbef77-f339-54c7-9a7d-260aef9749ef",
+          "name": "Residential Gallery",
+          "kind": "interior",
+          "techuvoRole": "hall",
+          "boundary": [
+            {
+              "x": 13.0,
+              "y": 7.0
+            },
+            {
+              "x": 13.0,
+              "y": 26.0
+            },
+            {
+              "x": 10.5,
+              "y": 26.0
+            },
+            {
+              "x": 10.5,
+              "y": 7.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "306058e3-1f83-5a74-aedd-e60a1ca698a2",
+          "name": "Primary Bedroom",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 6.0,
+              "y": 19.0
+            },
+            {
+              "x": 6.0,
+              "y": 26.0
+            },
+            {
+              "x": 0.0,
+              "y": 26.0
+            },
+            {
+              "x": 0.0,
+              "y": 19.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "1f0e841e-54b2-5b5d-adaf-c35d5a7a5834",
+          "name": "Primary Spa",
+          "kind": "interior",
+          "techuvoRole": "bath",
+          "boundary": [
+            {
+              "x": 10.5,
+              "y": 19.0
+            },
+            {
+              "x": 10.5,
+              "y": 23.0
+            },
+            {
+              "x": 6.0,
+              "y": 23.0
+            },
+            {
+              "x": 6.0,
+              "y": 19.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "4e36daeb-5f4e-5068-b844-bd9039544f85",
+          "name": "Walk-In Wardrobe",
+          "kind": "interior",
+          "techuvoRole": "closet",
+          "boundary": [
+            {
+              "x": 10.5,
+              "y": 23.0
+            },
+            {
+              "x": 10.5,
+              "y": 26.0
+            },
+            {
+              "x": 6.0,
+              "y": 26.0
+            },
+            {
+              "x": 6.0,
+              "y": 23.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "392c9a86-2161-5b06-b0d4-1e3bf386d402",
+          "name": "Security & Equipment Office",
+          "kind": "interior",
+          "techuvoRole": "office",
+          "boundary": [
+            {
+              "x": 19.0,
+              "y": 0.0
+            },
+            {
+              "x": 19.0,
+              "y": 7.0
+            },
+            {
+              "x": 13.0,
+              "y": 7.0
+            },
+            {
+              "x": 13.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "e55bdc81-7a8f-5ff3-90b7-532fcb2ed481",
+          "name": "Equipment Workshop",
+          "kind": "garage",
+          "techuvoRole": "garage",
+          "boundary": [
+            {
+              "x": 27.0,
+              "y": 0.0
+            },
+            {
+              "x": 27.0,
+              "y": 7.0
+            },
+            {
+              "x": 19.0,
+              "y": 7.0
+            },
+            {
+              "x": 19.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "8a2db0dd-bc39-59ac-ab06-d8b4cdf89009",
+          "name": "Future Flexible Studio / Crop-Ready Wing",
+          "kind": "interior",
+          "techuvoRole": "crop",
+          "boundary": [
+            {
+              "x": 27.0,
+              "y": 7.0
+            },
+            {
+              "x": 27.0,
+              "y": 26.0
+            },
+            {
+              "x": 13.0,
+              "y": 26.0
+            },
+            {
+              "x": 13.0,
+              "y": 7.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "39dcf3c4-239c-55fd-89c7-a2d73c37dbd8",
+          "name": "Rear Covered Loading",
+          "kind": "patio",
+          "techuvoRole": "patio",
+          "boundary": [
+            {
+              "x": 27.0,
+              "y": 26.0
+            },
+            {
+              "x": 27.0,
+              "y": 30.0
+            },
+            {
+              "x": 13.0,
+              "y": 30.0
+            },
+            {
+              "x": 13.0,
+              "y": 26.0
+            }
+          ],
+          "floor": {
+            "materialId": "outdoor-pavers",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        }
+      ],
+      "staircases": [
+        {
+          "id": "01106a39-f759-5806-9752-f3374de8a7a8",
+          "name": "Main Interior Staircase",
+          "type": "straight",
+          "position": {
+            "x": 8.2,
+            "y": 5.6
+          },
+          "rotation": 0,
+          "sourceLevelId": "18a5c8ba-d37b-574f-bfd1-4eb9afa112e8",
+          "destinationLevelId": "195db1a0-10fb-51b2-917a-41cf9927c46b",
+          "width": 1.35,
+          "length": 6.4,
+          "totalRise": 3.9,
+          "stepCount": 23,
+          "landingDepth": 2.2,
+          "fitMode": "straight-v1",
+          "material": "oak",
+          "railingLeft": true,
+          "railingRight": true,
+          "enclosure": "half-wall",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "195db1a0-10fb-51b2-917a-41cf9927c46b",
+      "name": "Second Floor",
+      "index": 1,
+      "elevation": 3.9,
+      "height": 3.2,
+      "walls": [
+        {
+          "id": "ded1ee05-cac2-5ac2-a615-fcb5e7517f7f",
+          "start": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "6f84b34d-4d96-51da-97b7-37be85127785",
+          "start": {
+            "x": 6.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "0457fb0b-cd62-5d0c-a1ff-b65dc65d19bc",
+          "start": {
+            "x": 0.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "4ac0dd41-e7e3-54d5-bd3d-112011d076ff",
+          "start": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "fe2eecef-ace2-5c5e-b8f0-2f503c506308",
+          "start": {
+            "x": 6.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "432c3189-28ed-5f5d-8a42-3269a1d58c87",
+          "start": {
+            "x": 6.0,
+            "y": 12.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "e4d3a6f2-4764-54c9-9223-72f6255d42f2",
+          "start": {
+            "x": 0.0,
+            "y": 12.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 7.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "0013bbc1-0ae5-5943-972d-138e8b7036d3",
+          "start": {
+            "x": 10.5,
+            "y": 12.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 18.0
+          },
+          "thickness": 0.24,
+          "height": 3.5,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "3e18578b-478a-5a1f-b959-c158f1e85ce3",
+          "start": {
+            "x": 10.5,
+            "y": 18.0
+          },
+          "end": {
+            "x": 5.0,
+            "y": 18.0
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "a836847e-d230-5097-b54f-0a33cab981d8",
+          "start": {
+            "x": 5.0,
+            "y": 18.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 18.0
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "40c55ffd-b740-5f65-b9fd-4db45599a932",
+          "start": {
+            "x": 0.0,
+            "y": 18.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 12.0
+          },
+          "thickness": 0.24,
+          "height": 3.5,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "da6995f9-92c7-5a1d-b5c4-cea4fd7615e1",
+          "start": {
+            "x": 6.0,
+            "y": 12.0
+          },
+          "end": {
+            "x": 7.335,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "ad7d4722-3fbc-56b3-922b-0b19b44fcb05",
+          "start": {
+            "x": 7.335,
+            "y": 12.0
+          },
+          "end": {
+            "x": 9.065,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "ed7dc4b6-0af1-57fd-a6c6-b3a94603ae3f",
+          "start": {
+            "x": 9.065,
+            "y": 12.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "9064ef4b-ea5c-5056-ba20-496435e311bb",
+          "start": {
+            "x": 5.0,
+            "y": 18.0
+          },
+          "end": {
+            "x": 5.0,
+            "y": 22.0
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "6bc8c62d-b15d-5075-bbcc-a5400a2206ea",
+          "start": {
+            "x": 5.0,
+            "y": 22.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 22.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "4fb94a5c-6582-57a9-b67d-703f39864891",
+          "start": {
+            "x": 0.0,
+            "y": 22.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 18.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "69397948-4163-5b1d-9f73-cb36c53e20ba",
+          "start": {
+            "x": 10.5,
+            "y": 18.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 22.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "ade508d9-bbb1-525b-91e8-f5c081caf762",
+          "start": {
+            "x": 10.5,
+            "y": 22.0
+          },
+          "end": {
+            "x": 5.0,
+            "y": 22.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "49cf2db3-91cc-5fa5-b096-3cd2a4f81ead",
+          "start": {
+            "x": 7.335,
+            "y": 12.0
+          },
+          "end": {
+            "x": 7.335,
+            "y": 8.96
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "4d5f0aaf-d8f8-5bbe-85ec-f616c2f8ed5d",
+          "start": {
+            "x": 7.335,
+            "y": 2.24
+          },
+          "end": {
+            "x": 7.335,
+            "y": 0.0
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "b93d1957-885a-50ca-95c9-71abb2acd04c",
+          "start": {
+            "x": 7.335,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "ab1b7e5d-91a3-5f81-bfcf-dc47b4419050",
+          "start": {
+            "x": 10.5,
+            "y": 0.0
+          },
+          "end": {
+            "x": 9.065,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "79b77c9a-ad0d-5858-b3e9-d2af17c2428f",
+          "start": {
+            "x": 9.065,
+            "y": 0.0
+          },
+          "end": {
+            "x": 9.065,
+            "y": 2.24
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "3fc32ffe-831a-55d3-98e1-17abb337bedd",
+          "start": {
+            "x": 9.065,
+            "y": 8.96
+          },
+          "end": {
+            "x": 9.065,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "4045df24-851c-544b-acd6-e26f58a03220",
+          "start": {
+            "x": 10.5,
+            "y": 12.0
+          },
+          "end": {
+            "x": 10.5,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        },
+        {
+          "id": "0ec0eab9-66d9-58b2-a7e5-2626b880360f",
+          "start": {
+            "x": 9.065,
+            "y": 0.0
+          },
+          "end": {
+            "x": 7.335,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "walnut-panel"
+        }
+      ],
+      "openings": [
+        {
+          "id": "74d10fec-1902-5995-8bfe-3db0fe7b7a6b",
+          "wallId": "ded1ee05-cac2-5ac2-a615-fcb5e7517f7f",
+          "type": "door",
+          "offset": 2.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "2c7b70d9-a891-5c34-a935-a07d7928c4c0",
+          "wallId": "fe2eecef-ace2-5c5e-b8f0-2f503c506308",
+          "type": "door",
+          "offset": 1.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "fa7526ed-f29d-58f4-ab83-60a31bd1e18b",
+          "wallId": "ad7d4722-3fbc-56b3-922b-0b19b44fcb05",
+          "type": "door",
+          "offset": 0.865,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "b9775f6c-e56b-5ca3-9168-11b51062ed8d",
+          "wallId": "a836847e-d230-5097-b54f-0a33cab981d8",
+          "type": "door",
+          "offset": 1.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "ae521bd5-faa8-546f-ba43-2efda1cf7601",
+          "wallId": "3e18578b-478a-5a1f-b959-c158f1e85ce3",
+          "type": "door",
+          "offset": 2.225,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "54b8eb15-5ea9-53a2-9792-0ccfeec8a167",
+          "wallId": "49cf2db3-91cc-5fa5-b096-3cd2a4f81ead",
+          "type": "door",
+          "offset": 0.995,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "77747e84-8fca-54aa-891a-e574739bf65d",
+          "wallId": "3fc32ffe-831a-55d3-98e1-17abb337bedd",
+          "type": "door",
+          "offset": 0.995,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "437b5458-793c-5b9a-8a3e-de99e235cd36",
+          "wallId": "4d5f0aaf-d8f8-5bbe-85ec-f616c2f8ed5d",
+          "type": "door",
+          "offset": 0.595,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "175db4e7-4e7c-5c8c-a4b6-9939182f28cf",
+          "wallId": "0457fb0b-cd62-5d0c-a1ff-b65dc65d19bc",
+          "type": "window",
+          "offset": 2.35,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "3f1d7809-bc04-53b9-80a9-7fccc0e170c6",
+          "wallId": "e4d3a6f2-4764-54c9-9223-72f6255d42f2",
+          "type": "window",
+          "offset": 1.35,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "521b74d1-313d-599c-a0fd-ef5f6df460de",
+          "wallId": "0013bbc1-0ae5-5943-972d-138e8b7036d3",
+          "type": "window",
+          "offset": 3.0,
+          "width": 5.2,
+          "height": 2.3,
+          "sillHeight": 0.18
+        },
+        {
+          "id": "df41b20c-65cb-56e9-956e-df2ff913a839",
+          "wallId": "6bc8c62d-b15d-5075-bbcc-a5400a2206ea",
+          "type": "window",
+          "offset": 1.7,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "ff2277f4-1c44-5ab4-bb3d-3bb21cb4194f",
+          "wallId": "ade508d9-bbb1-525b-91e8-f5c081caf762",
+          "type": "window",
+          "offset": 1.95,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "149e2933-f120-586a-8eda-a841fa33f1f1",
+          "wallId": "4045df24-851c-544b-acd6-e26f58a03220",
+          "type": "window",
+          "offset": 5.2,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        }
+      ],
+      "sceneObjects": [],
+      "spaces": [
+        {
+          "id": "27adc750-34f9-5385-8556-febbf3d6c8a6",
+          "name": "Upper Suite Two",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 6.0,
+              "y": 0.0
+            },
+            {
+              "x": 6.0,
+              "y": 7.0
+            },
+            {
+              "x": 0.0,
+              "y": 7.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "8b357d4d-8b92-53c1-be64-8425496ffed9",
+          "name": "Upper Suite Three",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 6.0,
+              "y": 7.0
+            },
+            {
+              "x": 6.0,
+              "y": 12.0
+            },
+            {
+              "x": 0.0,
+              "y": 12.0
+            },
+            {
+              "x": 0.0,
+              "y": 7.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "49a09bb0-53ee-5f6a-bf83-31b094a256c3",
+          "name": "Family Loft Lounge",
+          "kind": "interior",
+          "techuvoRole": "living",
+          "boundary": [
+            {
+              "x": 10.5,
+              "y": 12.0
+            },
+            {
+              "x": 10.5,
+              "y": 18.0
+            },
+            {
+              "x": 0.0,
+              "y": 18.0
+            },
+            {
+              "x": 0.0,
+              "y": 12.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "dc7e1378-4daa-5e1c-95ad-7d5096821248",
+          "name": "Laundry & Shared Bath",
+          "kind": "interior",
+          "techuvoRole": "bath",
+          "boundary": [
+            {
+              "x": 5.0,
+              "y": 18.0
+            },
+            {
+              "x": 5.0,
+              "y": 22.0
+            },
+            {
+              "x": 0.0,
+              "y": 22.0
+            },
+            {
+              "x": 0.0,
+              "y": 18.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "a59a93cb-7ad8-5afa-8eda-79dddd421c72",
+          "name": "Guest Studio",
+          "kind": "interior",
+          "techuvoRole": "office",
+          "boundary": [
+            {
+              "x": 10.5,
+              "y": 18.0
+            },
+            {
+              "x": 10.5,
+              "y": 22.0
+            },
+            {
+              "x": 5.0,
+              "y": 22.0
+            },
+            {
+              "x": 5.0,
+              "y": 18.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "16b3ef81-f945-5df2-9b5c-63674a223620",
+          "name": "Upper Gallery West",
+          "kind": "interior",
+          "techuvoRole": "hall",
+          "boundary": [
+            {
+              "x": 6.0,
+              "y": 12.0
+            },
+            {
+              "x": 6.0,
+              "y": 0.0
+            },
+            {
+              "x": 7.335,
+              "y": 0.0
+            },
+            {
+              "x": 7.335,
+              "y": 12.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "e9e4b5f2-cd96-543a-916b-621def642558",
+          "name": "Upper Gallery East",
+          "kind": "interior",
+          "techuvoRole": "hall",
+          "boundary": [
+            {
+              "x": 10.5,
+              "y": 12.0
+            },
+            {
+              "x": 9.065,
+              "y": 12.0
+            },
+            {
+              "x": 9.065,
+              "y": 0.0
+            },
+            {
+              "x": 10.5,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "c470e86b-3251-5508-9b72-2847f2c35430",
+          "name": "Upper Arrival Bridge",
+          "kind": "interior",
+          "techuvoRole": "hall",
+          "boundary": [
+            {
+              "x": 9.065,
+              "y": 0.0
+            },
+            {
+              "x": 9.065,
+              "y": 2.24
+            },
+            {
+              "x": 7.335,
+              "y": 2.24
+            },
+            {
+              "x": 7.335,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "8d9974a5-3bb6-53b0-ad72-ca1c4dd8c95e",
+          "name": "Open Upper Stair Landing",
+          "kind": "interior",
+          "techuvoRole": "stair",
+          "boundary": [
+            {
+              "x": 7.335,
+              "y": 12.0
+            },
+            {
+              "x": 7.335,
+              "y": 8.96
+            },
+            {
+              "x": 9.065,
+              "y": 8.96
+            },
+            {
+              "x": 9.065,
+              "y": 12.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "805b5b13-636b-51f8-8421-0e7b4f18c30f",
+          "name": "Open Stairwell Void",
+          "kind": "void",
+          "techuvoRole": "stair_void",
+          "boundary": [
+            {
+              "x": 9.065,
+              "y": 2.24
+            },
+            {
+              "x": 9.065,
+              "y": 8.96
+            },
+            {
+              "x": 7.335,
+              "y": 8.96
+            },
+            {
+              "x": 7.335,
+              "y": 2.24
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": false
+        }
+      ],
+      "staircases": []
+    }
+  ],
+  "activeLevelId": "18a5c8ba-d37b-574f-bfd1-4eb9afa112e8",
+  "createdAt": "2026-11-12T00:00:00Z",
+  "updatedAt": "2026-11-12T00:00:00Z",
+  "roof": {
+    "style": "gable",
+    "pitch": 34,
+    "overhang": 0.9,
+    "ridgeDirection": "auto",
+    "finish": "metal-black"
+  },
+  "techuvoDesign": {
+    "masterId": "farm_barndominium",
+    "architecturalIdentity": "High-Bay Timber",
+    "massing": "Offset longhouse with service wing",
+    "finishConcept": "walnut / charcoal / steep gable",
+    "catalogVersion": 15,
+    "qualityStatus": "preliminary_concept_qa_required",
+    "programSource": "original_curated_master",
+    "tier": "deluxe",
+    "furnishingLevel": "partial",
+    "specialtyCropEnabled": false
+  }
+}

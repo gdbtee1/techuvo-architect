@@ -14,7 +14,10 @@ export default function TrackpadOrbit({
 }: Props) {
   const { gl, camera } = useThree();
   const enabledRef = useRef(enabled);
-  enabledRef.current = enabled;
+
+  useEffect(() => {
+    enabledRef.current = enabled;
+  }, [enabled]);
 
   useEffect(() => {
     const canvas = gl.domElement;

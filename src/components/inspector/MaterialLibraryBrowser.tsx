@@ -1,3 +1,4 @@
+import availableScannedMaterials from "../../data/availableScannedMaterials.json";
 import { useMemo, useState } from "react";
 import installedMaterials from "../../data/techuvoMaterialLibrary.json";
 import installedPbr from "../../data/installedPbrMaterials.json";
@@ -41,6 +42,48 @@ export default function MaterialLibraryBrowser({
   const [query, setQuery] = useState("");
   const [provider, setProvider] = useState("All");
   const [page, setPage] = useState(1);
+  const [installingId, setInstallingId] = useState<string | null>(null);
+  const [installError, setInstallError] = useState<string | null>(null);
+  const [installedNow, setInstalledNow] = useState<string[]>([]);
+
+  const isInstalled = (assetId: string) =>
+    installedNow.includes(assetId) ||
+    installedPbr.some(material => material.id === assetId);
+
+  const installMaterial = async (assetId: string) => {
+    if (installingId) return;
+    setInstallingId(assetId);
+    setInstallError(null);
+
+    try {
+      const response = await fetch(
+        `${import.meta.env.BASE_URL}api/materials/install`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ assetId })
+        }
+      );
+
+      const result = await response.json() as {
+        success?: boolean;
+        error?: string;
+        output?: string;
+      };
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.error || result.output || "Installation failed");
+      }
+
+      setInstalledNow(previous => [...new Set([...previous, assetId])]);
+    } catch (error) {
+      setInstallError(
+        error instanceof Error ? error.message : "Installation failed"
+      );
+    } finally {
+      setInstallingId(null);
+    }
+  };
 
   const installed = useMemo(
     () => installedMaterials.filter(m => m.surfaces.includes(target)),
@@ -69,6 +112,7 @@ export default function MaterialLibraryBrowser({
       .toLowerCase()
       .includes(query.toLowerCase())
   );
+  const verifiedInstalledMatches = installedMatches.filter(material => (availableScannedMaterials as string[]).includes(material.id));
 
   const visible = matches.slice(0, page * 48);
 
@@ -119,11 +163,16 @@ export default function MaterialLibraryBrowser({
         <option value="ambientCG">ambientCG</option>
       </select>
 
-      {provider === "All" && installedMatches.length > 0 && (
+      {provider === "All" && verifiedInstalledMatches.length > 0 && (
         <>
           <p><strong>Installed materials — ready to apply</strong></p>
-          <div className="techuvo-material-grid">
-            {installedMatches.slice(0, 48).map(material => (
+          {installError && (
+          <p role="alert" style={{ color: "#b91c1c" }}>
+            Material installation: {installError}
+          </p>
+        )}
+        <div className="techuvo-material-grid">
+            {verifiedInstalledMatches.slice(0, 48).map(material => (
               <button
                 type="button"
                 key={material.id}
@@ -191,16 +240,38 @@ export default function MaterialLibraryBrowser({
           <button
             type="button"
             key={asset.id}
-            title={`${asset.name} — View source and downloads`}
+            title={`${asset.name} — ${isInstalled(asset.id) ? "Apply material" : "Install material"}`}
+            disabled={installingId !== null}
             onClick={() => {
-              if (asset.sourceUrl) {
-                window.open(asset.sourceUrl, "_blank", "noopener,noreferrer");
+              if (isInstalled(asset.id)) {
+                onSelect(`library:${asset.id}`);
+                onClose();
+              } else if (
+                asset.provider === "Poly Haven" ||
+                asset.provider === "ambientCG"
+              ) {
+                void installMaterial(asset.id);
+              } else {
+                setInstallError("Unsupported material provider.");
               }
             }}
           >
             <img loading="lazy" src={thumbnail(asset)} alt="" />
             <span>{asset.name}</span>
-            <small>{asset.provider} · Preview</small>
+            <small>
+                {asset.provider} · {
+                  isInstalled(asset.id)
+                    ? "Apply"
+                    : installedNow.includes(asset.id)
+                      ? "Installed — reload to apply"
+                      : installingId === asset.id
+                        ? "Installing..."
+                        : asset.provider === "Poly Haven" ||
+                          asset.provider === "ambientCG"
+                          ? "Install"
+                          : "Unavailable"
+                }
+              </small>
           </button>
         ))}
       </div>
@@ -215,7 +286,7 @@ export default function MaterialLibraryBrowser({
         </button>
       )}
 
-      {!matches.length && !installedMatches.length && (
+      {!matches.length && !verifiedInstalledMatches.length && (
         <p>No matching materials.</p>
       )}
 

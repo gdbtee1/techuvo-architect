@@ -1,0 +1,453 @@
+/* TECHUVO_BLENDER_WORKSPACE_V1
+   Screenshot-matched desktop shell: Blender-style workspaces, viewport,
+   Outliner, Properties and level timeline. Existing CAD tools unchanged. */
+@media (min-width: 901px) {
+  .architect-app.techuvo-blender-layout {
+    --blender-win: #1d1d1d;
+    --blender-header: #282828;
+    --blender-toolbar: #303030;
+    --blender-panel: #383838;
+    --blender-viewport: #393939;
+    --blender-border: #202020;
+    --blender-text: #d0d0d0;
+    --blender-muted: #a5a5a5;
+    --blender-select: #477dc0;
+    --blender-orange: #f5792a;
+    font-family: Arial, 'Helvetica Neue', sans-serif !important;
+    color: var(--blender-text) !important;
+    background: var(--blender-win) !important;
+  }
+  .techuvo-blender-layout .ta-blender-titlebar {
+    height: 28px; flex: 0 0 28px; position: relative;
+    background:#1e1e1e; color:#bdbdbd;
+    display:flex; align-items:center; justify-content:center;
+    font-size:12px; font-weight:600; border-bottom:1px solid #121212;
+  }
+  .techuvo-blender-layout .ta-blender-windowdots {position:absolute;left:12px;top:9px;display:flex;gap:7px;}
+  .techuvo-blender-layout .ta-blender-windowdots i {display:block;width:10px;height:10px;border-radius:50%;background:#ff6059;}
+  .techuvo-blender-layout .ta-blender-windowdots i:nth-child(2){background:#ffbd2e;}
+  .techuvo-blender-layout .ta-blender-windowdots i:nth-child(3){background:#28ca42;}
+  .techuvo-blender-layout .ta-blender-windowtitle {max-width:65%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+  .architect-app.techuvo-blender-layout .architect-header {
+    position:relative!important; flex:0 0 35px!important;
+    height:35px!important;min-height:35px!important;
+    padding:0 10px 0 8px!important;gap:9px!important;
+    background:#282828!important;border-bottom:1px solid #151515!important;
+    display:flex!important;align-items:center!important;justify-content:flex-start!important;
+    flex-wrap:nowrap!important;
+  }
+  .techuvo-blender-layout .brand-area {flex:0 0 auto;gap:4px;}
+  .techuvo-blender-layout .brand-mark {width:24px!important;height:24px!important;font-size:14px!important;
+    color:#ddd!important;background:#383838!important;border-radius:2px!important;box-shadow:none!important;}
+  .techuvo-blender-layout .project-identity {display:none!important;}
+  .techuvo-blender-layout .ta-blender-menubar {display:flex;align-items:center;gap:0;flex:0 0 auto;}
+  .techuvo-blender-layout .ta-blender-menu {position:relative;z-index:320;color:#ccc;}
+  .techuvo-blender-layout .ta-blender-menu summary {
+    list-style:none;border:0;background:transparent;color:#d1d1d1;cursor:pointer;
+    border-radius:2px;padding:5px 9px;font-size:12px;font-weight:400;
+  }
+  .techuvo-blender-layout .ta-blender-menu summary::-webkit-details-marker {display:none;}
+  .techuvo-blender-layout .ta-blender-menu summary:hover,
+  .techuvo-blender-layout .ta-blender-menu[open] summary {background:#444;}
+  .techuvo-blender-layout .ta-blender-menu-items {
+    position:absolute;top:100%;left:0;z-index:900;background:#303030;color:#ddd;
+    min-width:178px;padding:5px;display:flex;flex-direction:column;
+    box-shadow:0 9px 24px #0009;border:1px solid #191919;border-radius:3px;
+  }
+  .techuvo-blender-layout .ta-blender-menu-items button {text-align:left;padding:8px 11px;border:0;background:transparent;color:#ddd;font-size:12px;border-radius:2px;}
+  .techuvo-blender-layout .ta-blender-menu-items button:hover {background:#477dc0;color:#fff;}
+  .techuvo-blender-layout .ta-blender-menu-items button:disabled {opacity:.35;}
+  .techuvo-blender-layout .header-experience.ta-blender-workspaces {
+    position:static!important;transform:none!important;left:auto!important;top:auto!important;
+    display:flex!important;align-items:center!important;justify-content:flex-start!important;
+    flex:1 1 0;min-width:0;overflow:hidden;gap:1px;
+    margin:0!important;padding-left:8px!important;
+  }
+  .techuvo-blender-layout .ta-blender-workspaces button {
+    border:0!important;border-radius:2px 2px 0 0!important;
+    color:#969696!important;background:transparent!important;
+    font-size:11px!important;font-weight:500!important;line-height:22px!important;
+    height:26px!important;min-width:0!important;white-space:nowrap!important;
+    padding:2px 12px!important;box-shadow:none!important;
+  }
+  .techuvo-blender-layout .ta-blender-workspaces button:hover {background:#3c3c3c!important;color:#ddd!important;}
+  .techuvo-blender-layout .ta-blender-workspaces button.active {
+    color:#eee!important;background:#454545!important;
+    box-shadow:inset 0 1px 0 #555!important;
+  }
+  .techuvo-blender-layout .header-actions {flex:0 0 auto;gap:8px!important;}
+  .techuvo-blender-layout .save-status{font-size:10px!important;color:#999!important;}
+  .architect-app.techuvo-blender-layout .header-save {
+    border-radius:2px!important;border:1px solid #505050!important;
+    padding:4px 9px!important;background:#414141!important;color:#ddd!important;
+    font-size:11px!important;font-weight:500!important;min-height:25px!important;
+  }
+  .techuvo-blender-layout .header-save:hover {background:#545454!important;}
+
+  .architect-app.techuvo-blender-layout .architect-body {
+    display:flex!important;position:relative!important;flex:1 1 auto!important;
+    height:auto!important;min-height:0!important;overflow:hidden!important;background:#242424!important;
+  }
+  .architect-app.techuvo-blender-layout .design-main {
+    flex:1 1 auto!important;min-width:260px!important;min-height:0!important;
+    background:#393939!important;display:flex!important;flex-direction:column!important;
+  }
+  .architect-app.techuvo-blender-layout .workspace-topbar {
+    height:32px!important;min-height:32px!important;flex:0 0 32px!important;
+    padding:0 8px!important;display:flex!important;flex-wrap:nowrap!important;
+    gap:8px!important;overflow:visible!important;align-items:center!important;
+    border-bottom:1px solid #202020!important;background:#343434!important;color:#ccc!important;
+  }
+  .techuvo-blender-layout .workspace-topbar .breadcrumb {display:block!important;color:#bcbcbc!important;letter-spacing:0!important;font-size:10px!important;font-weight:400!important;overflow:hidden;}
+  .techuvo-blender-layout .workspace-topbar .techuvo-category-menu summary {
+    min-width:94px!important;padding:4px 7px!important;font-size:11px!important;font-weight:500!important;
+    border:1px solid #202020!important;border-radius:2px!important;color:#ddd!important;background:#464646!important;
+  }
+  .techuvo-blender-layout .workspace-topbar .techuvo-category-menu-content {
+    background:#303030!important;color:#ddd!important;border:1px solid #1f1f1f!important;
+    border-radius:3px!important;box-shadow:0 10px 20px #0009!important;
+  }
+  .techuvo-blender-layout .workspace-topbar .techuvo-category-menu-content button {color:#ddd!important;}
+  .techuvo-blender-layout .workspace-topbar .techuvo-category-menu-content button:hover,
+  .techuvo-blender-layout .workspace-topbar .techuvo-category-menu-content button.active {background:#477dc0!important;color:#fff!important;}
+  .techuvo-blender-layout .workspace-topbar .workspace-view-actions {gap:5px!important;margin-left:auto!important;}
+  .architect-app.techuvo-blender-layout .floorplan-toggle,
+  .architect-app.techuvo-blender-layout .view-switcher {
+    border-radius:2px!important;border:1px solid #242424!important;
+    background:#444!important;color:#ccc!important;box-shadow:none!important;padding:1px 3px!important;
+  }
+  .architect-app.techuvo-blender-layout .floorplan-toggle {padding:4px 8px!important;font-size:11px!important;height:25px!important;gap:5px!important;}
+  .architect-app.techuvo-blender-layout .floorplan-toggle[aria-pressed="true"] {background:#404040!important;color:#ddd!important;}
+  .architect-app.techuvo-blender-layout .view-switcher button {padding:4px 9px!important;font-size:10px!important;border-radius:2px!important;color:#bbb!important;font-weight:500!important;}
+  .architect-app.techuvo-blender-layout .view-switcher button.selected {background:#477dc0!important;color:#fff!important;}
+  .techuvo-blender-layout .history-controls{gap:2px!important;}
+  .techuvo-blender-layout .history-controls button {padding:3px!important;color:#c2c2c2!important;}
+  .techuvo-blender-layout .history-controls button:hover:not(:disabled) {background:#505050!important;}
+
+  .architect-app.techuvo-blender-layout .drawing-surface.techuvo-coordinated-surface {
+    position:relative!important;flex:1 1 auto!important;min-height:0!important;
+    background:#393939!important;background-image:none!important;border:1px solid #242424!important;
+  }
+  .architect-app.techuvo-blender-layout .drawing-surface > .techuvo-unified-dock {
+    position:absolute!important;inset:0 auto 0 0!important;z-index:50!important;
+    width:49px!important;height:100%!important;max-width:49px!important;
+  }
+  .architect-app.techuvo-blender-layout .drawing-surface > .techuvo-unified-dock > .desktop-toolbar {
+    position:relative!important;inset:auto!important;flex:0 0 49px!important;width:49px!important;
+    max-width:49px!important;height:100%!important;padding:6px 3px!important;gap:2px!important;
+    background:#303030!important;border:0!important;border-right:1px solid #202020!important;
+    border-radius:0!important;box-shadow:none!important;overflow-y:visible!important;overflow-x:visible!important;
+  }
+  .techuvo-blender-layout .desktop-toolbar .toolbar-caption {display:none!important;}
+  .architect-app.techuvo-blender-layout .desktop-toolbar .tool-button {
+    flex:0 0 39px!important;width:39px!important;height:39px!important;
+    min-height:39px!important;min-width:39px!important;
+    border-radius:2px!important;box-shadow:none!important;background:#292929!important;
+    color:#c7c7c7!important;border:1px solid #292929!important;
+    display:grid!important;place-items:center!important;padding:0!important;
+    position:relative!important;overflow:visible!important;
+  }
+  .architect-app.techuvo-blender-layout .desktop-toolbar .tool-button:hover {background:#444!important;color:#fff!important;}
+  .architect-app.techuvo-blender-layout .desktop-toolbar .tool-button.active {
+    background:#477dc0!important;border-color:#6790c4!important;
+    color:#fff!important;box-shadow:inset 0 0 0 1px #5c8ac5!important;
+  }
+  .techuvo-blender-layout .desktop-toolbar .toolbar-divider{width:32px!important;height:1px!important;background:#555!important;margin:5px 0!important;}
+  .techuvo-blender-layout [data-tooltip] {position:relative;}
+  .techuvo-blender-layout .desktop-toolbar [data-tooltip]:hover::after,
+  .techuvo-blender-layout .desktop-toolbar [data-tooltip]:focus-visible::after {
+    content:attr(data-tooltip);position:absolute;top:3px;left:calc(100% + 10px);
+    background:#171717;color:#e7e7e7;z-index:1000;
+    font-size:11px;font-weight:400;line-height:1.4;white-space:nowrap;
+    border:1px solid #626262;border-radius:3px;padding:7px 11px;
+    box-shadow:0 5px 14px #000a;pointer-events:none;
+  }
+  .architect-app.techuvo-blender-layout .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector {
+    position:absolute!important;left:49px!important;top:2px!important;
+    flex:none!important;width:246px!important;max-width:246px!important;height:auto!important;max-height:75%!important;
+    background:#333!important;color:#ddd!important;border:1px solid #202020!important;
+    border-radius:0!important;box-shadow:6px 9px 19px #0007!important;z-index:180!important;
+  }
+  .techuvo-blender-layout .techuvo-tool-inspector-top {height:31px!important;padding:0 10px!important;border-bottom:1px solid #222!important;}
+  .techuvo-blender-layout .techuvo-tool-inspector-body {padding:12px!important;}
+  .techuvo-blender-layout .techuvo-tool-inspector-body h3 {font-size:14px!important;}
+  .techuvo-blender-layout .techuvo-tool-inspector-body p {font-size:11px!important;color:#bbb!important;}
+  .architect-app.techuvo-blender-layout .architect-view.techuvo-viewport-layout {
+    position:absolute!important;inset:0 0 0 49px!important;
+    width:calc(100% - 49px)!important;height:100%!important;
+    background:#393939!important;
+  }
+  .architect-app.techuvo-blender-layout.explore-active .architect-view.techuvo-viewport-layout {
+    inset:0!important;width:100%!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--model {background:#393939!important;}
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint {background:#383838!important;border-right:1px solid #202020!important;}
+  .techuvo-blender-layout .canvas-top-label {
+    top:35px!important;left:63px!important;z-index:5!important;
+    background:rgba(37,37,37,.78)!important;border:0!important;border-radius:2px!important;
+    color:#dedede!important;font-size:11px!important;letter-spacing:0!important;font-weight:500!important;
+    padding:5px 8px!important;pointer-events:none!important;
+  }
+  .techuvo-blender-layout .canvas-scale {display:none!important;}
+  .architect-app.techuvo-blender-layout .techuvo-slideout-plan-header {
+    background:#343434!important;border-bottom:1px solid #242424!important;color:#d4d4d4!important;
+    height:30px!important;font-size:11px!important;font-weight:500!important;padding:0 8px!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-slideout-workspace > .techuvo-plan-live {
+    inset:30px 0 0!important;background:#383838!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-slideout-plan-tools button,
+  .architect-app.techuvo-blender-layout .techuvo-slideout-heading button {
+    background:#484848!important;color:#ddd!important;border:1px solid #242424!important;
+    border-radius:2px!important;min-height:22px!important;padding:2px 7px!important;font-size:11px!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-slideout-inspector {
+    top:30px!important;inset:30px 0 0 auto!important;
+    background:#393939!important;color:#ddd!important;border-left:1px solid #202020!important;
+    border-radius:0!important;box-shadow:-5px 0 15px #0006!important;
+  }
+  .techuvo-blender-layout .techuvo-slideout-heading {background:#333!important;border-bottom:1px solid #222!important;}
+  .techuvo-blender-layout .techuvo-slideout-heading h2 {color:#ddd!important;font-size:14px!important;}
+  .techuvo-blender-layout .techuvo-slideout-content {background:#393939!important;color:#ddd!important;}
+  .architect-app.techuvo-blender-layout .techuvo-resize-divider {background:#262626!important;border-color:#181818!important;width:9px!important;}
+  .techuvo-blender-layout .techuvo-resize-grip {border-color:#777!important;}
+  .techuvo-blender-layout .techuvo-resize-divider:hover {background:#477dc0!important;}
+  .techuvo-blender-layout .camera-controls {background:#292929ed!important;color:#ddd!important;border:1px solid #505050!important;border-radius:3px!important;}
+  .techuvo-blender-layout .camera-controls button {color:#ddd!important;}
+
+  .architect-app.techuvo-blender-layout .ta-blender-timeline {
+    display:flex;align-items:center;gap:7px;flex:0 0 42px;height:42px;min-width:0;
+    padding:0 9px;background:#303030;border-top:2px solid #181818;color:#c8c8c8;
+  }
+  .techuvo-blender-layout .ta-blender-timeline-label {display:flex;align-items:center;gap:5px;flex:0 0 auto;font-size:11px;}
+  .techuvo-blender-layout .ta-blender-level-track {display:flex;flex:1 1 auto;gap:2px;min-width:0;align-items:center;overflow-x:auto;}
+  .techuvo-blender-layout .ta-blender-level-track button {
+    flex:0 0 auto;display:flex;align-items:center;gap:6px;height:29px;min-width:70px;padding:3px 9px;
+    background:#393939;border:1px solid #252525;border-radius:2px;color:#bbb;font-size:11px;
+  }
+  .techuvo-blender-layout .ta-blender-level-track button.current {background:#4a4a4a;color:#fafafa;border-bottom:2px solid #f5792a;}
+  .techuvo-blender-layout .ta-blender-level-track button span {font-size:10px;color:#f5792a;}
+  .techuvo-blender-layout .ta-blender-level-track button small {font-size:10px;max-width:130px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;}
+  .techuvo-blender-layout .ta-blender-add-level {flex:0 0 auto;border:1px solid #222;background:#474747;color:#ddd;border-radius:2px;padding:5px 8px;font-size:10px;}
+  .architect-app.techuvo-blender-layout .workspace-status {
+    height:22px!important;flex:0 0 22px!important;padding:0 9px!important;gap:17px!important;
+    background:#242424!important;border-top:1px solid #121212!important;color:#bcbcbc!important;
+    font-size:10px!important;font-weight:400!important;letter-spacing:0!important;
+  }
+  .techuvo-blender-layout .workspace-status .status-dot {width:5px;height:5px;background:#8ad18c;}
+
+  /* Persistent Blender outliner and property editor. */
+  .architect-app.techuvo-blender-layout .ta-blender-right-column {
+    position:relative;flex:0 0 292px;width:292px;min-width:210px;max-width:34vw;
+    background:#303030;display:flex;flex-direction:column;min-height:0;
+    border-left:2px solid #141414;box-shadow:none!important;overflow:hidden;
+  }
+  .techuvo-blender-layout .ta-blender-outliner {
+    display:flex;flex:0 0 34%;min-height:95px;max-height:52%;flex-direction:column;
+    background:#303030;color:#ddd;border-bottom:3px solid #161616;min-width:0;
+  }
+  .techuvo-blender-layout .ta-blender-outliner-bar {height:28px;flex:0 0 28px;display:flex;align-items:center;justify-content:space-between;
+    background:#292929;border-bottom:1px solid #202020;padding:0 8px 0 10px;font-size:11px;}
+  .techuvo-blender-layout .ta-blender-outliner-bar span {display:flex;align-items:center;gap:6px;}
+  .techuvo-blender-layout .ta-blender-outliner-bar button {background:#454545;color:#ddd;font-size:15px;
+    border:1px solid #1c1c1c;border-radius:2px;line-height:18px;width:22px;height:22px;}
+  .techuvo-blender-layout .ta-blender-outliner-search {padding:4px 8px;border-bottom:1px solid #222;background:#303030;}
+  .techuvo-blender-layout .ta-blender-outliner-search input {height:24px;width:100%;outline:none;
+    background:#242424;border:1px solid #1b1b1b;border-radius:3px;color:#eee;padding:3px 8px;font-size:11px;}
+  .techuvo-blender-layout .ta-blender-outliner-tree {flex:1 1 auto;min-height:0;overflow:auto;padding:4px 0;font-size:11px;}
+  .techuvo-blender-layout .ta-blender-tree-root,.techuvo-blender-layout .ta-blender-tree-level button {
+    display:flex;align-items:center;gap:6px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+    border:0;border-radius:0;width:100%;padding:4px 10px;text-align:left;
+    background:transparent;color:#c8c8c8;font-size:11px;
+  }
+  .techuvo-blender-layout .ta-blender-tree-root span:last-child,
+  .techuvo-blender-layout .ta-blender-tree-level button span:last-child {overflow:hidden;text-overflow:ellipsis;}
+  .techuvo-blender-layout .ta-blender-tree-root:hover,.techuvo-blender-layout .ta-blender-tree-level button:hover {background:#444;}
+  .techuvo-blender-layout .ta-blender-tree-level button {padding-left:23px;}
+  .techuvo-blender-layout .ta-blender-tree-level button.selected {background:#4b4b4b;color:#fff;border-left:2px solid #f5792a;padding-left:21px;}
+  .techuvo-blender-layout .ta-blender-tree-chevron {color:#9f9f9f;}
+  .techuvo-blender-layout .ta-blender-tree-child {display:flex;align-items:center;gap:6px;padding:4px 5px 4px 55px;color:#9f9f9f;white-space:nowrap;}
+  .techuvo-blender-layout .ta-blender-tree-footer {padding:8px 14px;color:#898989;font-size:10px;}
+  .techuvo-blender-layout .ta-blender-props-shell {display:flex;min-height:0;flex:1 1 auto;position:relative;background:#383838;}
+  .techuvo-blender-layout .ta-blender-properties-tabs {display:flex;flex:0 0 33px;width:33px;flex-direction:column;align-items:center;gap:2px;
+    padding-top:8px;background:#2d2d2d;border-right:1px solid #1a1a1a;}
+  .techuvo-blender-layout .ta-blender-properties-tabs button {width:29px;height:29px;display:grid;place-items:center;
+    background:transparent;border:0;color:#aaa;border-radius:2px;}
+  .techuvo-blender-layout .ta-blender-properties-tabs button:hover {color:#eee;background:#464646;}
+  .techuvo-blender-layout .ta-blender-properties-tabs button.active {color:#f5792a;background:#404040;border-left:2px solid #f5792a;}
+  .architect-app.techuvo-blender-layout .properties-panel {
+    position:relative!important;inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;
+    display:block!important;visibility:visible!important;opacity:1!important;
+    transform:none!important;transition:none!important;pointer-events:auto!important;
+    width:auto!important;max-width:none!important;min-width:0!important;height:100%!important;
+    flex:1 1 auto!important;background:#383838!important;color:#d5d5d5!important;
+    border:0!important;border-radius:0!important;box-shadow:none!important;
+    padding:0 11px 18px!important;overflow-y:auto!important;overscroll-behavior:contain;
+  }
+  .techuvo-blender-layout .properties-heading {min-height:34px!important;display:flex!important;
+    align-items:center!important;margin:0 -11px 10px!important;padding:7px 12px!important;
+    border-bottom:1px solid #242424;background:#303030;}
+  .techuvo-blender-layout .properties-heading .eyebrow{display:none;}
+  .techuvo-blender-layout .properties-heading h2 {color:#ddd!important;font-family:Arial,sans-serif!important;
+    font-size:12px!important;font-weight:600!important;letter-spacing:0!important;margin:0!important;}
+  .techuvo-blender-layout .properties-heading .properties-close {display:none!important;}
+  .techuvo-blender-layout .property-section {border-color:#272727!important;padding-bottom:13px!important;
+    margin-bottom:14px!important;gap:7px!important;font-size:11px!important;}
+  .techuvo-blender-layout .property-label {font-size:11px!important;font-weight:600!important;letter-spacing:0!important;color:#cfcfcf!important;}
+  .techuvo-blender-layout .property-muted {font-size:11px!important;color:#aaa!important;line-height:1.45;}
+  .techuvo-blender-layout .property-row {color:#b8b8b8!important;gap:8px!important;}
+  .techuvo-blender-layout .property-row strong {color:#eee!important;font-weight:500!important;}
+  .techuvo-blender-layout .properties-panel input,
+  .techuvo-blender-layout .properties-panel select {background:#292929!important;color:#eee!important;
+    border:1px solid #202020!important;border-radius:2px!important;}
+  .techuvo-blender-layout .properties-panel button {border-radius:2px;}
+  .techuvo-blender-layout .inspector-note {display:none!important;}
+  .techuvo-blender-layout .properties-panel [data-blender-section]{display:none!important;}
+  .techuvo-blender-layout .ta-blender-right-column.ta-blender-tab-project [data-blender-section="project"],
+  .techuvo-blender-layout .ta-blender-right-column.ta-blender-tab-geometry [data-blender-section="geometry"],
+  .techuvo-blender-layout .ta-blender-right-column.ta-blender-tab-geometry [data-blender-section="rooms"],
+  .techuvo-blender-layout .ta-blender-right-column.ta-blender-tab-selection [data-blender-section="selection"],
+  .techuvo-blender-layout .ta-blender-right-column.ta-blender-tab-checks [data-blender-section="checks"],
+  .techuvo-blender-layout .ta-blender-right-column.ta-blender-tab-checks [data-blender-section="health"] {display:flex!important;}
+  .techuvo-blender-layout .properties-panel .inspector-tools {display:contents!important;}
+  .techuvo-blender-layout .techuvo-blender-tab-selection .property-section{color:#ddd;}
+  .techuvo-blender-layout :is(.properties-panel,.ta-blender-outliner-tree,.desktop-toolbar)::-webkit-scrollbar {width:7px;}
+  .techuvo-blender-layout :is(.properties-panel,.ta-blender-outliner-tree,.desktop-toolbar)::-webkit-scrollbar-thumb {background:#5a5a5a;border:1px solid #383838;}
+  .techuvo-blender-layout .property-section[role="region"] {max-width:100%;}
+  .techuvo-blender-layout .ta-blender-delete-wall {border:1px solid #703b3b;background:#453030;color:#f4c1c1;padding:8px 10px;font-size:11px;text-align:left;}
+  .techuvo-blender-layout button:focus-visible,
+  .techuvo-blender-layout summary:focus-visible {outline:2px solid #f5792a!important;outline-offset:-2px!important;}
+}
+
+/* Smaller laptops: keep dock, collapse property width; never cover the viewport. */
+@media (min-width: 901px) and (max-width: 1150px) {
+  .architect-app.techuvo-blender-layout .ta-blender-right-column {flex-basis:236px;width:236px;}
+  .techuvo-blender-layout .ta-blender-workspaces button {padding-left:7px!important;padding-right:7px!important;}
+  .techuvo-blender-layout .save-status {display:none!important;}
+}
+@media (max-width: 900px) {
+  .techuvo-blender-layout .ta-blender-titlebar,
+  .techuvo-blender-layout .ta-blender-menubar,
+  .techuvo-blender-layout .ta-blender-outliner,
+  .techuvo-blender-layout .ta-blender-properties-tabs,
+  .techuvo-blender-layout .ta-blender-timeline {display:none!important;}
+  .techuvo-blender-layout .ta-blender-right-column,
+  .techuvo-blender-layout .ta-blender-props-shell {display:contents!important;}
+  .techuvo-blender-layout .ta-blender-workspaces {display:flex;gap:5px;}
+  .techuvo-blender-layout .ta-blender-workspaces button {background:#414956;color:white;border:0;border-radius:3px;padding:7px 11px;}
+  .techuvo-blender-layout .ta-blender-workspaces button.active {background:#477dc0;}
+  /* Existing mobile tablet editor remains operational. */
+}
+
+/* TECHUVO_FURNITURE_2D_EDIT_V1: Blender Outliner and furniture property integration. */
+.techuvo-blender-layout .ta-blender-furniture-entry {
+  display:flex;align-items:center;gap:7px;width:100%;padding:5px 13px 5px 44px;
+  border:0;background:transparent;color:#c9c9c9;cursor:pointer;text-align:left;
+  font:11px Arial,sans-serif;text-transform:capitalize;
+}
+.techuvo-blender-layout .ta-blender-furniture-entry:hover {background:#434343;}
+.techuvo-blender-layout .ta-blender-furniture-entry[aria-pressed="true"] {
+  background:#4a4a4a;border-left:2px solid #f5792a;padding-left:42px;color:#f4f4f4;
+}
+.techuvo-blender-layout [data-blender-section="selection"] > aside {
+  background:#383838!important;color:#dedede!important;border:0!important;
+  border-radius:0!important;padding:8px 0!important;
+}
+.techuvo-blender-layout [data-blender-section="selection"] > aside :is(h3,h4) {color:#e3e3e3!important;}
+.techuvo-blender-layout [data-blender-section="selection"] > aside label,
+.techuvo-blender-layout [data-blender-section="selection"] > aside div {color:#c4c4c4;}
+.techuvo-blender-layout [data-blender-section="selection"] > aside input {
+  background:#282828!important;color:#eee!important;border:1px solid #585858!important;
+}
+
+
+/* TECHUVO_RESPONSIVE_2D_AND_FURNITURE_3D_V1
+   Pane-based responsive controls for 2D and Split workspaces.
+   Overrides the old absolute widths without altering CAD coordinates. */
+@media (min-width:901px) {
+  .architect-app.techuvo-blender-layout .drawing-surface.techuvo-coordinated-surface,
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint {
+    container-type:inline-size;
+  }
+  .architect-app.techuvo-blender-layout .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector {
+    box-sizing:border-box!important;
+    left:49px!important;
+    width:min(246px, calc(100cqw - 62px))!important;
+    max-width:calc(100cqw - 62px)!important;
+    max-height:min(72vh, 72%)!important;
+    min-width:0!important;
+    overflow:hidden!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-tool-inspector-body,
+  .architect-app.techuvo-blender-layout .techuvo-furnishings-content {
+    min-width:0!important;max-width:100%!important;overflow-y:auto!important;
+    box-sizing:border-box!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-slideout-inspector {
+    box-sizing:border-box!important;
+    width:min(330px, calc(100cqw - 16px))!important;
+    max-width:calc(100cqw - 16px)!important;
+    min-width:0!important;
+    overflow:hidden!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-slideout-plan-header {
+    min-width:0!important;max-width:100%!important;overflow:hidden!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-slideout-plan-header > span {
+    min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-slideout-plan-tools {
+    min-width:0!important; flex:0 1 auto!important;
+    display:flex!important;flex-wrap:wrap!important;gap:4px!important;
+    align-items:center!important;justify-content:flex-end!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint .ta-blueprint-canvas-controls {
+    box-sizing:border-box!important;
+    left:auto!important;right:8px!important;bottom:8px!important;
+    width:max-content!important;max-width:calc(100% - 16px)!important;
+    display:flex!important;flex-wrap:wrap!important;justify-content:flex-end!important;
+    min-width:0!important;max-height:42%!important;overflow:auto!important;
+    border-radius:2px!important;border:1px solid #202020!important;
+    background:rgba(47,47,47,.96)!important;color:#ddd!important;
+    padding:6px!important;gap:4px!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint .ta-blueprint-canvas-controls button {
+    min-width:0!important;max-width:100%!important;white-space:nowrap!important;
+    padding:5px 9px!important;border-radius:2px!important;
+    background:#484848!important;border:1px solid #202020!important;color:#dedede!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint .ta-blueprint-canvas-controls input[type="range"] {
+    min-width:52px!important;max-width:100%!important;width:min(104px, 24cqw)!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint [role="status"] {
+    box-sizing:border-box!important;max-width:calc(100% - 16px)!important;
+    right:8px!important;left:auto!important;overflow-wrap:anywhere!important;
+  }
+}
+@container (max-width:680px) {
+  .architect-app.techuvo-blender-layout .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector {
+    width:min(216px, calc(100cqw - 62px))!important;
+    max-width:calc(100cqw - 62px)!important;
+    max-height:58%!important;overflow-y:auto!important;
+  }
+}
+@container (max-width:440px) {
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint .ta-blueprint-canvas-controls {
+    width:calc(100% - 16px)!important;justify-content:flex-start!important;
+  }
+  .architect-app.techuvo-blender-layout .techuvo-viewport-pane--blueprint .ta-blueprint-canvas-controls input[type="range"] {
+    width:60px!important;
+  }
+}
+@media (max-width:900px) {
+  .techuvo-blender-layout .ta-blueprint-canvas-controls {
+    box-sizing:border-box!important;right:8px!important;left:auto!important;
+    bottom:8px!important;max-width:calc(100% - 16px)!important;
+    flex-wrap:wrap!important;overflow:auto!important;max-height:40%!important;
+  }
+  .techuvo-blender-layout .techuvo-slideout-inspector {
+    width:min(320px, calc(100% - 16px))!important;
+    max-width:calc(100% - 16px)!important;
+  }
+}

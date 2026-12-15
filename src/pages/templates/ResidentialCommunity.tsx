@@ -1,5 +1,6 @@
 import { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas, useThree } from "@react-three/fiber";
+import type { ThreeEvent } from "@react-three/fiber";
 import { OrbitControls, useGLTF } from "@react-three/drei";
 import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 import * as THREE from "three";
@@ -59,7 +60,7 @@ function Asset({
   return (
     <primitive
       object={scene}
-      onClick={(event: any) => {
+      onClick={(event: ThreeEvent<MouseEvent>) => {
         event.stopPropagation();
         const name = findBuildingName(event.object);
         if (name) onSelect(name);
@@ -80,6 +81,7 @@ function CommunityCamera({
   const { camera, gl, size } = useThree();
   const control = useRef<OrbitControlsImpl>(null);
 
+  // eslint-disable-next-line react-hooks/immutability -- imperative Three.js camera framing
   useEffect(() => {
     if (!bounds || bounds.isEmpty() || !control.current) return;
 
@@ -107,6 +109,7 @@ function CommunityCamera({
     camera.up.set(0, 1, 0);
 
     if (camera instanceof THREE.PerspectiveCamera) {
+      // eslint-disable-next-line react-hooks/immutability -- required Three.js projection configuration
       camera.near = .1;
       camera.far = Math.max(3000, d * 8);
       camera.aspect = size.width / Math.max(size.height, 1);

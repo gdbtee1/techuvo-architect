@@ -1,0 +1,3855 @@
+{
+  "scanned": {
+    "valid": [],
+    "missing": [
+      {
+        "name": "Plywood",
+        "paths": [
+          "material-library/assets/plywood/color.jpg",
+          "material-library/assets/plywood/normal.jpg",
+          "material-library/assets/plywood/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plywood/color.jpg",
+          "material-library/assets/plywood/normal.jpg",
+          "material-library/assets/plywood/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Leather",
+        "paths": [
+          "material-library/assets/brown_leather/color.jpg",
+          "material-library/assets/brown_leather/normal.jpg",
+          "material-library/assets/brown_leather/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_leather/color.jpg",
+          "material-library/assets/brown_leather/normal.jpg",
+          "material-library/assets/brown_leather/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Aerial Rocks 02",
+        "paths": [
+          "material-library/assets/aerial_rocks_02/color.jpg",
+          "material-library/assets/aerial_rocks_02/normal.jpg",
+          "material-library/assets/aerial_rocks_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/aerial_rocks_02/color.jpg",
+          "material-library/assets/aerial_rocks_02/normal.jpg",
+          "material-library/assets/aerial_rocks_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Red Brick",
+        "paths": [
+          "material-library/assets/red_brick/color.jpg",
+          "material-library/assets/red_brick/normal.jpg",
+          "material-library/assets/red_brick/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/red_brick/color.jpg",
+          "material-library/assets/red_brick/normal.jpg",
+          "material-library/assets/red_brick/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Beige Wall 001",
+        "paths": [
+          "material-library/assets/beige_wall_001/color.jpg",
+          "material-library/assets/beige_wall_001/normal.jpg",
+          "material-library/assets/beige_wall_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/beige_wall_001/color.jpg",
+          "material-library/assets/beige_wall_001/normal.jpg",
+          "material-library/assets/beige_wall_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Floor Worn 001",
+        "paths": [
+          "material-library/assets/concrete_floor_worn_001/color.jpg",
+          "material-library/assets/concrete_floor_worn_001/normal.jpg",
+          "material-library/assets/concrete_floor_worn_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_floor_worn_001/color.jpg",
+          "material-library/assets/concrete_floor_worn_001/normal.jpg",
+          "material-library/assets/concrete_floor_worn_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Metal Plate",
+        "paths": [
+          "material-library/assets/metal_plate/color.jpg",
+          "material-library/assets/metal_plate/normal.jpg",
+          "material-library/assets/metal_plate/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/metal_plate/color.jpg",
+          "material-library/assets/metal_plate/normal.jpg",
+          "material-library/assets/metal_plate/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Coast Sand Rocks 02",
+        "paths": [
+          "material-library/assets/coast_sand_rocks_02/color.jpg",
+          "material-library/assets/coast_sand_rocks_02/normal.jpg",
+          "material-library/assets/coast_sand_rocks_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/coast_sand_rocks_02/color.jpg",
+          "material-library/assets/coast_sand_rocks_02/normal.jpg",
+          "material-library/assets/coast_sand_rocks_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Laminate Floor 02",
+        "paths": [
+          "material-library/assets/laminate_floor_02/color.jpg",
+          "material-library/assets/laminate_floor_02/normal.jpg",
+          "material-library/assets/laminate_floor_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/laminate_floor_02/color.jpg",
+          "material-library/assets/laminate_floor_02/normal.jpg",
+          "material-library/assets/laminate_floor_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Floor Tiles 06",
+        "paths": [
+          "material-library/assets/floor_tiles_06/color.jpg",
+          "material-library/assets/floor_tiles_06/normal.jpg",
+          "material-library/assets/floor_tiles_06/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/floor_tiles_06/color.jpg",
+          "material-library/assets/floor_tiles_06/normal.jpg",
+          "material-library/assets/floor_tiles_06/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Aerial Grass Rock",
+        "paths": [
+          "material-library/assets/aerial_grass_rock/color.jpg",
+          "material-library/assets/aerial_grass_rock/normal.jpg",
+          "material-library/assets/aerial_grass_rock/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/aerial_grass_rock/color.jpg",
+          "material-library/assets/aerial_grass_rock/normal.jpg",
+          "material-library/assets/aerial_grass_rock/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Red Brick 03",
+        "paths": [
+          "material-library/assets/red_brick_03/color.jpg",
+          "material-library/assets/red_brick_03/normal.jpg",
+          "material-library/assets/red_brick_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/red_brick_03/color.jpg",
+          "material-library/assets/red_brick_03/normal.jpg",
+          "material-library/assets/red_brick_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Painted Plaster Wall",
+        "paths": [
+          "material-library/assets/painted_plaster_wall/color.jpg",
+          "material-library/assets/painted_plaster_wall/normal.jpg",
+          "material-library/assets/painted_plaster_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/painted_plaster_wall/color.jpg",
+          "material-library/assets/painted_plaster_wall/normal.jpg",
+          "material-library/assets/painted_plaster_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Floor 02",
+        "paths": [
+          "material-library/assets/concrete_floor_02/color.jpg",
+          "material-library/assets/concrete_floor_02/normal.jpg",
+          "material-library/assets/concrete_floor_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_floor_02/color.jpg",
+          "material-library/assets/concrete_floor_02/normal.jpg",
+          "material-library/assets/concrete_floor_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Green Metal Rust",
+        "paths": [
+          "material-library/assets/green_metal_rust/color.jpg",
+          "material-library/assets/green_metal_rust/normal.jpg",
+          "material-library/assets/green_metal_rust/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/green_metal_rust/color.jpg",
+          "material-library/assets/green_metal_rust/normal.jpg",
+          "material-library/assets/green_metal_rust/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Mud Leaves 01",
+        "paths": [
+          "material-library/assets/brown_mud_leaves_01/color.jpg",
+          "material-library/assets/brown_mud_leaves_01/normal.jpg",
+          "material-library/assets/brown_mud_leaves_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_mud_leaves_01/color.jpg",
+          "material-library/assets/brown_mud_leaves_01/normal.jpg",
+          "material-library/assets/brown_mud_leaves_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Table 001",
+        "paths": [
+          "material-library/assets/wood_table_001/color.jpg",
+          "material-library/assets/wood_table_001/normal.jpg",
+          "material-library/assets/wood_table_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_table_001/color.jpg",
+          "material-library/assets/wood_table_001/normal.jpg",
+          "material-library/assets/wood_table_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Marble 01",
+        "paths": [
+          "material-library/assets/marble_01/color.jpg",
+          "material-library/assets/marble_01/normal.jpg",
+          "material-library/assets/marble_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/marble_01/color.jpg",
+          "material-library/assets/marble_01/normal.jpg",
+          "material-library/assets/marble_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Medieval Blocks 03",
+        "paths": [
+          "material-library/assets/medieval_blocks_03/color.jpg",
+          "material-library/assets/medieval_blocks_03/normal.jpg",
+          "material-library/assets/medieval_blocks_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/medieval_blocks_03/color.jpg",
+          "material-library/assets/medieval_blocks_03/normal.jpg",
+          "material-library/assets/medieval_blocks_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "White Plaster 02",
+        "paths": [
+          "material-library/assets/white_plaster_02/color.jpg",
+          "material-library/assets/white_plaster_02/normal.jpg",
+          "material-library/assets/white_plaster_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/white_plaster_02/color.jpg",
+          "material-library/assets/white_plaster_02/normal.jpg",
+          "material-library/assets/white_plaster_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Layers 02",
+        "paths": [
+          "material-library/assets/concrete_layers_02/color.jpg",
+          "material-library/assets/concrete_layers_02/normal.jpg",
+          "material-library/assets/concrete_layers_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_layers_02/color.jpg",
+          "material-library/assets/concrete_layers_02/normal.jpg",
+          "material-library/assets/concrete_layers_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rust Coarse 01",
+        "paths": [
+          "material-library/assets/rust_coarse_01/color.jpg",
+          "material-library/assets/rust_coarse_01/normal.jpg",
+          "material-library/assets/rust_coarse_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rust_coarse_01/color.jpg",
+          "material-library/assets/rust_coarse_01/normal.jpg",
+          "material-library/assets/rust_coarse_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Denim Fabric 02",
+        "paths": [
+          "material-library/assets/denmin_fabric_02/color.jpg",
+          "material-library/assets/denmin_fabric_02/normal.jpg",
+          "material-library/assets/denmin_fabric_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/denmin_fabric_02/color.jpg",
+          "material-library/assets/denmin_fabric_02/normal.jpg",
+          "material-library/assets/denmin_fabric_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Asphalt 02",
+        "paths": [
+          "material-library/assets/asphalt_02/color.jpg",
+          "material-library/assets/asphalt_02/normal.jpg",
+          "material-library/assets/asphalt_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/asphalt_02/color.jpg",
+          "material-library/assets/asphalt_02/normal.jpg",
+          "material-library/assets/asphalt_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Oak Veneer 01",
+        "paths": [
+          "material-library/assets/oak_veneer_01/color.jpg",
+          "material-library/assets/oak_veneer_01/normal.jpg",
+          "material-library/assets/oak_veneer_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/oak_veneer_01/color.jpg",
+          "material-library/assets/oak_veneer_01/normal.jpg",
+          "material-library/assets/oak_veneer_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Large Floor Tiles 02",
+        "paths": [
+          "material-library/assets/large_floor_tiles_02/color.jpg",
+          "material-library/assets/large_floor_tiles_02/normal.jpg",
+          "material-library/assets/large_floor_tiles_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/large_floor_tiles_02/color.jpg",
+          "material-library/assets/large_floor_tiles_02/normal.jpg",
+          "material-library/assets/large_floor_tiles_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocky Terrain 02",
+        "paths": [
+          "material-library/assets/rocky_terrain_02/color.jpg",
+          "material-library/assets/rocky_terrain_02/normal.jpg",
+          "material-library/assets/rocky_terrain_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocky_terrain_02/color.jpg",
+          "material-library/assets/rocky_terrain_02/normal.jpg",
+          "material-library/assets/rocky_terrain_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick 4",
+        "paths": [
+          "material-library/assets/brick_4/color.jpg",
+          "material-library/assets/brick_4/normal.jpg",
+          "material-library/assets/brick_4/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brick_4/color.jpg",
+          "material-library/assets/brick_4/normal.jpg",
+          "material-library/assets/brick_4/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Cracked Concrete Wall",
+        "paths": [
+          "material-library/assets/cracked_concrete_wall/color.jpg",
+          "material-library/assets/cracked_concrete_wall/normal.jpg",
+          "material-library/assets/cracked_concrete_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/cracked_concrete_wall/color.jpg",
+          "material-library/assets/cracked_concrete_wall/normal.jpg",
+          "material-library/assets/cracked_concrete_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Floor 01",
+        "paths": [
+          "material-library/assets/concrete_floor_01/color.jpg",
+          "material-library/assets/concrete_floor_01/normal.jpg",
+          "material-library/assets/concrete_floor_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_floor_01/color.jpg",
+          "material-library/assets/concrete_floor_01/normal.jpg",
+          "material-library/assets/concrete_floor_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusty Metal 02",
+        "paths": [
+          "material-library/assets/rusty_metal_02/color.jpg",
+          "material-library/assets/rusty_metal_02/normal.jpg",
+          "material-library/assets/rusty_metal_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusty_metal_02/color.jpg",
+          "material-library/assets/rusty_metal_02/normal.jpg",
+          "material-library/assets/rusty_metal_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Forest Ground 01",
+        "paths": [
+          "material-library/assets/forrest_ground_01/color.jpg",
+          "material-library/assets/forrest_ground_01/normal.jpg",
+          "material-library/assets/forrest_ground_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/forrest_ground_01/color.jpg",
+          "material-library/assets/forrest_ground_01/normal.jpg",
+          "material-library/assets/forrest_ground_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Table Worn",
+        "paths": [
+          "material-library/assets/wood_table_worn/color.jpg",
+          "material-library/assets/wood_table_worn/normal.jpg",
+          "material-library/assets/wood_table_worn/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_table_worn/color.jpg",
+          "material-library/assets/wood_table_worn/normal.jpg",
+          "material-library/assets/wood_table_worn/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Floor Tiles 02",
+        "paths": [
+          "material-library/assets/floor_tiles_02/color.jpg",
+          "material-library/assets/floor_tiles_02/normal.jpg",
+          "material-library/assets/floor_tiles_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/floor_tiles_02/color.jpg",
+          "material-library/assets/floor_tiles_02/normal.jpg",
+          "material-library/assets/floor_tiles_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Aerial Rocks 04",
+        "paths": [
+          "material-library/assets/aerial_rocks_04/color.jpg",
+          "material-library/assets/aerial_rocks_04/normal.jpg",
+          "material-library/assets/aerial_rocks_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/aerial_rocks_04/color.jpg",
+          "material-library/assets/aerial_rocks_04/normal.jpg",
+          "material-library/assets/aerial_rocks_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Castle Brick 02 Red",
+        "paths": [
+          "material-library/assets/castle_brick_02_red/color.jpg",
+          "material-library/assets/castle_brick_02_red/normal.jpg",
+          "material-library/assets/castle_brick_02_red/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/castle_brick_02_red/color.jpg",
+          "material-library/assets/castle_brick_02_red/normal.jpg",
+          "material-library/assets/castle_brick_02_red/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grey Plaster",
+        "paths": [
+          "material-library/assets/grey_plaster/color.jpg",
+          "material-library/assets/grey_plaster/normal.jpg",
+          "material-library/assets/grey_plaster/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grey_plaster/color.jpg",
+          "material-library/assets/grey_plaster/normal.jpg",
+          "material-library/assets/grey_plaster/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete",
+        "paths": [
+          "material-library/assets/concrete/color.jpg",
+          "material-library/assets/concrete/normal.jpg",
+          "material-library/assets/concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete/color.jpg",
+          "material-library/assets/concrete/normal.jpg",
+          "material-library/assets/concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusty Metal 04",
+        "paths": [
+          "material-library/assets/rusty_metal_04/color.jpg",
+          "material-library/assets/rusty_metal_04/normal.jpg",
+          "material-library/assets/rusty_metal_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusty_metal_04/color.jpg",
+          "material-library/assets/rusty_metal_04/normal.jpg",
+          "material-library/assets/rusty_metal_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Fabric Leather 02",
+        "paths": [
+          "material-library/assets/fabric_leather_02/color.jpg",
+          "material-library/assets/fabric_leather_02/normal.jpg",
+          "material-library/assets/fabric_leather_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/fabric_leather_02/color.jpg",
+          "material-library/assets/fabric_leather_02/normal.jpg",
+          "material-library/assets/fabric_leather_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Snow 02",
+        "paths": [
+          "material-library/assets/snow_02/color.jpg",
+          "material-library/assets/snow_02/normal.jpg",
+          "material-library/assets/snow_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/snow_02/color.jpg",
+          "material-library/assets/snow_02/normal.jpg",
+          "material-library/assets/snow_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Weathered Brown Planks",
+        "paths": [
+          "material-library/assets/weathered_brown_planks/color.jpg",
+          "material-library/assets/weathered_brown_planks/normal.jpg",
+          "material-library/assets/weathered_brown_planks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/weathered_brown_planks/color.jpg",
+          "material-library/assets/weathered_brown_planks/normal.jpg",
+          "material-library/assets/weathered_brown_planks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rubber Tiles",
+        "paths": [
+          "material-library/assets/rubber_tiles/color.jpg",
+          "material-library/assets/rubber_tiles/normal.jpg",
+          "material-library/assets/rubber_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rubber_tiles/color.jpg",
+          "material-library/assets/rubber_tiles/normal.jpg",
+          "material-library/assets/rubber_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock Face 03",
+        "paths": [
+          "material-library/assets/rock_face_03/color.jpg",
+          "material-library/assets/rock_face_03/normal.jpg",
+          "material-library/assets/rock_face_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_face_03/color.jpg",
+          "material-library/assets/rock_face_03/normal.jpg",
+          "material-library/assets/rock_face_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Large Square Pattern 01",
+        "paths": [
+          "material-library/assets/large_square_pattern_01/color.jpg",
+          "material-library/assets/large_square_pattern_01/normal.jpg",
+          "material-library/assets/large_square_pattern_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/large_square_pattern_01/color.jpg",
+          "material-library/assets/large_square_pattern_01/normal.jpg",
+          "material-library/assets/large_square_pattern_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plaster Grey 04",
+        "paths": [
+          "material-library/assets/plaster_grey_04/color.jpg",
+          "material-library/assets/plaster_grey_04/normal.jpg",
+          "material-library/assets/plaster_grey_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plaster_grey_04/color.jpg",
+          "material-library/assets/plaster_grey_04/normal.jpg",
+          "material-library/assets/plaster_grey_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Granular Concrete",
+        "paths": [
+          "material-library/assets/granular_concrete/color.jpg",
+          "material-library/assets/granular_concrete/normal.jpg",
+          "material-library/assets/granular_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/granular_concrete/color.jpg",
+          "material-library/assets/granular_concrete/normal.jpg",
+          "material-library/assets/granular_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Blue Metal Plate",
+        "paths": [
+          "material-library/assets/blue_metal_plate/color.jpg",
+          "material-library/assets/blue_metal_plate/normal.jpg",
+          "material-library/assets/blue_metal_plate/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/blue_metal_plate/color.jpg",
+          "material-library/assets/blue_metal_plate/normal.jpg",
+          "material-library/assets/blue_metal_plate/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Corrugated Iron",
+        "paths": [
+          "material-library/assets/corrugated_iron/color.jpg",
+          "material-library/assets/corrugated_iron/normal.jpg",
+          "material-library/assets/corrugated_iron/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/corrugated_iron/color.jpg",
+          "material-library/assets/corrugated_iron/normal.jpg",
+          "material-library/assets/corrugated_iron/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Forest Ground 04",
+        "paths": [
+          "material-library/assets/forest_ground_04/color.jpg",
+          "material-library/assets/forest_ground_04/normal.jpg",
+          "material-library/assets/forest_ground_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/forest_ground_04/color.jpg",
+          "material-library/assets/forest_ground_04/normal.jpg",
+          "material-library/assets/forest_ground_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Floor",
+        "paths": [
+          "material-library/assets/wood_floor/color.jpg",
+          "material-library/assets/wood_floor/normal.jpg",
+          "material-library/assets/wood_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_floor/color.jpg",
+          "material-library/assets/wood_floor/normal.jpg",
+          "material-library/assets/wood_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Large Grey Tiles",
+        "paths": [
+          "material-library/assets/large_grey_tiles/color.jpg",
+          "material-library/assets/large_grey_tiles/normal.jpg",
+          "material-library/assets/large_grey_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/large_grey_tiles/color.jpg",
+          "material-library/assets/large_grey_tiles/normal.jpg",
+          "material-library/assets/large_grey_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Granite Tile",
+        "paths": [
+          "material-library/assets/granite_tile/color.jpg",
+          "material-library/assets/granite_tile/normal.jpg",
+          "material-library/assets/granite_tile/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/granite_tile/color.jpg",
+          "material-library/assets/granite_tile/normal.jpg",
+          "material-library/assets/granite_tile/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick Wall 001",
+        "paths": [
+          "material-library/assets/brick_wall_001/color.jpg",
+          "material-library/assets/brick_wall_001/normal.jpg",
+          "material-library/assets/brick_wall_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brick_wall_001/color.jpg",
+          "material-library/assets/brick_wall_001/normal.jpg",
+          "material-library/assets/brick_wall_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 003",
+        "paths": [
+          "material-library/assets/concrete_wall_003/color.jpg",
+          "material-library/assets/concrete_wall_003/normal.jpg",
+          "material-library/assets/concrete_wall_003/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_003/color.jpg",
+          "material-library/assets/concrete_wall_003/normal.jpg",
+          "material-library/assets/concrete_wall_003/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 007",
+        "paths": [
+          "material-library/assets/concrete_wall_007/color.jpg",
+          "material-library/assets/concrete_wall_007/normal.jpg",
+          "material-library/assets/concrete_wall_007/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_007/color.jpg",
+          "material-library/assets/concrete_wall_007/normal.jpg",
+          "material-library/assets/concrete_wall_007/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusty Metal Sheet",
+        "paths": [
+          "material-library/assets/rusty_metal_sheet/color.jpg",
+          "material-library/assets/rusty_metal_sheet/normal.jpg",
+          "material-library/assets/rusty_metal_sheet/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusty_metal_sheet/color.jpg",
+          "material-library/assets/rusty_metal_sheet/normal.jpg",
+          "material-library/assets/rusty_metal_sheet/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Denim Fabric",
+        "paths": [
+          "material-library/assets/denim_fabric/color.jpg",
+          "material-library/assets/denim_fabric/normal.jpg",
+          "material-library/assets/denim_fabric/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/denim_fabric/color.jpg",
+          "material-library/assets/denim_fabric/normal.jpg",
+          "material-library/assets/denim_fabric/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Aerial Beach 01",
+        "paths": [
+          "material-library/assets/aerial_beach_01/color.jpg",
+          "material-library/assets/aerial_beach_01/normal.jpg",
+          "material-library/assets/aerial_beach_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/aerial_beach_01/color.jpg",
+          "material-library/assets/aerial_beach_01/normal.jpg",
+          "material-library/assets/aerial_beach_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Cabinet Worn Long",
+        "paths": [
+          "material-library/assets/wood_cabinet_worn_long/color.jpg",
+          "material-library/assets/wood_cabinet_worn_long/normal.jpg",
+          "material-library/assets/wood_cabinet_worn_long/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_cabinet_worn_long/color.jpg",
+          "material-library/assets/wood_cabinet_worn_long/normal.jpg",
+          "material-library/assets/wood_cabinet_worn_long/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Tiled Floor 001",
+        "paths": [
+          "material-library/assets/tiled_floor_001/color.jpg",
+          "material-library/assets/tiled_floor_001/normal.jpg",
+          "material-library/assets/tiled_floor_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/tiled_floor_001/color.jpg",
+          "material-library/assets/tiled_floor_001/normal.jpg",
+          "material-library/assets/tiled_floor_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock Boulder Dry",
+        "paths": [
+          "material-library/assets/rock_boulder_dry/color.jpg",
+          "material-library/assets/rock_boulder_dry/normal.jpg",
+          "material-library/assets/rock_boulder_dry/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_boulder_dry/color.jpg",
+          "material-library/assets/rock_boulder_dry/normal.jpg",
+          "material-library/assets/rock_boulder_dry/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Stone Brick Wall 001",
+        "paths": [
+          "material-library/assets/stone_brick_wall_001/color.jpg",
+          "material-library/assets/stone_brick_wall_001/normal.jpg",
+          "material-library/assets/stone_brick_wall_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/stone_brick_wall_001/color.jpg",
+          "material-library/assets/stone_brick_wall_001/normal.jpg",
+          "material-library/assets/stone_brick_wall_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Factory Wall",
+        "paths": [
+          "material-library/assets/factory_wall/color.jpg",
+          "material-library/assets/factory_wall/normal.jpg",
+          "material-library/assets/factory_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/factory_wall/color.jpg",
+          "material-library/assets/factory_wall/normal.jpg",
+          "material-library/assets/factory_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Gravel Concrete",
+        "paths": [
+          "material-library/assets/gravel_concrete/color.jpg",
+          "material-library/assets/gravel_concrete/normal.jpg",
+          "material-library/assets/gravel_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/gravel_concrete/color.jpg",
+          "material-library/assets/gravel_concrete/normal.jpg",
+          "material-library/assets/gravel_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Roof 09",
+        "paths": [
+          "material-library/assets/roof_09/color.jpg",
+          "material-library/assets/roof_09/normal.jpg",
+          "material-library/assets/roof_09/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/roof_09/color.jpg",
+          "material-library/assets/roof_09/normal.jpg",
+          "material-library/assets/roof_09/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Fabric Leather 01",
+        "paths": [
+          "material-library/assets/fabric_leather_01/color.jpg",
+          "material-library/assets/fabric_leather_01/normal.jpg",
+          "material-library/assets/fabric_leather_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/fabric_leather_01/color.jpg",
+          "material-library/assets/fabric_leather_01/normal.jpg",
+          "material-library/assets/fabric_leather_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Forest Leaves 02",
+        "paths": [
+          "material-library/assets/forest_leaves_02/color.jpg",
+          "material-library/assets/forest_leaves_02/normal.jpg",
+          "material-library/assets/forest_leaves_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/forest_leaves_02/color.jpg",
+          "material-library/assets/forest_leaves_02/normal.jpg",
+          "material-library/assets/forest_leaves_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Bark Brown 02",
+        "paths": [
+          "material-library/assets/bark_brown_02/color.jpg",
+          "material-library/assets/bark_brown_02/normal.jpg",
+          "material-library/assets/bark_brown_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/bark_brown_02/color.jpg",
+          "material-library/assets/bark_brown_02/normal.jpg",
+          "material-library/assets/bark_brown_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Square Floor",
+        "paths": [
+          "material-library/assets/square_floor/color.jpg",
+          "material-library/assets/square_floor/normal.jpg",
+          "material-library/assets/square_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/square_floor/color.jpg",
+          "material-library/assets/square_floor/normal.jpg",
+          "material-library/assets/square_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Stone Tiles 02",
+        "paths": [
+          "material-library/assets/stone_tiles_02/color.jpg",
+          "material-library/assets/stone_tiles_02/normal.jpg",
+          "material-library/assets/stone_tiles_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/stone_tiles_02/color.jpg",
+          "material-library/assets/stone_tiles_02/normal.jpg",
+          "material-library/assets/stone_tiles_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Red Bricks 04",
+        "paths": [
+          "material-library/assets/red_bricks_04/color.jpg",
+          "material-library/assets/red_bricks_04/normal.jpg",
+          "material-library/assets/red_bricks_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/red_bricks_04/color.jpg",
+          "material-library/assets/red_bricks_04/normal.jpg",
+          "material-library/assets/red_bricks_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plastered Wall",
+        "paths": [
+          "material-library/assets/plastered_wall/color.jpg",
+          "material-library/assets/plastered_wall/normal.jpg",
+          "material-library/assets/plastered_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plastered_wall/color.jpg",
+          "material-library/assets/plastered_wall/normal.jpg",
+          "material-library/assets/plastered_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 008",
+        "paths": [
+          "material-library/assets/concrete_wall_008/color.jpg",
+          "material-library/assets/concrete_wall_008/normal.jpg",
+          "material-library/assets/concrete_wall_008/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_008/color.jpg",
+          "material-library/assets/concrete_wall_008/normal.jpg",
+          "material-library/assets/concrete_wall_008/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Roof Slates 03",
+        "paths": [
+          "material-library/assets/roof_slates_03/color.jpg",
+          "material-library/assets/roof_slates_03/normal.jpg",
+          "material-library/assets/roof_slates_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/roof_slates_03/color.jpg",
+          "material-library/assets/roof_slates_03/normal.jpg",
+          "material-library/assets/roof_slates_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Dirty Carpet",
+        "paths": [
+          "material-library/assets/dirty_carpet/color.jpg",
+          "material-library/assets/dirty_carpet/normal.jpg",
+          "material-library/assets/dirty_carpet/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/dirty_carpet/color.jpg",
+          "material-library/assets/dirty_carpet/normal.jpg",
+          "material-library/assets/dirty_carpet/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocks Ground 02",
+        "paths": [
+          "material-library/assets/rocks_ground_02/color.jpg",
+          "material-library/assets/rocks_ground_02/normal.jpg",
+          "material-library/assets/rocks_ground_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocks_ground_02/color.jpg",
+          "material-library/assets/rocks_ground_02/normal.jpg",
+          "material-library/assets/rocks_ground_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Wood",
+        "paths": [
+          "material-library/assets/rough_wood/color.jpg",
+          "material-library/assets/rough_wood/normal.jpg",
+          "material-library/assets/rough_wood/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_wood/color.jpg",
+          "material-library/assets/rough_wood/normal.jpg",
+          "material-library/assets/rough_wood/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Floor Tiles 08",
+        "paths": [
+          "material-library/assets/floor_tiles_08/color.jpg",
+          "material-library/assets/floor_tiles_08/normal.jpg",
+          "material-library/assets/floor_tiles_08/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/floor_tiles_08/color.jpg",
+          "material-library/assets/floor_tiles_08/normal.jpg",
+          "material-library/assets/floor_tiles_08/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rustic Stone Wall 02",
+        "paths": [
+          "material-library/assets/rustic_stone_wall_02/color.jpg",
+          "material-library/assets/rustic_stone_wall_02/normal.jpg",
+          "material-library/assets/rustic_stone_wall_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rustic_stone_wall_02/color.jpg",
+          "material-library/assets/rustic_stone_wall_02/normal.jpg",
+          "material-library/assets/rustic_stone_wall_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Sandstone Blocks 05",
+        "paths": [
+          "material-library/assets/sandstone_blocks_05/color.jpg",
+          "material-library/assets/sandstone_blocks_05/normal.jpg",
+          "material-library/assets/sandstone_blocks_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/sandstone_blocks_05/color.jpg",
+          "material-library/assets/sandstone_blocks_05/normal.jpg",
+          "material-library/assets/sandstone_blocks_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Floor Painted",
+        "paths": [
+          "material-library/assets/concrete_floor_painted/color.jpg",
+          "material-library/assets/concrete_floor_painted/normal.jpg",
+          "material-library/assets/concrete_floor_painted/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_floor_painted/color.jpg",
+          "material-library/assets/concrete_floor_painted/normal.jpg",
+          "material-library/assets/concrete_floor_painted/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brushed Concrete ",
+        "paths": [
+          "material-library/assets/brushed_concrete/color.jpg",
+          "material-library/assets/brushed_concrete/normal.jpg",
+          "material-library/assets/brushed_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brushed_concrete/color.jpg",
+          "material-library/assets/brushed_concrete/normal.jpg",
+          "material-library/assets/brushed_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Metal Plate 02",
+        "paths": [
+          "material-library/assets/metal_plate_02/color.jpg",
+          "material-library/assets/metal_plate_02/normal.jpg",
+          "material-library/assets/metal_plate_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/metal_plate_02/color.jpg",
+          "material-library/assets/metal_plate_02/normal.jpg",
+          "material-library/assets/metal_plate_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Corrugated Iron 02",
+        "paths": [
+          "material-library/assets/corrugated_iron_02/color.jpg",
+          "material-library/assets/corrugated_iron_02/normal.jpg",
+          "material-library/assets/corrugated_iron_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/corrugated_iron_02/color.jpg",
+          "material-library/assets/corrugated_iron_02/normal.jpg",
+          "material-library/assets/corrugated_iron_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Aerial Asphalt 01",
+        "paths": [
+          "material-library/assets/aerial_asphalt_01/color.jpg",
+          "material-library/assets/aerial_asphalt_01/normal.jpg",
+          "material-library/assets/aerial_asphalt_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/aerial_asphalt_01/color.jpg",
+          "material-library/assets/aerial_asphalt_01/normal.jpg",
+          "material-library/assets/aerial_asphalt_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Dark Wood",
+        "paths": [
+          "material-library/assets/dark_wood/color.jpg",
+          "material-library/assets/dark_wood/normal.jpg",
+          "material-library/assets/dark_wood/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/dark_wood/color.jpg",
+          "material-library/assets/dark_wood/normal.jpg",
+          "material-library/assets/dark_wood/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Ceramic Roof 01",
+        "paths": [
+          "material-library/assets/ceramic_roof_01/color.jpg",
+          "material-library/assets/ceramic_roof_01/normal.jpg",
+          "material-library/assets/ceramic_roof_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/ceramic_roof_01/color.jpg",
+          "material-library/assets/ceramic_roof_01/normal.jpg",
+          "material-library/assets/ceramic_roof_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock 01",
+        "paths": [
+          "material-library/assets/rock_01/color.jpg",
+          "material-library/assets/rock_01/normal.jpg",
+          "material-library/assets/rock_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_01/color.jpg",
+          "material-library/assets/rock_01/normal.jpg",
+          "material-library/assets/rock_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick Wall 006",
+        "paths": [
+          "material-library/assets/brick_wall_006/color.jpg",
+          "material-library/assets/brick_wall_006/normal.jpg",
+          "material-library/assets/brick_wall_006/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brick_wall_006/color.jpg",
+          "material-library/assets/brick_wall_006/normal.jpg",
+          "material-library/assets/brick_wall_006/roughness.jpg"
+        ]
+      },
+      {
+        "name": "White Rough Plaster",
+        "paths": [
+          "material-library/assets/white_rough_plaster/color.jpg",
+          "material-library/assets/white_rough_plaster/normal.jpg",
+          "material-library/assets/white_rough_plaster/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/white_rough_plaster/color.jpg",
+          "material-library/assets/white_rough_plaster/normal.jpg",
+          "material-library/assets/white_rough_plaster/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Concrete",
+        "paths": [
+          "material-library/assets/rough_concrete/color.jpg",
+          "material-library/assets/rough_concrete/normal.jpg",
+          "material-library/assets/rough_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_concrete/color.jpg",
+          "material-library/assets/rough_concrete/normal.jpg",
+          "material-library/assets/rough_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grey Roof 01",
+        "paths": [
+          "material-library/assets/grey_roof_01/color.jpg",
+          "material-library/assets/grey_roof_01/normal.jpg",
+          "material-library/assets/grey_roof_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grey_roof_01/color.jpg",
+          "material-library/assets/grey_roof_01/normal.jpg",
+          "material-library/assets/grey_roof_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Hessian 230",
+        "paths": [
+          "material-library/assets/hessian_230/color.jpg",
+          "material-library/assets/hessian_230/normal.jpg",
+          "material-library/assets/hessian_230/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/hessian_230/color.jpg",
+          "material-library/assets/hessian_230/normal.jpg",
+          "material-library/assets/hessian_230/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Mud Dry",
+        "paths": [
+          "material-library/assets/brown_mud_dry/color.jpg",
+          "material-library/assets/brown_mud_dry/normal.jpg",
+          "material-library/assets/brown_mud_dry/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_mud_dry/color.jpg",
+          "material-library/assets/brown_mud_dry/normal.jpg",
+          "material-library/assets/brown_mud_dry/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Kitchen Wood",
+        "paths": [
+          "material-library/assets/kitchen_wood/color.jpg",
+          "material-library/assets/kitchen_wood/normal.jpg",
+          "material-library/assets/kitchen_wood/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/kitchen_wood/color.jpg",
+          "material-library/assets/kitchen_wood/normal.jpg",
+          "material-library/assets/kitchen_wood/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Floor Tiles 04",
+        "paths": [
+          "material-library/assets/floor_tiles_04/color.jpg",
+          "material-library/assets/floor_tiles_04/normal.jpg",
+          "material-library/assets/floor_tiles_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/floor_tiles_04/color.jpg",
+          "material-library/assets/floor_tiles_04/normal.jpg",
+          "material-library/assets/floor_tiles_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Gray Rocks",
+        "paths": [
+          "material-library/assets/gray_rocks/color.jpg",
+          "material-library/assets/gray_rocks/normal.jpg",
+          "material-library/assets/gray_rocks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/gray_rocks/color.jpg",
+          "material-library/assets/gray_rocks/normal.jpg",
+          "material-library/assets/gray_rocks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Block Wall",
+        "paths": [
+          "material-library/assets/rough_block_wall/color.jpg",
+          "material-library/assets/rough_block_wall/normal.jpg",
+          "material-library/assets/rough_block_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_block_wall/color.jpg",
+          "material-library/assets/rough_block_wall/normal.jpg",
+          "material-library/assets/rough_block_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Beige Wall 002",
+        "paths": [
+          "material-library/assets/beige_wall_002/color.jpg",
+          "material-library/assets/beige_wall_002/normal.jpg",
+          "material-library/assets/beige_wall_002/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/beige_wall_002/color.jpg",
+          "material-library/assets/beige_wall_002/normal.jpg",
+          "material-library/assets/beige_wall_002/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Painted Concrete 02",
+        "paths": [
+          "material-library/assets/painted_concrete_02/color.jpg",
+          "material-library/assets/painted_concrete_02/normal.jpg",
+          "material-library/assets/painted_concrete_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/painted_concrete_02/color.jpg",
+          "material-library/assets/painted_concrete_02/normal.jpg",
+          "material-library/assets/painted_concrete_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusty Metal 03",
+        "paths": [
+          "material-library/assets/rusty_metal_03/color.jpg",
+          "material-library/assets/rusty_metal_03/normal.jpg",
+          "material-library/assets/rusty_metal_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusty_metal_03/color.jpg",
+          "material-library/assets/rusty_metal_03/normal.jpg",
+          "material-library/assets/rusty_metal_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Linen",
+        "paths": [
+          "material-library/assets/rough_linen/color.jpg",
+          "material-library/assets/rough_linen/normal.jpg",
+          "material-library/assets/rough_linen/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_linen/color.jpg",
+          "material-library/assets/rough_linen/normal.jpg",
+          "material-library/assets/rough_linen/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Sandstone Cracks",
+        "paths": [
+          "material-library/assets/sandstone_cracks/color.jpg",
+          "material-library/assets/sandstone_cracks/normal.jpg",
+          "material-library/assets/sandstone_cracks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/sandstone_cracks/color.jpg",
+          "material-library/assets/sandstone_cracks/normal.jpg",
+          "material-library/assets/sandstone_cracks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Planks 03",
+        "paths": [
+          "material-library/assets/brown_planks_03/color.jpg",
+          "material-library/assets/brown_planks_03/normal.jpg",
+          "material-library/assets/brown_planks_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_planks_03/color.jpg",
+          "material-library/assets/brown_planks_03/normal.jpg",
+          "material-library/assets/brown_planks_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Velour Velvet",
+        "paths": [
+          "material-library/assets/velour_velvet/color.jpg",
+          "material-library/assets/velour_velvet/normal.jpg",
+          "material-library/assets/velour_velvet/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/velour_velvet/color.jpg",
+          "material-library/assets/velour_velvet/normal.jpg",
+          "material-library/assets/velour_velvet/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Aerial Rocks 01",
+        "paths": [
+          "material-library/assets/aerial_rocks_01/color.jpg",
+          "material-library/assets/aerial_rocks_01/normal.jpg",
+          "material-library/assets/aerial_rocks_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/aerial_rocks_01/color.jpg",
+          "material-library/assets/aerial_rocks_01/normal.jpg",
+          "material-library/assets/aerial_rocks_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Factory Brick",
+        "paths": [
+          "material-library/assets/factory_brick/color.jpg",
+          "material-library/assets/factory_brick/normal.jpg",
+          "material-library/assets/factory_brick/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/factory_brick/color.jpg",
+          "material-library/assets/factory_brick/normal.jpg",
+          "material-library/assets/factory_brick/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plastered Wall 04",
+        "paths": [
+          "material-library/assets/plastered_wall_04/color.jpg",
+          "material-library/assets/plastered_wall_04/normal.jpg",
+          "material-library/assets/plastered_wall_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plastered_wall_04/color.jpg",
+          "material-library/assets/plastered_wall_04/normal.jpg",
+          "material-library/assets/plastered_wall_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Garage Floor",
+        "paths": [
+          "material-library/assets/garage_floor/color.jpg",
+          "material-library/assets/garage_floor/normal.jpg",
+          "material-library/assets/garage_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/garage_floor/color.jpg",
+          "material-library/assets/garage_floor/normal.jpg",
+          "material-library/assets/garage_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grey Roof Tiles 02",
+        "paths": [
+          "material-library/assets/grey_roof_tiles_02/color.jpg",
+          "material-library/assets/grey_roof_tiles_02/normal.jpg",
+          "material-library/assets/grey_roof_tiles_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grey_roof_tiles_02/color.jpg",
+          "material-library/assets/grey_roof_tiles_02/normal.jpg",
+          "material-library/assets/grey_roof_tiles_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Cotton Jersey",
+        "paths": [
+          "material-library/assets/cotton_jersey/color.jpg",
+          "material-library/assets/cotton_jersey/normal.jpg",
+          "material-library/assets/cotton_jersey/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/cotton_jersey/color.jpg",
+          "material-library/assets/cotton_jersey/normal.jpg",
+          "material-library/assets/cotton_jersey/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Snow 01",
+        "paths": [
+          "material-library/assets/snow_01/color.jpg",
+          "material-library/assets/snow_01/normal.jpg",
+          "material-library/assets/snow_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/snow_01/color.jpg",
+          "material-library/assets/snow_01/normal.jpg",
+          "material-library/assets/snow_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Synthetic Wood",
+        "paths": [
+          "material-library/assets/synthetic_wood/color.jpg",
+          "material-library/assets/synthetic_wood/normal.jpg",
+          "material-library/assets/synthetic_wood/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/synthetic_wood/color.jpg",
+          "material-library/assets/synthetic_wood/normal.jpg",
+          "material-library/assets/synthetic_wood/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Slab Tiles",
+        "paths": [
+          "material-library/assets/slab_tiles/color.jpg",
+          "material-library/assets/slab_tiles/normal.jpg",
+          "material-library/assets/slab_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/slab_tiles/color.jpg",
+          "material-library/assets/slab_tiles/normal.jpg",
+          "material-library/assets/slab_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Ganges River Pebbles",
+        "paths": [
+          "material-library/assets/ganges_river_pebbles/color.jpg",
+          "material-library/assets/ganges_river_pebbles/normal.jpg",
+          "material-library/assets/ganges_river_pebbles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/ganges_river_pebbles/color.jpg",
+          "material-library/assets/ganges_river_pebbles/normal.jpg",
+          "material-library/assets/ganges_river_pebbles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Medieval Red Brick",
+        "paths": [
+          "material-library/assets/medieval_red_brick/color.jpg",
+          "material-library/assets/medieval_red_brick/normal.jpg",
+          "material-library/assets/medieval_red_brick/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/medieval_red_brick/color.jpg",
+          "material-library/assets/medieval_red_brick/normal.jpg",
+          "material-library/assets/medieval_red_brick/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grey Plaster 02",
+        "paths": [
+          "material-library/assets/grey_plaster_02/color.jpg",
+          "material-library/assets/grey_plaster_02/normal.jpg",
+          "material-library/assets/grey_plaster_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grey_plaster_02/color.jpg",
+          "material-library/assets/grey_plaster_02/normal.jpg",
+          "material-library/assets/grey_plaster_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Pavement",
+        "paths": [
+          "material-library/assets/concrete_pavement/color.jpg",
+          "material-library/assets/concrete_pavement/normal.jpg",
+          "material-library/assets/concrete_pavement/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_pavement/color.jpg",
+          "material-library/assets/concrete_pavement/normal.jpg",
+          "material-library/assets/concrete_pavement/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Painted Metal Shutter",
+        "paths": [
+          "material-library/assets/painted_metal_shutter/color.jpg",
+          "material-library/assets/painted_metal_shutter/normal.jpg",
+          "material-library/assets/painted_metal_shutter/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/painted_metal_shutter/color.jpg",
+          "material-library/assets/painted_metal_shutter/normal.jpg",
+          "material-library/assets/painted_metal_shutter/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Crepe Satin",
+        "paths": [
+          "material-library/assets/crepe_satin/color.jpg",
+          "material-library/assets/crepe_satin/normal.jpg",
+          "material-library/assets/crepe_satin/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/crepe_satin/color.jpg",
+          "material-library/assets/crepe_satin/normal.jpg",
+          "material-library/assets/crepe_satin/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Gravel Embedded Concrete",
+        "paths": [
+          "material-library/assets/gravel_embedded_concrete/color.jpg",
+          "material-library/assets/gravel_embedded_concrete/normal.jpg",
+          "material-library/assets/gravel_embedded_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/gravel_embedded_concrete/color.jpg",
+          "material-library/assets/gravel_embedded_concrete/normal.jpg",
+          "material-library/assets/gravel_embedded_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Planks Dirt",
+        "paths": [
+          "material-library/assets/wood_planks_dirt/color.jpg",
+          "material-library/assets/wood_planks_dirt/normal.jpg",
+          "material-library/assets/wood_planks_dirt/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_planks_dirt/color.jpg",
+          "material-library/assets/wood_planks_dirt/normal.jpg",
+          "material-library/assets/wood_planks_dirt/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Interior Tiles",
+        "paths": [
+          "material-library/assets/interior_tiles/color.jpg",
+          "material-library/assets/interior_tiles/normal.jpg",
+          "material-library/assets/interior_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/interior_tiles/color.jpg",
+          "material-library/assets/interior_tiles/normal.jpg",
+          "material-library/assets/interior_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Mossy Rock",
+        "paths": [
+          "material-library/assets/mossy_rock/color.jpg",
+          "material-library/assets/mossy_rock/normal.jpg",
+          "material-library/assets/mossy_rock/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/mossy_rock/color.jpg",
+          "material-library/assets/mossy_rock/normal.jpg",
+          "material-library/assets/mossy_rock/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Medieval Blocks 05",
+        "paths": [
+          "material-library/assets/medieval_blocks_05/color.jpg",
+          "material-library/assets/medieval_blocks_05/normal.jpg",
+          "material-library/assets/medieval_blocks_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/medieval_blocks_05/color.jpg",
+          "material-library/assets/medieval_blocks_05/normal.jpg",
+          "material-library/assets/medieval_blocks_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Painted Concrete",
+        "paths": [
+          "material-library/assets/painted_concrete/color.jpg",
+          "material-library/assets/painted_concrete/normal.jpg",
+          "material-library/assets/painted_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/painted_concrete/color.jpg",
+          "material-library/assets/painted_concrete/normal.jpg",
+          "material-library/assets/painted_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Layers",
+        "paths": [
+          "material-library/assets/concrete_layers/color.jpg",
+          "material-library/assets/concrete_layers/normal.jpg",
+          "material-library/assets/concrete_layers/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_layers/color.jpg",
+          "material-library/assets/concrete_layers/normal.jpg",
+          "material-library/assets/concrete_layers/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Clay Roof Tiles 02",
+        "paths": [
+          "material-library/assets/clay_roof_tiles_02/color.jpg",
+          "material-library/assets/clay_roof_tiles_02/normal.jpg",
+          "material-library/assets/clay_roof_tiles_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/clay_roof_tiles_02/color.jpg",
+          "material-library/assets/clay_roof_tiles_02/normal.jpg",
+          "material-library/assets/clay_roof_tiles_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Worn Corrugated Iron",
+        "paths": [
+          "material-library/assets/worn_corrugated_iron/color.jpg",
+          "material-library/assets/worn_corrugated_iron/normal.jpg",
+          "material-library/assets/worn_corrugated_iron/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/worn_corrugated_iron/color.jpg",
+          "material-library/assets/worn_corrugated_iron/normal.jpg",
+          "material-library/assets/worn_corrugated_iron/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Sand 01",
+        "paths": [
+          "material-library/assets/sand_01/color.jpg",
+          "material-library/assets/sand_01/normal.jpg",
+          "material-library/assets/sand_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/sand_01/color.jpg",
+          "material-library/assets/sand_01/normal.jpg",
+          "material-library/assets/sand_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Planks Brown 10",
+        "paths": [
+          "material-library/assets/planks_brown_10/color.jpg",
+          "material-library/assets/planks_brown_10/normal.jpg",
+          "material-library/assets/planks_brown_10/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/planks_brown_10/color.jpg",
+          "material-library/assets/planks_brown_10/normal.jpg",
+          "material-library/assets/planks_brown_10/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Roof Tiles 14",
+        "paths": [
+          "material-library/assets/roof_tiles_14/color.jpg",
+          "material-library/assets/roof_tiles_14/normal.jpg",
+          "material-library/assets/roof_tiles_14/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/roof_tiles_14/color.jpg",
+          "material-library/assets/roof_tiles_14/normal.jpg",
+          "material-library/assets/roof_tiles_14/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocky Trail",
+        "paths": [
+          "material-library/assets/rocky_trail/color.jpg",
+          "material-library/assets/rocky_trail/normal.jpg",
+          "material-library/assets/rocky_trail/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocky_trail/color.jpg",
+          "material-library/assets/rocky_trail/normal.jpg",
+          "material-library/assets/rocky_trail/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Large Red Bricks",
+        "paths": [
+          "material-library/assets/large_red_bricks/color.jpg",
+          "material-library/assets/large_red_bricks/normal.jpg",
+          "material-library/assets/large_red_bricks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/large_red_bricks/color.jpg",
+          "material-library/assets/large_red_bricks/normal.jpg",
+          "material-library/assets/large_red_bricks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Plasterbrick 05",
+        "paths": [
+          "material-library/assets/rough_plasterbrick_05/color.jpg",
+          "material-library/assets/rough_plasterbrick_05/normal.jpg",
+          "material-library/assets/rough_plasterbrick_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_plasterbrick_05/color.jpg",
+          "material-library/assets/rough_plasterbrick_05/normal.jpg",
+          "material-library/assets/rough_plasterbrick_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Scuffed Cement",
+        "paths": [
+          "material-library/assets/scuffed_cement/color.jpg",
+          "material-library/assets/scuffed_cement/normal.jpg",
+          "material-library/assets/scuffed_cement/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/scuffed_cement/color.jpg",
+          "material-library/assets/scuffed_cement/normal.jpg",
+          "material-library/assets/scuffed_cement/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusty Metal",
+        "paths": [
+          "material-library/assets/rusty_metal/color.jpg",
+          "material-library/assets/rusty_metal/normal.jpg",
+          "material-library/assets/rusty_metal/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusty_metal/color.jpg",
+          "material-library/assets/rusty_metal/normal.jpg",
+          "material-library/assets/rusty_metal/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Curly Teddy Natural",
+        "paths": [
+          "material-library/assets/curly_teddy_natural/color.jpg",
+          "material-library/assets/curly_teddy_natural/normal.jpg",
+          "material-library/assets/curly_teddy_natural/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/curly_teddy_natural/color.jpg",
+          "material-library/assets/curly_teddy_natural/normal.jpg",
+          "material-library/assets/curly_teddy_natural/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Gravel Concrete 03",
+        "paths": [
+          "material-library/assets/gravel_concrete_03/color.jpg",
+          "material-library/assets/gravel_concrete_03/normal.jpg",
+          "material-library/assets/gravel_concrete_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/gravel_concrete_03/color.jpg",
+          "material-library/assets/gravel_concrete_03/normal.jpg",
+          "material-library/assets/gravel_concrete_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Floor Deck",
+        "paths": [
+          "material-library/assets/wood_floor_deck/color.jpg",
+          "material-library/assets/wood_floor_deck/normal.jpg",
+          "material-library/assets/wood_floor_deck/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_floor_deck/color.jpg",
+          "material-library/assets/wood_floor_deck/normal.jpg",
+          "material-library/assets/wood_floor_deck/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Blue Floor Tiles 01",
+        "paths": [
+          "material-library/assets/blue_floor_tiles_01/color.jpg",
+          "material-library/assets/blue_floor_tiles_01/normal.jpg",
+          "material-library/assets/blue_floor_tiles_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/blue_floor_tiles_01/color.jpg",
+          "material-library/assets/blue_floor_tiles_01/normal.jpg",
+          "material-library/assets/blue_floor_tiles_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Stone Wall",
+        "paths": [
+          "material-library/assets/stone_wall/color.jpg",
+          "material-library/assets/stone_wall/normal.jpg",
+          "material-library/assets/stone_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/stone_wall/color.jpg",
+          "material-library/assets/stone_wall/normal.jpg",
+          "material-library/assets/stone_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Castle Brick 07",
+        "paths": [
+          "material-library/assets/castle_brick_07/color.jpg",
+          "material-library/assets/castle_brick_07/normal.jpg",
+          "material-library/assets/castle_brick_07/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/castle_brick_07/color.jpg",
+          "material-library/assets/castle_brick_07/normal.jpg",
+          "material-library/assets/castle_brick_07/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plastered Wall 03",
+        "paths": [
+          "material-library/assets/plastered_wall_03/color.jpg",
+          "material-library/assets/plastered_wall_03/normal.jpg",
+          "material-library/assets/plastered_wall_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plastered_wall_03/color.jpg",
+          "material-library/assets/plastered_wall_03/normal.jpg",
+          "material-library/assets/plastered_wall_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Hangar Concrete Floor",
+        "paths": [
+          "material-library/assets/hangar_concrete_floor/color.jpg",
+          "material-library/assets/hangar_concrete_floor/normal.jpg",
+          "material-library/assets/hangar_concrete_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/hangar_concrete_floor/color.jpg",
+          "material-library/assets/hangar_concrete_floor/normal.jpg",
+          "material-library/assets/hangar_concrete_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Box Profile Metal Sheet",
+        "paths": [
+          "material-library/assets/box_profile_metal_sheet/color.jpg",
+          "material-library/assets/box_profile_metal_sheet/normal.jpg",
+          "material-library/assets/box_profile_metal_sheet/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/box_profile_metal_sheet/color.jpg",
+          "material-library/assets/box_profile_metal_sheet/normal.jpg",
+          "material-library/assets/box_profile_metal_sheet/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Curly Teddy Checkered",
+        "paths": [
+          "material-library/assets/curly_teddy_checkered/color.jpg",
+          "material-library/assets/curly_teddy_checkered/normal.jpg",
+          "material-library/assets/curly_teddy_checkered/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/curly_teddy_checkered/color.jpg",
+          "material-library/assets/curly_teddy_checkered/normal.jpg",
+          "material-library/assets/curly_teddy_checkered/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Leafy Grass",
+        "paths": [
+          "material-library/assets/leafy_grass/color.jpg",
+          "material-library/assets/leafy_grass/normal.jpg",
+          "material-library/assets/leafy_grass/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/leafy_grass/color.jpg",
+          "material-library/assets/leafy_grass/normal.jpg",
+          "material-library/assets/leafy_grass/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Fine Grained Wood",
+        "paths": [
+          "material-library/assets/fine_grained_wood/color.jpg",
+          "material-library/assets/fine_grained_wood/normal.jpg",
+          "material-library/assets/fine_grained_wood/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/fine_grained_wood/color.jpg",
+          "material-library/assets/fine_grained_wood/normal.jpg",
+          "material-library/assets/fine_grained_wood/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Long White Tiles",
+        "paths": [
+          "material-library/assets/long_white_tiles/color.jpg",
+          "material-library/assets/long_white_tiles/normal.jpg",
+          "material-library/assets/long_white_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/long_white_tiles/color.jpg",
+          "material-library/assets/long_white_tiles/normal.jpg",
+          "material-library/assets/long_white_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocky Trail 02",
+        "paths": [
+          "material-library/assets/rocky_trail_02/color.jpg",
+          "material-library/assets/rocky_trail_02/normal.jpg",
+          "material-library/assets/rocky_trail_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocky_trail_02/color.jpg",
+          "material-library/assets/rocky_trail_02/normal.jpg",
+          "material-library/assets/rocky_trail_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Sandstone Blocks 08",
+        "paths": [
+          "material-library/assets/sandstone_blocks_08/color.jpg",
+          "material-library/assets/sandstone_blocks_08/normal.jpg",
+          "material-library/assets/sandstone_blocks_08/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/sandstone_blocks_08/color.jpg",
+          "material-library/assets/sandstone_blocks_08/normal.jpg",
+          "material-library/assets/sandstone_blocks_08/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 001",
+        "paths": [
+          "material-library/assets/concrete_wall_001/color.jpg",
+          "material-library/assets/concrete_wall_001/normal.jpg",
+          "material-library/assets/concrete_wall_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_001/color.jpg",
+          "material-library/assets/concrete_wall_001/normal.jpg",
+          "material-library/assets/concrete_wall_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 006",
+        "paths": [
+          "material-library/assets/concrete_wall_006/color.jpg",
+          "material-library/assets/concrete_wall_006/normal.jpg",
+          "material-library/assets/concrete_wall_006/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_006/color.jpg",
+          "material-library/assets/concrete_wall_006/normal.jpg",
+          "material-library/assets/concrete_wall_006/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Roof Slates 02",
+        "paths": [
+          "material-library/assets/roof_slates_02/color.jpg",
+          "material-library/assets/roof_slates_02/normal.jpg",
+          "material-library/assets/roof_slates_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/roof_slates_02/color.jpg",
+          "material-library/assets/roof_slates_02/normal.jpg",
+          "material-library/assets/roof_slates_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Hessian 380",
+        "paths": [
+          "material-library/assets/hessian_380/color.jpg",
+          "material-library/assets/hessian_380/normal.jpg",
+          "material-library/assets/hessian_380/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/hessian_380/color.jpg",
+          "material-library/assets/hessian_380/normal.jpg",
+          "material-library/assets/hessian_380/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Coast Sand 01",
+        "paths": [
+          "material-library/assets/coast_sand_01/color.jpg",
+          "material-library/assets/coast_sand_01/normal.jpg",
+          "material-library/assets/coast_sand_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/coast_sand_01/color.jpg",
+          "material-library/assets/coast_sand_01/normal.jpg",
+          "material-library/assets/coast_sand_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Laminate Floor 03",
+        "paths": [
+          "material-library/assets/laminate_floor_03/color.jpg",
+          "material-library/assets/laminate_floor_03/normal.jpg",
+          "material-library/assets/laminate_floor_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/laminate_floor_03/color.jpg",
+          "material-library/assets/laminate_floor_03/normal.jpg",
+          "material-library/assets/laminate_floor_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Patio Tiles",
+        "paths": [
+          "material-library/assets/patio_tiles/color.jpg",
+          "material-library/assets/patio_tiles/normal.jpg",
+          "material-library/assets/patio_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/patio_tiles/color.jpg",
+          "material-library/assets/patio_tiles/normal.jpg",
+          "material-library/assets/patio_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Castle Wall Slates",
+        "paths": [
+          "material-library/assets/castle_wall_slates/color.jpg",
+          "material-library/assets/castle_wall_slates/normal.jpg",
+          "material-library/assets/castle_wall_slates/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/castle_wall_slates/color.jpg",
+          "material-library/assets/castle_wall_slates/normal.jpg",
+          "material-library/assets/castle_wall_slates/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick Moss 001",
+        "paths": [
+          "material-library/assets/brick_moss_001/color.jpg",
+          "material-library/assets/brick_moss_001/normal.jpg",
+          "material-library/assets/brick_moss_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brick_moss_001/color.jpg",
+          "material-library/assets/brick_moss_001/normal.jpg",
+          "material-library/assets/brick_moss_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Medieval Wall 01",
+        "paths": [
+          "material-library/assets/medieval_wall_01/color.jpg",
+          "material-library/assets/medieval_wall_01/normal.jpg",
+          "material-library/assets/medieval_wall_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/medieval_wall_01/color.jpg",
+          "material-library/assets/medieval_wall_01/normal.jpg",
+          "material-library/assets/medieval_wall_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Cracked Concrete",
+        "paths": [
+          "material-library/assets/cracked_concrete/color.jpg",
+          "material-library/assets/cracked_concrete/normal.jpg",
+          "material-library/assets/cracked_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/cracked_concrete/color.jpg",
+          "material-library/assets/cracked_concrete/normal.jpg",
+          "material-library/assets/cracked_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Metal Grate Rusty",
+        "paths": [
+          "material-library/assets/metal_grate_rusty/color.jpg",
+          "material-library/assets/metal_grate_rusty/normal.jpg",
+          "material-library/assets/metal_grate_rusty/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/metal_grate_rusty/color.jpg",
+          "material-library/assets/metal_grate_rusty/normal.jpg",
+          "material-library/assets/metal_grate_rusty/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Denim Fabric 06",
+        "paths": [
+          "material-library/assets/denim_fabric_06/color.jpg",
+          "material-library/assets/denim_fabric_06/normal.jpg",
+          "material-library/assets/denim_fabric_06/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/denim_fabric_06/color.jpg",
+          "material-library/assets/denim_fabric_06/normal.jpg",
+          "material-library/assets/denim_fabric_06/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Mud 03",
+        "paths": [
+          "material-library/assets/brown_mud_03/color.jpg",
+          "material-library/assets/brown_mud_03/normal.jpg",
+          "material-library/assets/brown_mud_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_mud_03/color.jpg",
+          "material-library/assets/brown_mud_03/normal.jpg",
+          "material-library/assets/brown_mud_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Weathered Planks",
+        "paths": [
+          "material-library/assets/weathered_planks/color.jpg",
+          "material-library/assets/weathered_planks/normal.jpg",
+          "material-library/assets/weathered_planks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/weathered_planks/color.jpg",
+          "material-library/assets/weathered_planks/normal.jpg",
+          "material-library/assets/weathered_planks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Floor Tiles 09",
+        "paths": [
+          "material-library/assets/floor_tiles_09/color.jpg",
+          "material-library/assets/floor_tiles_09/normal.jpg",
+          "material-library/assets/floor_tiles_09/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/floor_tiles_09/color.jpg",
+          "material-library/assets/floor_tiles_09/normal.jpg",
+          "material-library/assets/floor_tiles_09/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Dry Riverbed Rock",
+        "paths": [
+          "material-library/assets/dry_riverbed_rock/color.jpg",
+          "material-library/assets/dry_riverbed_rock/normal.jpg",
+          "material-library/assets/dry_riverbed_rock/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/dry_riverbed_rock/color.jpg",
+          "material-library/assets/dry_riverbed_rock/normal.jpg",
+          "material-library/assets/dry_riverbed_rock/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plaster Brick Pattern",
+        "paths": [
+          "material-library/assets/plaster_brick_pattern/color.jpg",
+          "material-library/assets/plaster_brick_pattern/normal.jpg",
+          "material-library/assets/plaster_brick_pattern/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plaster_brick_pattern/color.jpg",
+          "material-library/assets/plaster_brick_pattern/normal.jpg",
+          "material-library/assets/plaster_brick_pattern/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Red Plaster Weathered",
+        "paths": [
+          "material-library/assets/red_plaster_weathered/color.jpg",
+          "material-library/assets/red_plaster_weathered/normal.jpg",
+          "material-library/assets/red_plaster_weathered/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/red_plaster_weathered/color.jpg",
+          "material-library/assets/red_plaster_weathered/normal.jpg",
+          "material-library/assets/red_plaster_weathered/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brushed Concrete 03",
+        "paths": [
+          "material-library/assets/brushed_concrete_03/color.jpg",
+          "material-library/assets/brushed_concrete_03/normal.jpg",
+          "material-library/assets/brushed_concrete_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brushed_concrete_03/color.jpg",
+          "material-library/assets/brushed_concrete_03/normal.jpg",
+          "material-library/assets/brushed_concrete_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Thatch Roof Angled",
+        "paths": [
+          "material-library/assets/thatch_roof_angled/color.jpg",
+          "material-library/assets/thatch_roof_angled/normal.jpg",
+          "material-library/assets/thatch_roof_angled/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/thatch_roof_angled/color.jpg",
+          "material-library/assets/thatch_roof_angled/normal.jpg",
+          "material-library/assets/thatch_roof_angled/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Ribbed Corduroy",
+        "paths": [
+          "material-library/assets/ribbed_corduroy/color.jpg",
+          "material-library/assets/ribbed_corduroy/normal.jpg",
+          "material-library/assets/ribbed_corduroy/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/ribbed_corduroy/color.jpg",
+          "material-library/assets/ribbed_corduroy/normal.jpg",
+          "material-library/assets/ribbed_corduroy/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Gravelly Sand",
+        "paths": [
+          "material-library/assets/gravelly_sand/color.jpg",
+          "material-library/assets/gravelly_sand/normal.jpg",
+          "material-library/assets/gravelly_sand/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/gravelly_sand/color.jpg",
+          "material-library/assets/gravelly_sand/normal.jpg",
+          "material-library/assets/gravelly_sand/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Planks",
+        "paths": [
+          "material-library/assets/wood_planks/color.jpg",
+          "material-library/assets/wood_planks/normal.jpg",
+          "material-library/assets/wood_planks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_planks/color.jpg",
+          "material-library/assets/wood_planks/normal.jpg",
+          "material-library/assets/wood_planks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Square Floor Patern 01",
+        "paths": [
+          "material-library/assets/square_floor_patern_01/color.jpg",
+          "material-library/assets/square_floor_patern_01/normal.jpg",
+          "material-library/assets/square_floor_patern_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/square_floor_patern_01/color.jpg",
+          "material-library/assets/square_floor_patern_01/normal.jpg",
+          "material-library/assets/square_floor_patern_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Japanese Stone Wall",
+        "paths": [
+          "material-library/assets/japanese_stone_wall/color.jpg",
+          "material-library/assets/japanese_stone_wall/normal.jpg",
+          "material-library/assets/japanese_stone_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/japanese_stone_wall/color.jpg",
+          "material-library/assets/japanese_stone_wall/normal.jpg",
+          "material-library/assets/japanese_stone_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick Wall 005",
+        "paths": [
+          "material-library/assets/brick_wall_005/color.jpg",
+          "material-library/assets/brick_wall_005/normal.jpg",
+          "material-library/assets/brick_wall_005/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brick_wall_005/color.jpg",
+          "material-library/assets/brick_wall_005/normal.jpg",
+          "material-library/assets/brick_wall_005/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plastered Wall 05",
+        "paths": [
+          "material-library/assets/plastered_wall_05/color.jpg",
+          "material-library/assets/plastered_wall_05/normal.jpg",
+          "material-library/assets/plastered_wall_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plastered_wall_05/color.jpg",
+          "material-library/assets/plastered_wall_05/normal.jpg",
+          "material-library/assets/plastered_wall_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Pebble Cemented Floor",
+        "paths": [
+          "material-library/assets/pebble_cemented_floor/color.jpg",
+          "material-library/assets/pebble_cemented_floor/normal.jpg",
+          "material-library/assets/pebble_cemented_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/pebble_cemented_floor/color.jpg",
+          "material-library/assets/pebble_cemented_floor/normal.jpg",
+          "material-library/assets/pebble_cemented_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusty Metal Grid",
+        "paths": [
+          "material-library/assets/rusty_metal_grid/color.jpg",
+          "material-library/assets/rusty_metal_grid/normal.jpg",
+          "material-library/assets/rusty_metal_grid/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusty_metal_grid/color.jpg",
+          "material-library/assets/rusty_metal_grid/normal.jpg",
+          "material-library/assets/rusty_metal_grid/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Quatrefoil Jacquard Fabric",
+        "paths": [
+          "material-library/assets/quatrefoil_jacquard_fabric/color.jpg",
+          "material-library/assets/quatrefoil_jacquard_fabric/normal.jpg",
+          "material-library/assets/quatrefoil_jacquard_fabric/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/quatrefoil_jacquard_fabric/color.jpg",
+          "material-library/assets/quatrefoil_jacquard_fabric/normal.jpg",
+          "material-library/assets/quatrefoil_jacquard_fabric/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Mud 02",
+        "paths": [
+          "material-library/assets/brown_mud_02/color.jpg",
+          "material-library/assets/brown_mud_02/normal.jpg",
+          "material-library/assets/brown_mud_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_mud_02/color.jpg",
+          "material-library/assets/brown_mud_02/normal.jpg",
+          "material-library/assets/brown_mud_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rosewood Veneer1",
+        "paths": [
+          "material-library/assets/rosewood_veneer1/color.jpg",
+          "material-library/assets/rosewood_veneer1/normal.jpg",
+          "material-library/assets/rosewood_veneer1/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rosewood_veneer1/color.jpg",
+          "material-library/assets/rosewood_veneer1/normal.jpg",
+          "material-library/assets/rosewood_veneer1/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grey Roof Tiles",
+        "paths": [
+          "material-library/assets/grey_roof_tiles/color.jpg",
+          "material-library/assets/grey_roof_tiles/normal.jpg",
+          "material-library/assets/grey_roof_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grey_roof_tiles/color.jpg",
+          "material-library/assets/grey_roof_tiles/normal.jpg",
+          "material-library/assets/grey_roof_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock 05",
+        "paths": [
+          "material-library/assets/rock_05/color.jpg",
+          "material-library/assets/rock_05/normal.jpg",
+          "material-library/assets/rock_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_05/color.jpg",
+          "material-library/assets/rock_05/normal.jpg",
+          "material-library/assets/rock_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Patterned Brick Floor",
+        "paths": [
+          "material-library/assets/patterned_brick_floor/color.jpg",
+          "material-library/assets/patterned_brick_floor/normal.jpg",
+          "material-library/assets/patterned_brick_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/patterned_brick_floor/color.jpg",
+          "material-library/assets/patterned_brick_floor/normal.jpg",
+          "material-library/assets/patterned_brick_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 004",
+        "paths": [
+          "material-library/assets/concrete_wall_004/color.jpg",
+          "material-library/assets/concrete_wall_004/normal.jpg",
+          "material-library/assets/concrete_wall_004/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_004/color.jpg",
+          "material-library/assets/concrete_wall_004/normal.jpg",
+          "material-library/assets/concrete_wall_004/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Floor Damaged 01",
+        "paths": [
+          "material-library/assets/concrete_floor_damaged_01/color.jpg",
+          "material-library/assets/concrete_floor_damaged_01/normal.jpg",
+          "material-library/assets/concrete_floor_damaged_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_floor_damaged_01/color.jpg",
+          "material-library/assets/concrete_floor_damaged_01/normal.jpg",
+          "material-library/assets/concrete_floor_damaged_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Roof 07",
+        "paths": [
+          "material-library/assets/roof_07/color.jpg",
+          "material-library/assets/roof_07/normal.jpg",
+          "material-library/assets/roof_07/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/roof_07/color.jpg",
+          "material-library/assets/roof_07/normal.jpg",
+          "material-library/assets/roof_07/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Gingham Check",
+        "paths": [
+          "material-library/assets/gingham_check/color.jpg",
+          "material-library/assets/gingham_check/normal.jpg",
+          "material-library/assets/gingham_check/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/gingham_check/color.jpg",
+          "material-library/assets/gingham_check/normal.jpg",
+          "material-library/assets/gingham_check/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grass Path 2",
+        "paths": [
+          "material-library/assets/grass_path_2/color.jpg",
+          "material-library/assets/grass_path_2/normal.jpg",
+          "material-library/assets/grass_path_2/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grass_path_2/color.jpg",
+          "material-library/assets/grass_path_2/normal.jpg",
+          "material-library/assets/grass_path_2/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Bark Brown 01",
+        "paths": [
+          "material-library/assets/bark_brown_01/color.jpg",
+          "material-library/assets/bark_brown_01/normal.jpg",
+          "material-library/assets/bark_brown_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/bark_brown_01/color.jpg",
+          "material-library/assets/bark_brown_01/normal.jpg",
+          "material-library/assets/bark_brown_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Stone Tile Wall",
+        "paths": [
+          "material-library/assets/stone_tile_wall/color.jpg",
+          "material-library/assets/stone_tile_wall/normal.jpg",
+          "material-library/assets/stone_tile_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/stone_tile_wall/color.jpg",
+          "material-library/assets/stone_tile_wall/normal.jpg",
+          "material-library/assets/stone_tile_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Broken Wall",
+        "paths": [
+          "material-library/assets/broken_wall/color.jpg",
+          "material-library/assets/broken_wall/normal.jpg",
+          "material-library/assets/broken_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/broken_wall/color.jpg",
+          "material-library/assets/broken_wall/normal.jpg",
+          "material-library/assets/broken_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick Floor 002",
+        "paths": [
+          "material-library/assets/t_brick_floor_002/color.jpg",
+          "material-library/assets/t_brick_floor_002/normal.jpg",
+          "material-library/assets/t_brick_floor_002/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/t_brick_floor_002/color.jpg",
+          "material-library/assets/t_brick_floor_002/normal.jpg",
+          "material-library/assets/t_brick_floor_002/roughness.jpg"
+        ]
+      },
+      {
+        "name": "White Plaster Rough 02",
+        "paths": [
+          "material-library/assets/white_plaster_rough_02/color.jpg",
+          "material-library/assets/white_plaster_rough_02/normal.jpg",
+          "material-library/assets/white_plaster_rough_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/white_plaster_rough_02/color.jpg",
+          "material-library/assets/white_plaster_rough_02/normal.jpg",
+          "material-library/assets/white_plaster_rough_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brushed Concrete 2",
+        "paths": [
+          "material-library/assets/brushed_concrete_2/color.jpg",
+          "material-library/assets/brushed_concrete_2/normal.jpg",
+          "material-library/assets/brushed_concrete_2/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brushed_concrete_2/color.jpg",
+          "material-library/assets/brushed_concrete_2/normal.jpg",
+          "material-library/assets/brushed_concrete_2/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Reed Roof 04",
+        "paths": [
+          "material-library/assets/reed_roof_04/color.jpg",
+          "material-library/assets/reed_roof_04/normal.jpg",
+          "material-library/assets/reed_roof_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/reed_roof_04/color.jpg",
+          "material-library/assets/reed_roof_04/normal.jpg",
+          "material-library/assets/reed_roof_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wool Boucle",
+        "paths": [
+          "material-library/assets/wool_boucle/color.jpg",
+          "material-library/assets/wool_boucle/normal.jpg",
+          "material-library/assets/wool_boucle/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wool_boucle/color.jpg",
+          "material-library/assets/wool_boucle/normal.jpg",
+          "material-library/assets/wool_boucle/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocks Ground 01",
+        "paths": [
+          "material-library/assets/rocks_ground_01/color.jpg",
+          "material-library/assets/rocks_ground_01/normal.jpg",
+          "material-library/assets/rocks_ground_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocks_ground_01/color.jpg",
+          "material-library/assets/rocks_ground_01/normal.jpg",
+          "material-library/assets/rocks_ground_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Old Planks 02",
+        "paths": [
+          "material-library/assets/old_planks_02/color.jpg",
+          "material-library/assets/old_planks_02/normal.jpg",
+          "material-library/assets/old_planks_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/old_planks_02/color.jpg",
+          "material-library/assets/old_planks_02/normal.jpg",
+          "material-library/assets/old_planks_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Seaworn Stone Tiles",
+        "paths": [
+          "material-library/assets/seaworn_stone_tiles/color.jpg",
+          "material-library/assets/seaworn_stone_tiles/normal.jpg",
+          "material-library/assets/seaworn_stone_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/seaworn_stone_tiles/color.jpg",
+          "material-library/assets/seaworn_stone_tiles/normal.jpg",
+          "material-library/assets/seaworn_stone_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock Tile Floor",
+        "paths": [
+          "material-library/assets/rock_tile_floor/color.jpg",
+          "material-library/assets/rock_tile_floor/normal.jpg",
+          "material-library/assets/rock_tile_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_tile_floor/color.jpg",
+          "material-library/assets/rock_tile_floor/normal.jpg",
+          "material-library/assets/rock_tile_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Brick Wall 001",
+        "paths": [
+          "material-library/assets/concrete_brick_wall_001/color.jpg",
+          "material-library/assets/concrete_brick_wall_001/normal.jpg",
+          "material-library/assets/concrete_brick_wall_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_brick_wall_001/color.jpg",
+          "material-library/assets/concrete_brick_wall_001/normal.jpg",
+          "material-library/assets/concrete_brick_wall_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Damaged Plaster",
+        "paths": [
+          "material-library/assets/damaged_plaster/color.jpg",
+          "material-library/assets/damaged_plaster/normal.jpg",
+          "material-library/assets/damaged_plaster/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/damaged_plaster/color.jpg",
+          "material-library/assets/damaged_plaster/normal.jpg",
+          "material-library/assets/damaged_plaster/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rebar Reinforced Concrete",
+        "paths": [
+          "material-library/assets/rebar_reinforced_concrete/color.jpg",
+          "material-library/assets/rebar_reinforced_concrete/normal.jpg",
+          "material-library/assets/rebar_reinforced_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rebar_reinforced_concrete/color.jpg",
+          "material-library/assets/rebar_reinforced_concrete/normal.jpg",
+          "material-library/assets/rebar_reinforced_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Riet 01",
+        "paths": [
+          "material-library/assets/riet_01/color.jpg",
+          "material-library/assets/riet_01/normal.jpg",
+          "material-library/assets/riet_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/riet_01/color.jpg",
+          "material-library/assets/riet_01/normal.jpg",
+          "material-library/assets/riet_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Floral Jacquard",
+        "paths": [
+          "material-library/assets/floral_jacquard/color.jpg",
+          "material-library/assets/floral_jacquard/normal.jpg",
+          "material-library/assets/floral_jacquard/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/floral_jacquard/color.jpg",
+          "material-library/assets/floral_jacquard/normal.jpg",
+          "material-library/assets/floral_jacquard/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Asphalt 01",
+        "paths": [
+          "material-library/assets/asphalt_01/color.jpg",
+          "material-library/assets/asphalt_01/normal.jpg",
+          "material-library/assets/asphalt_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/asphalt_01/color.jpg",
+          "material-library/assets/asphalt_01/normal.jpg",
+          "material-library/assets/asphalt_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Planks Grey",
+        "paths": [
+          "material-library/assets/wood_planks_grey/color.jpg",
+          "material-library/assets/wood_planks_grey/normal.jpg",
+          "material-library/assets/wood_planks_grey/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_planks_grey/color.jpg",
+          "material-library/assets/wood_planks_grey/normal.jpg",
+          "material-library/assets/wood_planks_grey/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Stone Embedded Tiles",
+        "paths": [
+          "material-library/assets/stone_embedded_tiles/color.jpg",
+          "material-library/assets/stone_embedded_tiles/normal.jpg",
+          "material-library/assets/stone_embedded_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/stone_embedded_tiles/color.jpg",
+          "material-library/assets/stone_embedded_tiles/normal.jpg",
+          "material-library/assets/stone_embedded_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocky Terrain",
+        "paths": [
+          "material-library/assets/rocky_terrain/color.jpg",
+          "material-library/assets/rocky_terrain/normal.jpg",
+          "material-library/assets/rocky_terrain/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocky_terrain/color.jpg",
+          "material-library/assets/rocky_terrain/normal.jpg",
+          "material-library/assets/rocky_terrain/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Floor Bricks 02",
+        "paths": [
+          "material-library/assets/floor_bricks_02/color.jpg",
+          "material-library/assets/floor_bricks_02/normal.jpg",
+          "material-library/assets/floor_bricks_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/floor_bricks_02/color.jpg",
+          "material-library/assets/floor_bricks_02/normal.jpg",
+          "material-library/assets/floor_bricks_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Clay Floor 001",
+        "paths": [
+          "material-library/assets/clay_floor_001/color.jpg",
+          "material-library/assets/clay_floor_001/normal.jpg",
+          "material-library/assets/clay_floor_001/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/clay_floor_001/color.jpg",
+          "material-library/assets/clay_floor_001/normal.jpg",
+          "material-library/assets/clay_floor_001/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Floor",
+        "paths": [
+          "material-library/assets/concrete_floor/color.jpg",
+          "material-library/assets/concrete_floor/normal.jpg",
+          "material-library/assets/concrete_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_floor/color.jpg",
+          "material-library/assets/concrete_floor/normal.jpg",
+          "material-library/assets/concrete_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Roof 3",
+        "paths": [
+          "material-library/assets/roof_3/color.jpg",
+          "material-library/assets/roof_3/normal.jpg",
+          "material-library/assets/roof_3/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/roof_3/color.jpg",
+          "material-library/assets/roof_3/normal.jpg",
+          "material-library/assets/roof_3/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Polar Fleece",
+        "paths": [
+          "material-library/assets/polar_fleece/color.jpg",
+          "material-library/assets/polar_fleece/normal.jpg",
+          "material-library/assets/polar_fleece/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/polar_fleece/color.jpg",
+          "material-library/assets/polar_fleece/normal.jpg",
+          "material-library/assets/polar_fleece/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocks Ground 05",
+        "paths": [
+          "material-library/assets/rocks_ground_05/color.jpg",
+          "material-library/assets/rocks_ground_05/normal.jpg",
+          "material-library/assets/rocks_ground_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocks_ground_05/color.jpg",
+          "material-library/assets/rocks_ground_05/normal.jpg",
+          "material-library/assets/rocks_ground_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Bark Willow",
+        "paths": [
+          "material-library/assets/bark_willow/color.jpg",
+          "material-library/assets/bark_willow/normal.jpg",
+          "material-library/assets/bark_willow/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/bark_willow/color.jpg",
+          "material-library/assets/bark_willow/normal.jpg",
+          "material-library/assets/bark_willow/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Worn Tile Floor",
+        "paths": [
+          "material-library/assets/worn_tile_floor/color.jpg",
+          "material-library/assets/worn_tile_floor/normal.jpg",
+          "material-library/assets/worn_tile_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/worn_tile_floor/color.jpg",
+          "material-library/assets/worn_tile_floor/normal.jpg",
+          "material-library/assets/worn_tile_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock 08",
+        "paths": [
+          "material-library/assets/rock_08/color.jpg",
+          "material-library/assets/rock_08/normal.jpg",
+          "material-library/assets/rock_08/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_08/color.jpg",
+          "material-library/assets/rock_08/normal.jpg",
+          "material-library/assets/rock_08/roughness.jpg"
+        ]
+      },
+      {
+        "name": "White Sandstone Blocks 02",
+        "paths": [
+          "material-library/assets/white_sandstone_blocks_02/color.jpg",
+          "material-library/assets/white_sandstone_blocks_02/normal.jpg",
+          "material-library/assets/white_sandstone_blocks_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/white_sandstone_blocks_02/color.jpg",
+          "material-library/assets/white_sandstone_blocks_02/normal.jpg",
+          "material-library/assets/white_sandstone_blocks_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plastered Wall 02",
+        "paths": [
+          "material-library/assets/plastered_wall_02/color.jpg",
+          "material-library/assets/plastered_wall_02/normal.jpg",
+          "material-library/assets/plastered_wall_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plastered_wall_02/color.jpg",
+          "material-library/assets/plastered_wall_02/normal.jpg",
+          "material-library/assets/plastered_wall_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 002",
+        "paths": [
+          "material-library/assets/t_concrete_wall_002/color.jpg",
+          "material-library/assets/t_concrete_wall_002/normal.jpg",
+          "material-library/assets/t_concrete_wall_002/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/t_concrete_wall_002/color.jpg",
+          "material-library/assets/t_concrete_wall_002/normal.jpg",
+          "material-library/assets/t_concrete_wall_002/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Red Slate Roof Tiles 01",
+        "paths": [
+          "material-library/assets/red_slate_roof_tiles_01/color.jpg",
+          "material-library/assets/red_slate_roof_tiles_01/normal.jpg",
+          "material-library/assets/red_slate_roof_tiles_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/red_slate_roof_tiles_01/color.jpg",
+          "material-library/assets/red_slate_roof_tiles_01/normal.jpg",
+          "material-library/assets/red_slate_roof_tiles_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Corrugated Iron 03",
+        "paths": [
+          "material-library/assets/corrugated_iron_03/color.jpg",
+          "material-library/assets/corrugated_iron_03/normal.jpg",
+          "material-library/assets/corrugated_iron_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/corrugated_iron_03/color.jpg",
+          "material-library/assets/corrugated_iron_03/normal.jpg",
+          "material-library/assets/corrugated_iron_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Red Laterite Soil Stones",
+        "paths": [
+          "material-library/assets/red_laterite_soil_stones/color.jpg",
+          "material-library/assets/red_laterite_soil_stones/normal.jpg",
+          "material-library/assets/red_laterite_soil_stones/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/red_laterite_soil_stones/color.jpg",
+          "material-library/assets/red_laterite_soil_stones/normal.jpg",
+          "material-library/assets/red_laterite_soil_stones/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Bark Willow 02",
+        "paths": [
+          "material-library/assets/bark_willow_02/color.jpg",
+          "material-library/assets/bark_willow_02/normal.jpg",
+          "material-library/assets/bark_willow_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/bark_willow_02/color.jpg",
+          "material-library/assets/bark_willow_02/normal.jpg",
+          "material-library/assets/bark_willow_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Checkered Pavement Tiles",
+        "paths": [
+          "material-library/assets/checkered_pavement_tiles/color.jpg",
+          "material-library/assets/checkered_pavement_tiles/normal.jpg",
+          "material-library/assets/checkered_pavement_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/checkered_pavement_tiles/color.jpg",
+          "material-library/assets/checkered_pavement_tiles/normal.jpg",
+          "material-library/assets/checkered_pavement_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Plastered Stone Wall",
+        "paths": [
+          "material-library/assets/plastered_stone_wall/color.jpg",
+          "material-library/assets/plastered_stone_wall/normal.jpg",
+          "material-library/assets/plastered_stone_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/plastered_stone_wall/color.jpg",
+          "material-library/assets/plastered_stone_wall/normal.jpg",
+          "material-library/assets/plastered_stone_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wall Bricks Plaster",
+        "paths": [
+          "material-library/assets/wall_bricks_plaster/color.jpg",
+          "material-library/assets/wall_bricks_plaster/normal.jpg",
+          "material-library/assets/wall_bricks_plaster/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wall_bricks_plaster/color.jpg",
+          "material-library/assets/wall_bricks_plaster/normal.jpg",
+          "material-library/assets/wall_bricks_plaster/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Plaster Broken",
+        "paths": [
+          "material-library/assets/rough_plaster_broken/color.jpg",
+          "material-library/assets/rough_plaster_broken/normal.jpg",
+          "material-library/assets/rough_plaster_broken/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_plaster_broken/color.jpg",
+          "material-library/assets/rough_plaster_broken/normal.jpg",
+          "material-library/assets/rough_plaster_broken/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 005",
+        "paths": [
+          "material-library/assets/concrete_wall_005/color.jpg",
+          "material-library/assets/concrete_wall_005/normal.jpg",
+          "material-library/assets/concrete_wall_005/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_005/color.jpg",
+          "material-library/assets/concrete_wall_005/normal.jpg",
+          "material-library/assets/concrete_wall_005/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Reed Roof 03",
+        "paths": [
+          "material-library/assets/reed_roof_03/color.jpg",
+          "material-library/assets/reed_roof_03/normal.jpg",
+          "material-library/assets/reed_roof_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/reed_roof_03/color.jpg",
+          "material-library/assets/reed_roof_03/normal.jpg",
+          "material-library/assets/reed_roof_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Caban",
+        "paths": [
+          "material-library/assets/caban/color.jpg",
+          "material-library/assets/caban/normal.jpg",
+          "material-library/assets/caban/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/caban/color.jpg",
+          "material-library/assets/caban/normal.jpg",
+          "material-library/assets/caban/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Forest Leaves 04",
+        "paths": [
+          "material-library/assets/forest_leaves_04/color.jpg",
+          "material-library/assets/forest_leaves_04/normal.jpg",
+          "material-library/assets/forest_leaves_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/forest_leaves_04/color.jpg",
+          "material-library/assets/forest_leaves_04/normal.jpg",
+          "material-library/assets/forest_leaves_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Floor Worn",
+        "paths": [
+          "material-library/assets/wood_floor_worn/color.jpg",
+          "material-library/assets/wood_floor_worn/normal.jpg",
+          "material-library/assets/wood_floor_worn/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_floor_worn/color.jpg",
+          "material-library/assets/wood_floor_worn/normal.jpg",
+          "material-library/assets/wood_floor_worn/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Clay Roof Tiles 03",
+        "paths": [
+          "material-library/assets/clay_roof_tiles_03/color.jpg",
+          "material-library/assets/clay_roof_tiles_03/normal.jpg",
+          "material-library/assets/clay_roof_tiles_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/clay_roof_tiles_03/color.jpg",
+          "material-library/assets/clay_roof_tiles_03/normal.jpg",
+          "material-library/assets/clay_roof_tiles_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock 04",
+        "paths": [
+          "material-library/assets/rock_04/color.jpg",
+          "material-library/assets/rock_04/normal.jpg",
+          "material-library/assets/rock_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_04/color.jpg",
+          "material-library/assets/rock_04/normal.jpg",
+          "material-library/assets/rock_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick Wall 02",
+        "paths": [
+          "material-library/assets/brick_wall_02/color.jpg",
+          "material-library/assets/brick_wall_02/normal.jpg",
+          "material-library/assets/brick_wall_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brick_wall_02/color.jpg",
+          "material-library/assets/brick_wall_02/normal.jpg",
+          "material-library/assets/brick_wall_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Plaster 03",
+        "paths": [
+          "material-library/assets/rough_plaster_03/color.jpg",
+          "material-library/assets/rough_plaster_03/normal.jpg",
+          "material-library/assets/rough_plaster_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_plaster_03/color.jpg",
+          "material-library/assets/rough_plaster_03/normal.jpg",
+          "material-library/assets/rough_plaster_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Pavement 02",
+        "paths": [
+          "material-library/assets/concrete_pavement_02/color.jpg",
+          "material-library/assets/concrete_pavement_02/normal.jpg",
+          "material-library/assets/concrete_pavement_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_pavement_02/color.jpg",
+          "material-library/assets/concrete_pavement_02/normal.jpg",
+          "material-library/assets/concrete_pavement_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusty Metal 05",
+        "paths": [
+          "material-library/assets/rusty_metal_05/color.jpg",
+          "material-library/assets/rusty_metal_05/normal.jpg",
+          "material-library/assets/rusty_metal_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusty_metal_05/color.jpg",
+          "material-library/assets/rusty_metal_05/normal.jpg",
+          "material-library/assets/rusty_metal_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Denim Fabric 03",
+        "paths": [
+          "material-library/assets/denim_fabric_03/color.jpg",
+          "material-library/assets/denim_fabric_03/normal.jpg",
+          "material-library/assets/denim_fabric_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/denim_fabric_03/color.jpg",
+          "material-library/assets/denim_fabric_03/normal.jpg",
+          "material-library/assets/denim_fabric_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Asphalt Pit Lane",
+        "paths": [
+          "material-library/assets/asphalt_pit_lane/color.jpg",
+          "material-library/assets/asphalt_pit_lane/normal.jpg",
+          "material-library/assets/asphalt_pit_lane/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/asphalt_pit_lane/color.jpg",
+          "material-library/assets/asphalt_pit_lane/normal.jpg",
+          "material-library/assets/asphalt_pit_lane/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wooden Planks",
+        "paths": [
+          "material-library/assets/wooden_planks/color.jpg",
+          "material-library/assets/wooden_planks/normal.jpg",
+          "material-library/assets/wooden_planks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wooden_planks/color.jpg",
+          "material-library/assets/wooden_planks/normal.jpg",
+          "material-library/assets/wooden_planks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Terlenka",
+        "paths": [
+          "material-library/assets/terlenka/color.jpg",
+          "material-library/assets/terlenka/normal.jpg",
+          "material-library/assets/terlenka/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/terlenka/color.jpg",
+          "material-library/assets/terlenka/normal.jpg",
+          "material-library/assets/terlenka/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock 06",
+        "paths": [
+          "material-library/assets/rock_06/color.jpg",
+          "material-library/assets/rock_06/normal.jpg",
+          "material-library/assets/rock_06/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_06/color.jpg",
+          "material-library/assets/rock_06/normal.jpg",
+          "material-library/assets/rock_06/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Large Sandstone Blocks 01",
+        "paths": [
+          "material-library/assets/large_sandstone_blocks_01/color.jpg",
+          "material-library/assets/large_sandstone_blocks_01/normal.jpg",
+          "material-library/assets/large_sandstone_blocks_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/large_sandstone_blocks_01/color.jpg",
+          "material-library/assets/large_sandstone_blocks_01/normal.jpg",
+          "material-library/assets/large_sandstone_blocks_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grey Plaster 03",
+        "paths": [
+          "material-library/assets/grey_plaster_03/color.jpg",
+          "material-library/assets/grey_plaster_03/normal.jpg",
+          "material-library/assets/grey_plaster_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grey_plaster_03/color.jpg",
+          "material-library/assets/grey_plaster_03/normal.jpg",
+          "material-library/assets/grey_plaster_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Floor Worn 02",
+        "paths": [
+          "material-library/assets/concrete_floor_worn_02/color.jpg",
+          "material-library/assets/concrete_floor_worn_02/normal.jpg",
+          "material-library/assets/concrete_floor_worn_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_floor_worn_02/color.jpg",
+          "material-library/assets/concrete_floor_worn_02/normal.jpg",
+          "material-library/assets/concrete_floor_worn_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Container Side",
+        "paths": [
+          "material-library/assets/container_side/color.jpg",
+          "material-library/assets/container_side/normal.jpg",
+          "material-library/assets/container_side/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/container_side/color.jpg",
+          "material-library/assets/container_side/normal.jpg",
+          "material-library/assets/container_side/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Bi Stretch",
+        "paths": [
+          "material-library/assets/bi_stretch/color.jpg",
+          "material-library/assets/bi_stretch/normal.jpg",
+          "material-library/assets/bi_stretch/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/bi_stretch/color.jpg",
+          "material-library/assets/bi_stretch/normal.jpg",
+          "material-library/assets/bi_stretch/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Cobblestone Floor 04",
+        "paths": [
+          "material-library/assets/cobblestone_floor_04/color.jpg",
+          "material-library/assets/cobblestone_floor_04/normal.jpg",
+          "material-library/assets/cobblestone_floor_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/cobblestone_floor_04/color.jpg",
+          "material-library/assets/cobblestone_floor_04/normal.jpg",
+          "material-library/assets/cobblestone_floor_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Laminate Floor",
+        "paths": [
+          "material-library/assets/laminate_floor/color.jpg",
+          "material-library/assets/laminate_floor/normal.jpg",
+          "material-library/assets/laminate_floor/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/laminate_floor/color.jpg",
+          "material-library/assets/laminate_floor/normal.jpg",
+          "material-library/assets/laminate_floor/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Tile Facade",
+        "paths": [
+          "material-library/assets/concrete_tile_facade/color.jpg",
+          "material-library/assets/concrete_tile_facade/normal.jpg",
+          "material-library/assets/concrete_tile_facade/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_tile_facade/color.jpg",
+          "material-library/assets/concrete_tile_facade/normal.jpg",
+          "material-library/assets/concrete_tile_facade/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock Pitted Mossy",
+        "paths": [
+          "material-library/assets/rock_pitted_mossy/color.jpg",
+          "material-library/assets/rock_pitted_mossy/normal.jpg",
+          "material-library/assets/rock_pitted_mossy/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_pitted_mossy/color.jpg",
+          "material-library/assets/rock_pitted_mossy/normal.jpg",
+          "material-library/assets/rock_pitted_mossy/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brick Pavement 02",
+        "paths": [
+          "material-library/assets/brick_pavement_02/color.jpg",
+          "material-library/assets/brick_pavement_02/normal.jpg",
+          "material-library/assets/brick_pavement_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brick_pavement_02/color.jpg",
+          "material-library/assets/brick_pavement_02/normal.jpg",
+          "material-library/assets/brick_pavement_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Yellow Plaster",
+        "paths": [
+          "material-library/assets/yellow_plaster/color.jpg",
+          "material-library/assets/yellow_plaster/normal.jpg",
+          "material-library/assets/yellow_plaster/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/yellow_plaster/color.jpg",
+          "material-library/assets/yellow_plaster/normal.jpg",
+          "material-library/assets/yellow_plaster/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Pavers",
+        "paths": [
+          "material-library/assets/concrete_pavers/color.jpg",
+          "material-library/assets/concrete_pavers/normal.jpg",
+          "material-library/assets/concrete_pavers/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_pavers/color.jpg",
+          "material-library/assets/concrete_pavers/normal.jpg",
+          "material-library/assets/concrete_pavers/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Worn Shutter",
+        "paths": [
+          "material-library/assets/worn_shutter/color.jpg",
+          "material-library/assets/worn_shutter/normal.jpg",
+          "material-library/assets/worn_shutter/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/worn_shutter/color.jpg",
+          "material-library/assets/worn_shutter/normal.jpg",
+          "material-library/assets/worn_shutter/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Denim Fabric 05",
+        "paths": [
+          "material-library/assets/denim_fabric_05/color.jpg",
+          "material-library/assets/denim_fabric_05/normal.jpg",
+          "material-library/assets/denim_fabric_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/denim_fabric_05/color.jpg",
+          "material-library/assets/denim_fabric_05/normal.jpg",
+          "material-library/assets/denim_fabric_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rocks Ground 06",
+        "paths": [
+          "material-library/assets/rocks_ground_06/color.jpg",
+          "material-library/assets/rocks_ground_06/normal.jpg",
+          "material-library/assets/rocks_ground_06/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rocks_ground_06/color.jpg",
+          "material-library/assets/rocks_ground_06/normal.jpg",
+          "material-library/assets/rocks_ground_06/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Planks 05",
+        "paths": [
+          "material-library/assets/brown_planks_05/color.jpg",
+          "material-library/assets/brown_planks_05/normal.jpg",
+          "material-library/assets/brown_planks_05/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_planks_05/color.jpg",
+          "material-library/assets/brown_planks_05/normal.jpg",
+          "material-library/assets/brown_planks_05/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Tiles 02",
+        "paths": [
+          "material-library/assets/concrete_tiles_02/color.jpg",
+          "material-library/assets/concrete_tiles_02/normal.jpg",
+          "material-library/assets/concrete_tiles_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_tiles_02/color.jpg",
+          "material-library/assets/concrete_tiles_02/normal.jpg",
+          "material-library/assets/concrete_tiles_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Lichen Rock",
+        "paths": [
+          "material-library/assets/lichen_rock/color.jpg",
+          "material-library/assets/lichen_rock/normal.jpg",
+          "material-library/assets/lichen_rock/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/lichen_rock/color.jpg",
+          "material-library/assets/lichen_rock/normal.jpg",
+          "material-library/assets/lichen_rock/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Broken Brick Wall",
+        "paths": [
+          "material-library/assets/broken_brick_wall/color.jpg",
+          "material-library/assets/broken_brick_wall/normal.jpg",
+          "material-library/assets/broken_brick_wall/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/broken_brick_wall/color.jpg",
+          "material-library/assets/broken_brick_wall/normal.jpg",
+          "material-library/assets/broken_brick_wall/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Coral Fort Wall 01",
+        "paths": [
+          "material-library/assets/coral_fort_wall_01/color.jpg",
+          "material-library/assets/coral_fort_wall_01/normal.jpg",
+          "material-library/assets/coral_fort_wall_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/coral_fort_wall_01/color.jpg",
+          "material-library/assets/coral_fort_wall_01/normal.jpg",
+          "material-library/assets/coral_fort_wall_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Moss",
+        "paths": [
+          "material-library/assets/concrete_moss/color.jpg",
+          "material-library/assets/concrete_moss/normal.jpg",
+          "material-library/assets/concrete_moss/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_moss/color.jpg",
+          "material-library/assets/concrete_moss/normal.jpg",
+          "material-library/assets/concrete_moss/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rusted Shutter",
+        "paths": [
+          "material-library/assets/rusted_shutter/color.jpg",
+          "material-library/assets/rusted_shutter/normal.jpg",
+          "material-library/assets/rusted_shutter/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rusted_shutter/color.jpg",
+          "material-library/assets/rusted_shutter/normal.jpg",
+          "material-library/assets/rusted_shutter/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Denim Fabric 04",
+        "paths": [
+          "material-library/assets/denim_fabric_04/color.jpg",
+          "material-library/assets/denim_fabric_04/normal.jpg",
+          "material-library/assets/denim_fabric_04/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/denim_fabric_04/color.jpg",
+          "material-library/assets/denim_fabric_04/normal.jpg",
+          "material-library/assets/denim_fabric_04/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Dirty Concrete",
+        "paths": [
+          "material-library/assets/dirty_concrete/color.jpg",
+          "material-library/assets/dirty_concrete/normal.jpg",
+          "material-library/assets/dirty_concrete/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/dirty_concrete/color.jpg",
+          "material-library/assets/dirty_concrete/normal.jpg",
+          "material-library/assets/dirty_concrete/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Wood Peeling Paint Weathered",
+        "paths": [
+          "material-library/assets/wood_peeling_paint_weathered/color.jpg",
+          "material-library/assets/wood_peeling_paint_weathered/normal.jpg",
+          "material-library/assets/wood_peeling_paint_weathered/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/wood_peeling_paint_weathered/color.jpg",
+          "material-library/assets/wood_peeling_paint_weathered/normal.jpg",
+          "material-library/assets/wood_peeling_paint_weathered/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Grey Cartago 02",
+        "paths": [
+          "material-library/assets/grey_cartago_02/color.jpg",
+          "material-library/assets/grey_cartago_02/normal.jpg",
+          "material-library/assets/grey_cartago_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/grey_cartago_02/color.jpg",
+          "material-library/assets/grey_cartago_02/normal.jpg",
+          "material-library/assets/grey_cartago_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock Wall 02",
+        "paths": [
+          "material-library/assets/rock_wall_02/color.jpg",
+          "material-library/assets/rock_wall_02/normal.jpg",
+          "material-library/assets/rock_wall_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_wall_02/color.jpg",
+          "material-library/assets/rock_wall_02/normal.jpg",
+          "material-library/assets/rock_wall_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "White Sandstone Bricks 03",
+        "paths": [
+          "material-library/assets/white_sandstone_bricks_03/color.jpg",
+          "material-library/assets/white_sandstone_bricks_03/normal.jpg",
+          "material-library/assets/white_sandstone_bricks_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/white_sandstone_bricks_03/color.jpg",
+          "material-library/assets/white_sandstone_bricks_03/normal.jpg",
+          "material-library/assets/white_sandstone_bricks_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "White Plaster Rough 01",
+        "paths": [
+          "material-library/assets/white_plaster_rough_01/color.jpg",
+          "material-library/assets/white_plaster_rough_01/normal.jpg",
+          "material-library/assets/white_plaster_rough_01/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/white_plaster_rough_01/color.jpg",
+          "material-library/assets/white_plaster_rough_01/normal.jpg",
+          "material-library/assets/white_plaster_rough_01/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Wall 009",
+        "paths": [
+          "material-library/assets/concrete_wall_009/color.jpg",
+          "material-library/assets/concrete_wall_009/normal.jpg",
+          "material-library/assets/concrete_wall_009/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_wall_009/color.jpg",
+          "material-library/assets/concrete_wall_009/normal.jpg",
+          "material-library/assets/concrete_wall_009/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Exterior Wall Cladding",
+        "paths": [
+          "material-library/assets/exterior_wall_cladding/color.jpg",
+          "material-library/assets/exterior_wall_cladding/normal.jpg",
+          "material-library/assets/exterior_wall_cladding/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/exterior_wall_cladding/color.jpg",
+          "material-library/assets/exterior_wall_cladding/normal.jpg",
+          "material-library/assets/exterior_wall_cladding/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Jersey Melange",
+        "paths": [
+          "material-library/assets/jersey_melange/color.jpg",
+          "material-library/assets/jersey_melange/normal.jpg",
+          "material-library/assets/jersey_melange/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/jersey_melange/color.jpg",
+          "material-library/assets/jersey_melange/normal.jpg",
+          "material-library/assets/jersey_melange/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Snow Field Aerial",
+        "paths": [
+          "material-library/assets/snow_field_aerial/color.jpg",
+          "material-library/assets/snow_field_aerial/normal.jpg",
+          "material-library/assets/snow_field_aerial/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/snow_field_aerial/color.jpg",
+          "material-library/assets/snow_field_aerial/normal.jpg",
+          "material-library/assets/snow_field_aerial/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Dark Wooden Planks",
+        "paths": [
+          "material-library/assets/dark_wooden_planks/color.jpg",
+          "material-library/assets/dark_wooden_planks/normal.jpg",
+          "material-library/assets/dark_wooden_planks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/dark_wooden_planks/color.jpg",
+          "material-library/assets/dark_wooden_planks/normal.jpg",
+          "material-library/assets/dark_wooden_planks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Square Tiles 03",
+        "paths": [
+          "material-library/assets/square_tiles_03/color.jpg",
+          "material-library/assets/square_tiles_03/normal.jpg",
+          "material-library/assets/square_tiles_03/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/square_tiles_03/color.jpg",
+          "material-library/assets/square_tiles_03/normal.jpg",
+          "material-library/assets/square_tiles_03/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Stone Tiles",
+        "paths": [
+          "material-library/assets/stone_tiles/color.jpg",
+          "material-library/assets/stone_tiles/normal.jpg",
+          "material-library/assets/stone_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/stone_tiles/color.jpg",
+          "material-library/assets/stone_tiles/normal.jpg",
+          "material-library/assets/stone_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rough Plaster Brick",
+        "paths": [
+          "material-library/assets/rough_plaster_brick/color.jpg",
+          "material-library/assets/rough_plaster_brick/normal.jpg",
+          "material-library/assets/rough_plaster_brick/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rough_plaster_brick/color.jpg",
+          "material-library/assets/rough_plaster_brick/normal.jpg",
+          "material-library/assets/rough_plaster_brick/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Concrete Debris",
+        "paths": [
+          "material-library/assets/concrete_debris/color.jpg",
+          "material-library/assets/concrete_debris/normal.jpg",
+          "material-library/assets/concrete_debris/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/concrete_debris/color.jpg",
+          "material-library/assets/concrete_debris/normal.jpg",
+          "material-library/assets/concrete_debris/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Exterior Wall Cladding 02",
+        "paths": [
+          "material-library/assets/exterior_wall_cladding_02/color.jpg",
+          "material-library/assets/exterior_wall_cladding_02/normal.jpg",
+          "material-library/assets/exterior_wall_cladding_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/exterior_wall_cladding_02/color.jpg",
+          "material-library/assets/exterior_wall_cladding_02/normal.jpg",
+          "material-library/assets/exterior_wall_cladding_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Faux Fur Geometric",
+        "paths": [
+          "material-library/assets/faux_fur_geometric/color.jpg",
+          "material-library/assets/faux_fur_geometric/normal.jpg",
+          "material-library/assets/faux_fur_geometric/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/faux_fur_geometric/color.jpg",
+          "material-library/assets/faux_fur_geometric/normal.jpg",
+          "material-library/assets/faux_fur_geometric/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Pavement 02",
+        "paths": [
+          "material-library/assets/pavement_02/color.jpg",
+          "material-library/assets/pavement_02/normal.jpg",
+          "material-library/assets/pavement_02/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/pavement_02/color.jpg",
+          "material-library/assets/pavement_02/normal.jpg",
+          "material-library/assets/pavement_02/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Worn Planks",
+        "paths": [
+          "material-library/assets/worn_planks/color.jpg",
+          "material-library/assets/worn_planks/normal.jpg",
+          "material-library/assets/worn_planks/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/worn_planks/color.jpg",
+          "material-library/assets/worn_planks/normal.jpg",
+          "material-library/assets/worn_planks/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Brown Floor Tilles",
+        "paths": [
+          "material-library/assets/brown_floor_tiles/color.jpg",
+          "material-library/assets/brown_floor_tiles/normal.jpg",
+          "material-library/assets/brown_floor_tiles/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/brown_floor_tiles/color.jpg",
+          "material-library/assets/brown_floor_tiles/normal.jpg",
+          "material-library/assets/brown_floor_tiles/roughness.jpg"
+        ]
+      },
+      {
+        "name": "Rock Boulder Cracked",
+        "paths": [
+          "material-library/assets/rock_boulder_cracked/color.jpg",
+          "material-library/assets/rock_boulder_cracked/normal.jpg",
+          "material-library/assets/rock_boulder_cracked/roughness.jpg"
+        ],
+        "missing": [
+          "material-library/assets/rock_boulder_cracked/color.jpg",
+          "material-library/assets/rock_boulder_cracked/normal.jpg",
+          "material-library/assets/rock_boulder_cracked/roughness.jpg"
+        ]
+      }
+    ]
+  },
+  "online": {
+    "valid": [
+      {
+        "name": "Aerial Asphalt 01",
+        "paths": [
+          "material-library/online/aerial_asphalt_01/color.jpg",
+          "material-library/online/aerial_asphalt_01/normal.jpg",
+          "material-library/online/aerial_asphalt_01/roughness.jpg"
+        ]
+      }
+    ],
+    "missing": []
+  }
+}

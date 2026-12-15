@@ -1,0 +1,1689 @@
+{
+  "id": "bf290f03-a4e5-5ca4-90b4-ab795e5bdbe4",
+  "name": "Hub-and-Spoke Greenhouse Plant \u2014 Basic (Concept)",
+  "units": "meters",
+  "walls": [
+    {
+      "id": "f9d34677-a215-5c26-9951-d5088c68f820",
+      "start": {
+        "x": 10.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 16.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "34f564f4-8bcc-541d-9245-8d0474d3c8cd",
+      "start": {
+        "x": 16.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 1.5
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "d8e4437f-f0b8-588d-9031-4f71bbeed3d0",
+      "start": {
+        "x": 17.0,
+        "y": 1.5
+      },
+      "end": {
+        "x": 17.0,
+        "y": 7.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "2baeb4bf-e0cc-57b8-897f-4ff6443f8c74",
+      "start": {
+        "x": 17.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "2ba8f20e-d6ad-53d0-8d4d-f8391f12ffc3",
+      "start": {
+        "x": 9.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 4.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "c9c43920-ac89-534c-a412-4921c2924db4",
+      "start": {
+        "x": 9.0,
+        "y": 4.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 1.5
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "842dd017-2eca-53b8-b95e-9361199e3d6e",
+      "start": {
+        "x": 9.0,
+        "y": 1.5
+      },
+      "end": {
+        "x": 10.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "3da3d4b6-80f2-552c-920f-1e6c4a410b6a",
+      "start": {
+        "x": 17.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 12.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "681ec3c3-53ef-5db4-8439-e64491a2c2d0",
+      "start": {
+        "x": 17.0,
+        "y": 12.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 12.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "0bd568f6-c111-5f88-ad56-e10e39b876b7",
+      "start": {
+        "x": 9.0,
+        "y": 12.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 10.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "87618db6-10f2-55ec-b946-11715dabf7cc",
+      "start": {
+        "x": 9.0,
+        "y": 10.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 7.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "5630b3d8-c328-507d-a3dd-419cfa8dc781",
+      "start": {
+        "x": 17.0,
+        "y": 12.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 26.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "95751267-53f9-54bf-8e91-e1f318306c5a",
+      "start": {
+        "x": 17.0,
+        "y": 26.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 26.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "dd88080d-1483-5993-a4db-c2b439188daf",
+      "start": {
+        "x": 9.0,
+        "y": 26.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 12.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "b5a2bf49-1fe5-574a-930c-91a6a94adcb4",
+      "start": {
+        "x": 17.0,
+        "y": 26.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 28.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "44a5e12b-01d1-50ec-bffe-d7e7076cd8a1",
+      "start": {
+        "x": 17.0,
+        "y": 28.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 34.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "35eedf13-2f42-58e0-873f-711fef010b52",
+      "start": {
+        "x": 17.0,
+        "y": 34.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 34.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "78988196-9f7a-5cb1-a526-2d22d7a7c0d0",
+      "start": {
+        "x": 9.0,
+        "y": 34.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 30.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "822797ee-4213-5e8b-b3ef-90614f009d95",
+      "start": {
+        "x": 9.0,
+        "y": 30.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 26.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "3bc00b1c-8dce-536b-a7f5-76126fb8d175",
+      "start": {
+        "x": 9.0,
+        "y": 30.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 30.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "42981586-8dc8-55a7-aaf9-1d89289f6b90",
+      "start": {
+        "x": 0.0,
+        "y": 30.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "1d2c7298-3758-5282-b796-5cac0f964cf0",
+      "start": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 10.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "1b25669e-eb03-5fed-b690-aef41c4563b8",
+      "start": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 4.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "4981942b-e599-55e2-912b-66c5b92fa14a",
+      "start": {
+        "x": 0.0,
+        "y": 4.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 4.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "010dc3a5-6da1-5991-bf19-28d1c4df678e",
+      "start": {
+        "x": 28.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 28.0,
+        "y": 28.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "d4b4b46b-ddb9-55c0-b9e0-d8dcf7c35969",
+      "start": {
+        "x": 28.0,
+        "y": 28.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 28.0
+      },
+      "thickness": 0.16,
+      "height": 5.5,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "082a8db9-98d4-5a9d-885f-08e83acf3e98",
+      "start": {
+        "x": 17.0,
+        "y": 7.0
+      },
+      "end": {
+        "x": 28.0,
+        "y": 7.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "d68152e9-cdb6-593c-bb25-ddbb5aa5fd23",
+      "start": {
+        "x": 28.0,
+        "y": 28.0
+      },
+      "end": {
+        "x": 28.0,
+        "y": 34.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    },
+    {
+      "id": "4be25c21-972a-53e1-934b-963fff7a9108",
+      "start": {
+        "x": 28.0,
+        "y": 34.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 34.0
+      },
+      "thickness": 0.24,
+      "height": 5.5,
+      "materialId": "concrete"
+    }
+  ],
+  "openings": [
+    {
+      "id": "d24c562b-4071-58f1-b28b-f8679263db4d",
+      "wallId": "2baeb4bf-e0cc-57b8-897f-4ff6443f8c74",
+      "type": "door",
+      "offset": 3.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "ebc725d0-db5f-503a-b6e0-a2f1078671d8",
+      "wallId": "681ec3c3-53ef-5db4-8439-e64491a2c2d0",
+      "type": "door",
+      "offset": 3.175,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "3231fcae-ea95-53cd-8e96-24cca6f44520",
+      "wallId": "95751267-53f9-54bf-8e91-e1f318306c5a",
+      "type": "door",
+      "offset": 3.175,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "cc027f40-52f1-569c-a624-bacd497ce000",
+      "wallId": "dd88080d-1483-5993-a4db-c2b439188daf",
+      "type": "door",
+      "offset": 6.175,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "ba29ecb6-3f1f-5c05-a307-995af45bf5a3",
+      "wallId": "2ba8f20e-d6ad-53d0-8d4d-f8391f12ffc3",
+      "type": "door",
+      "offset": 1.5,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "36c4d580-4da1-5579-9291-483b3f621750",
+      "wallId": "d4b4b46b-ddb9-55c0-b9e0-d8dcf7c35969",
+      "type": "door",
+      "offset": 4.675,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "aabdb5f3-7734-5d4c-8847-81d5742f6f0e",
+      "wallId": "44a5e12b-01d1-50ec-bffe-d7e7076cd8a1",
+      "type": "door",
+      "offset": 2.175,
+      "width": 1.65,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "f358bae0-9cb8-55d2-b1dc-00e85ed120e6",
+      "wallId": "f9d34677-a215-5c26-9951-d5088c68f820",
+      "type": "door",
+      "offset": 2.0,
+      "width": 2.0,
+      "height": 2.7,
+      "sillHeight": 0
+    },
+    {
+      "id": "75165c70-6b73-584a-9980-35979462adf4",
+      "wallId": "d8e4437f-f0b8-588d-9031-4f71bbeed3d0",
+      "type": "window",
+      "offset": 1.95,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "56f4d342-643b-59d6-9103-67f5326225a0",
+      "wallId": "42981586-8dc8-55a7-aaf9-1d89289f6b90",
+      "type": "window",
+      "offset": 9.2,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "06e2e6be-c758-5cbe-8c7f-7e4859aad9a9",
+      "wallId": "4981942b-e599-55e2-912b-66c5b92fa14a",
+      "type": "window",
+      "offset": 3.7,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "b4c215b2-1109-5c49-8261-04be854d78a9",
+      "wallId": "010dc3a5-6da1-5991-bf19-28d1c4df678e",
+      "type": "window",
+      "offset": 9.7,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    }
+  ],
+  "spaces": [
+    {
+      "id": "19e07674-3d4b-5cce-86fd-78e517498b46",
+      "name": "Public Entry & Operations",
+      "kind": "interior",
+      "techuvoRole": "foyer",
+      "boundary": [
+        {
+          "x": 10.0,
+          "y": 0.0
+        },
+        {
+          "x": 16.0,
+          "y": 0.0
+        },
+        {
+          "x": 17.0,
+          "y": 1.5
+        },
+        {
+          "x": 17.0,
+          "y": 7.0
+        },
+        {
+          "x": 9.0,
+          "y": 7.0
+        },
+        {
+          "x": 9.0,
+          "y": 1.5
+        }
+      ],
+      "floor": {
+        "materialId": "stone-travertine",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "49992e94-1569-59d9-a891-a5cb33ad3d48",
+      "name": "Quality Control / Lab",
+      "kind": "interior",
+      "techuvoRole": "office",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 7.0
+        },
+        {
+          "x": 17.0,
+          "y": 12.0
+        },
+        {
+          "x": 9.0,
+          "y": 12.0
+        },
+        {
+          "x": 9.0,
+          "y": 7.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "a745ce4a-6266-52dd-ab72-e2d317584678",
+      "name": "Central Processing & Packing",
+      "kind": "interior",
+      "techuvoRole": "processing",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 12.0
+        },
+        {
+          "x": 17.0,
+          "y": 26.0
+        },
+        {
+          "x": 9.0,
+          "y": 26.0
+        },
+        {
+          "x": 9.0,
+          "y": 12.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "5b284dd8-b64b-51fd-90e0-2a6f713ca05b",
+      "name": "Distribution Shipping Dock",
+      "kind": "garage",
+      "techuvoRole": "garage",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 26.0
+        },
+        {
+          "x": 17.0,
+          "y": 34.0
+        },
+        {
+          "x": 9.0,
+          "y": 34.0
+        },
+        {
+          "x": 9.0,
+          "y": 26.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "3e0c5f80-25ad-5a1f-bcfc-0d699c2e8ab4",
+      "name": "West Grow Hall",
+      "kind": "interior",
+      "techuvoRole": "crop",
+      "boundary": [
+        {
+          "x": 9.0,
+          "y": 10.0
+        },
+        {
+          "x": 9.0,
+          "y": 30.0
+        },
+        {
+          "x": 0.0,
+          "y": 30.0
+        },
+        {
+          "x": 0.0,
+          "y": 10.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "9c8cba3f-9372-5d50-857b-556ef5953502",
+      "name": "West Seedling Annex",
+      "kind": "interior",
+      "techuvoRole": "crop",
+      "boundary": [
+        {
+          "x": 9.0,
+          "y": 4.0
+        },
+        {
+          "x": 9.0,
+          "y": 10.0
+        },
+        {
+          "x": 0.0,
+          "y": 10.0
+        },
+        {
+          "x": 0.0,
+          "y": 4.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "fe08945a-f62a-5bc3-93ac-e539e9238e5f",
+      "name": "Future Flexible Studio / Crop-Ready Wing",
+      "kind": "interior",
+      "techuvoRole": "crop",
+      "boundary": [
+        {
+          "x": 28.0,
+          "y": 7.0
+        },
+        {
+          "x": 28.0,
+          "y": 28.0
+        },
+        {
+          "x": 17.0,
+          "y": 28.0
+        },
+        {
+          "x": 17.0,
+          "y": 7.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "ac42e197-6dc5-5b67-ba57-32ebc61d6f43",
+      "name": "Mechanical Fertigation",
+      "kind": "interior",
+      "techuvoRole": "mechanical",
+      "boundary": [
+        {
+          "x": 28.0,
+          "y": 28.0
+        },
+        {
+          "x": 28.0,
+          "y": 34.0
+        },
+        {
+          "x": 17.0,
+          "y": 34.0
+        },
+        {
+          "x": 17.0,
+          "y": 28.0
+        }
+      ],
+      "floor": {
+        "materialId": "concrete-polished",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "a18b75c2-6822-5bb7-96c8-847bbc6ca809",
+      "name": "Loading Apron",
+      "kind": "patio",
+      "techuvoRole": "patio",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 34.0
+        },
+        {
+          "x": 17.0,
+          "y": 39.0
+        },
+        {
+          "x": 9.0,
+          "y": 39.0
+        },
+        {
+          "x": 9.0,
+          "y": 34.0
+        }
+      ],
+      "floor": {
+        "materialId": "outdoor-pavers",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    }
+  ],
+  "sceneObjects": [],
+  "levels": [
+    {
+      "id": "90a7dfd4-d40c-525a-b1ab-9b2fd4d8f404",
+      "name": "Ground Floor",
+      "index": 0,
+      "elevation": 0,
+      "height": 3.6,
+      "walls": [
+        {
+          "id": "f9d34677-a215-5c26-9951-d5088c68f820",
+          "start": {
+            "x": 10.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 16.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "34f564f4-8bcc-541d-9245-8d0474d3c8cd",
+          "start": {
+            "x": 16.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 1.5
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "d8e4437f-f0b8-588d-9031-4f71bbeed3d0",
+          "start": {
+            "x": 17.0,
+            "y": 1.5
+          },
+          "end": {
+            "x": 17.0,
+            "y": 7.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "2baeb4bf-e0cc-57b8-897f-4ff6443f8c74",
+          "start": {
+            "x": 17.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "2ba8f20e-d6ad-53d0-8d4d-f8391f12ffc3",
+          "start": {
+            "x": 9.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 4.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "c9c43920-ac89-534c-a412-4921c2924db4",
+          "start": {
+            "x": 9.0,
+            "y": 4.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 1.5
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "842dd017-2eca-53b8-b95e-9361199e3d6e",
+          "start": {
+            "x": 9.0,
+            "y": 1.5
+          },
+          "end": {
+            "x": 10.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "3da3d4b6-80f2-552c-920f-1e6c4a410b6a",
+          "start": {
+            "x": 17.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "681ec3c3-53ef-5db4-8439-e64491a2c2d0",
+          "start": {
+            "x": 17.0,
+            "y": 12.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "0bd568f6-c111-5f88-ad56-e10e39b876b7",
+          "start": {
+            "x": 9.0,
+            "y": 12.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 10.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "87618db6-10f2-55ec-b946-11715dabf7cc",
+          "start": {
+            "x": 9.0,
+            "y": 10.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 7.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "5630b3d8-c328-507d-a3dd-419cfa8dc781",
+          "start": {
+            "x": 17.0,
+            "y": 12.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 26.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "95751267-53f9-54bf-8e91-e1f318306c5a",
+          "start": {
+            "x": 17.0,
+            "y": 26.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 26.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "dd88080d-1483-5993-a4db-c2b439188daf",
+          "start": {
+            "x": 9.0,
+            "y": 26.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 12.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "b5a2bf49-1fe5-574a-930c-91a6a94adcb4",
+          "start": {
+            "x": 17.0,
+            "y": 26.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 28.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "44a5e12b-01d1-50ec-bffe-d7e7076cd8a1",
+          "start": {
+            "x": 17.0,
+            "y": 28.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 34.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "35eedf13-2f42-58e0-873f-711fef010b52",
+          "start": {
+            "x": 17.0,
+            "y": 34.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 34.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "78988196-9f7a-5cb1-a526-2d22d7a7c0d0",
+          "start": {
+            "x": 9.0,
+            "y": 34.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 30.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "822797ee-4213-5e8b-b3ef-90614f009d95",
+          "start": {
+            "x": 9.0,
+            "y": 30.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 26.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "3bc00b1c-8dce-536b-a7f5-76126fb8d175",
+          "start": {
+            "x": 9.0,
+            "y": 30.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 30.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "42981586-8dc8-55a7-aaf9-1d89289f6b90",
+          "start": {
+            "x": 0.0,
+            "y": 30.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 10.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "1d2c7298-3758-5282-b796-5cac0f964cf0",
+          "start": {
+            "x": 0.0,
+            "y": 10.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 10.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "1b25669e-eb03-5fed-b690-aef41c4563b8",
+          "start": {
+            "x": 0.0,
+            "y": 10.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 4.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "4981942b-e599-55e2-912b-66c5b92fa14a",
+          "start": {
+            "x": 0.0,
+            "y": 4.0
+          },
+          "end": {
+            "x": 9.0,
+            "y": 4.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "010dc3a5-6da1-5991-bf19-28d1c4df678e",
+          "start": {
+            "x": 28.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 28.0,
+            "y": 28.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "d4b4b46b-ddb9-55c0-b9e0-d8dcf7c35969",
+          "start": {
+            "x": 28.0,
+            "y": 28.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 28.0
+          },
+          "thickness": 0.16,
+          "height": 5.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "082a8db9-98d4-5a9d-885f-08e83acf3e98",
+          "start": {
+            "x": 17.0,
+            "y": 7.0
+          },
+          "end": {
+            "x": 28.0,
+            "y": 7.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "d68152e9-cdb6-593c-bb25-ddbb5aa5fd23",
+          "start": {
+            "x": 28.0,
+            "y": 28.0
+          },
+          "end": {
+            "x": 28.0,
+            "y": 34.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "4be25c21-972a-53e1-934b-963fff7a9108",
+          "start": {
+            "x": 28.0,
+            "y": 34.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 34.0
+          },
+          "thickness": 0.24,
+          "height": 5.5,
+          "materialId": "concrete"
+        }
+      ],
+      "openings": [
+        {
+          "id": "d24c562b-4071-58f1-b28b-f8679263db4d",
+          "wallId": "2baeb4bf-e0cc-57b8-897f-4ff6443f8c74",
+          "type": "door",
+          "offset": 3.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "ebc725d0-db5f-503a-b6e0-a2f1078671d8",
+          "wallId": "681ec3c3-53ef-5db4-8439-e64491a2c2d0",
+          "type": "door",
+          "offset": 3.175,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "3231fcae-ea95-53cd-8e96-24cca6f44520",
+          "wallId": "95751267-53f9-54bf-8e91-e1f318306c5a",
+          "type": "door",
+          "offset": 3.175,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "cc027f40-52f1-569c-a624-bacd497ce000",
+          "wallId": "dd88080d-1483-5993-a4db-c2b439188daf",
+          "type": "door",
+          "offset": 6.175,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "ba29ecb6-3f1f-5c05-a307-995af45bf5a3",
+          "wallId": "2ba8f20e-d6ad-53d0-8d4d-f8391f12ffc3",
+          "type": "door",
+          "offset": 1.5,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "36c4d580-4da1-5579-9291-483b3f621750",
+          "wallId": "d4b4b46b-ddb9-55c0-b9e0-d8dcf7c35969",
+          "type": "door",
+          "offset": 4.675,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "aabdb5f3-7734-5d4c-8847-81d5742f6f0e",
+          "wallId": "44a5e12b-01d1-50ec-bffe-d7e7076cd8a1",
+          "type": "door",
+          "offset": 2.175,
+          "width": 1.65,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "f358bae0-9cb8-55d2-b1dc-00e85ed120e6",
+          "wallId": "f9d34677-a215-5c26-9951-d5088c68f820",
+          "type": "door",
+          "offset": 2.0,
+          "width": 2.0,
+          "height": 2.7,
+          "sillHeight": 0
+        },
+        {
+          "id": "75165c70-6b73-584a-9980-35979462adf4",
+          "wallId": "d8e4437f-f0b8-588d-9031-4f71bbeed3d0",
+          "type": "window",
+          "offset": 1.95,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "56f4d342-643b-59d6-9103-67f5326225a0",
+          "wallId": "42981586-8dc8-55a7-aaf9-1d89289f6b90",
+          "type": "window",
+          "offset": 9.2,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "06e2e6be-c758-5cbe-8c7f-7e4859aad9a9",
+          "wallId": "4981942b-e599-55e2-912b-66c5b92fa14a",
+          "type": "window",
+          "offset": 3.7,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "b4c215b2-1109-5c49-8261-04be854d78a9",
+          "wallId": "010dc3a5-6da1-5991-bf19-28d1c4df678e",
+          "type": "window",
+          "offset": 9.7,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        }
+      ],
+      "sceneObjects": [],
+      "spaces": [
+        {
+          "id": "19e07674-3d4b-5cce-86fd-78e517498b46",
+          "name": "Public Entry & Operations",
+          "kind": "interior",
+          "techuvoRole": "foyer",
+          "boundary": [
+            {
+              "x": 10.0,
+              "y": 0.0
+            },
+            {
+              "x": 16.0,
+              "y": 0.0
+            },
+            {
+              "x": 17.0,
+              "y": 1.5
+            },
+            {
+              "x": 17.0,
+              "y": 7.0
+            },
+            {
+              "x": 9.0,
+              "y": 7.0
+            },
+            {
+              "x": 9.0,
+              "y": 1.5
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "49992e94-1569-59d9-a891-a5cb33ad3d48",
+          "name": "Quality Control / Lab",
+          "kind": "interior",
+          "techuvoRole": "office",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 7.0
+            },
+            {
+              "x": 17.0,
+              "y": 12.0
+            },
+            {
+              "x": 9.0,
+              "y": 12.0
+            },
+            {
+              "x": 9.0,
+              "y": 7.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "a745ce4a-6266-52dd-ab72-e2d317584678",
+          "name": "Central Processing & Packing",
+          "kind": "interior",
+          "techuvoRole": "processing",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 12.0
+            },
+            {
+              "x": 17.0,
+              "y": 26.0
+            },
+            {
+              "x": 9.0,
+              "y": 26.0
+            },
+            {
+              "x": 9.0,
+              "y": 12.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "5b284dd8-b64b-51fd-90e0-2a6f713ca05b",
+          "name": "Distribution Shipping Dock",
+          "kind": "garage",
+          "techuvoRole": "garage",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 26.0
+            },
+            {
+              "x": 17.0,
+              "y": 34.0
+            },
+            {
+              "x": 9.0,
+              "y": 34.0
+            },
+            {
+              "x": 9.0,
+              "y": 26.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "3e0c5f80-25ad-5a1f-bcfc-0d699c2e8ab4",
+          "name": "West Grow Hall",
+          "kind": "interior",
+          "techuvoRole": "crop",
+          "boundary": [
+            {
+              "x": 9.0,
+              "y": 10.0
+            },
+            {
+              "x": 9.0,
+              "y": 30.0
+            },
+            {
+              "x": 0.0,
+              "y": 30.0
+            },
+            {
+              "x": 0.0,
+              "y": 10.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "9c8cba3f-9372-5d50-857b-556ef5953502",
+          "name": "West Seedling Annex",
+          "kind": "interior",
+          "techuvoRole": "crop",
+          "boundary": [
+            {
+              "x": 9.0,
+              "y": 4.0
+            },
+            {
+              "x": 9.0,
+              "y": 10.0
+            },
+            {
+              "x": 0.0,
+              "y": 10.0
+            },
+            {
+              "x": 0.0,
+              "y": 4.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "fe08945a-f62a-5bc3-93ac-e539e9238e5f",
+          "name": "Future Flexible Studio / Crop-Ready Wing",
+          "kind": "interior",
+          "techuvoRole": "crop",
+          "boundary": [
+            {
+              "x": 28.0,
+              "y": 7.0
+            },
+            {
+              "x": 28.0,
+              "y": 28.0
+            },
+            {
+              "x": 17.0,
+              "y": 28.0
+            },
+            {
+              "x": 17.0,
+              "y": 7.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "ac42e197-6dc5-5b67-ba57-32ebc61d6f43",
+          "name": "Mechanical Fertigation",
+          "kind": "interior",
+          "techuvoRole": "mechanical",
+          "boundary": [
+            {
+              "x": 28.0,
+              "y": 28.0
+            },
+            {
+              "x": 28.0,
+              "y": 34.0
+            },
+            {
+              "x": 17.0,
+              "y": 34.0
+            },
+            {
+              "x": 17.0,
+              "y": 28.0
+            }
+          ],
+          "floor": {
+            "materialId": "concrete-polished",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "a18b75c2-6822-5bb7-96c8-847bbc6ca809",
+          "name": "Loading Apron",
+          "kind": "patio",
+          "techuvoRole": "patio",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 34.0
+            },
+            {
+              "x": 17.0,
+              "y": 39.0
+            },
+            {
+              "x": 9.0,
+              "y": 39.0
+            },
+            {
+              "x": 9.0,
+              "y": 34.0
+            }
+          ],
+          "floor": {
+            "materialId": "outdoor-pavers",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        }
+      ],
+      "staircases": []
+    }
+  ],
+  "activeLevelId": "90a7dfd4-d40c-525a-b1ab-9b2fd4d8f404",
+  "createdAt": "2026-11-12T00:00:00Z",
+  "updatedAt": "2026-11-12T00:00:00Z",
+  "roof": {
+    "style": "shed",
+    "pitch": 12,
+    "overhang": 0.9,
+    "ridgeDirection": "auto",
+    "finish": "metal-bronze"
+  },
+  "techuvoDesign": {
+    "masterId": "industrial_hub_spoke",
+    "architecturalIdentity": "Glass Hub",
+    "massing": "Processing spine and greenhouse wings",
+    "finishConcept": "concrete / charcoal / low shed",
+    "catalogVersion": 15,
+    "qualityStatus": "preliminary_concept_qa_required",
+    "programSource": "original_curated_master",
+    "tier": "basic",
+    "furnishingLevel": "none",
+    "specialtyCropEnabled": false
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "status": "preliminary_geometry_audit_only",
+  "masters": 8,
+  "errors": [],
+  "warnings": [],
+  "details": [
+    {
+      "name": "Ag-Tourism Lodge and Event Pavilion",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 10,
+          "doorConnections": 9,
+          "unreachable": [],
+          "m2": 568.0
+        }
+      ],
+      "stairs": []
+    },
+    {
+      "name": "Wellness and Cultivation Retreat",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 10,
+          "doorConnections": 9,
+          "unreachable": [],
+          "m2": 544.0
+        }
+      ],
+      "stairs": []
+    },
+    {
+      "name": "Barndominium Estate",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 12,
+          "doorConnections": 11,
+          "unreachable": [],
+          "m2": 670.5
+        },
+        {
+          "level": 1,
+          "rooms": 6,
+          "doorConnections": 5,
+          "unreachable": [],
+          "m2": 231.0
+        }
+      ],
+      "stairs": [
+        {
+          "runInsideGallery": true,
+          "topLandingInsideGallery": true,
+          "riser": 0.17,
+          "tread": 0.273
+        }
+      ]
+    },
+    {
+      "name": "Modern Farmhouse Compound",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 15,
+          "doorConnections": 14,
+          "unreachable": [],
+          "m2": 572.0
+        },
+        {
+          "level": 1,
+          "rooms": 7,
+          "doorConnections": 6,
+          "unreachable": [],
+          "m2": 217.0
+        }
+      ],
+      "stairs": [
+        {
+          "runInsideGallery": true,
+          "topLandingInsideGallery": true,
+          "riser": 0.17,
+          "tread": 0.277
+        }
+      ]
+    },
+    {
+      "name": "Hub-and-Spoke Greenhouse Plant",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 8,
+          "doorConnections": 7,
+          "unreachable": [],
+          "m2": 803.0
+        }
+      ],
+      "stairs": []
+    },
+    {
+      "name": "Linear Processing and Grow Facility",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 9,
+          "doorConnections": 8,
+          "unreachable": [],
+          "m2": 777.0
+        }
+      ],
+      "stairs": []
+    },
+    {
+      "name": "Modern Luxury Estate",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 13,
+          "doorConnections": 12,
+          "unreachable": [],
+          "m2": 487.5
+        },
+        {
+          "level": 1,
+          "rooms": 7,
+          "doorConnections": 6,
+          "unreachable": [],
+          "m2": 210.0
+        }
+      ],
+      "stairs": [
+        {
+          "runInsideGallery": true,
+          "topLandingInsideGallery": true,
+          "riser": 0.17,
+          "tread": 0.277
+        }
+      ]
+    },
+    {
+      "name": "Contemporary Split-Wing Villa",
+      "levels": [
+        {
+          "level": 0,
+          "rooms": 12,
+          "doorConnections": 11,
+          "unreachable": [],
+          "m2": 400.5
+        },
+        {
+          "level": 1,
+          "rooms": 6,
+          "doorConnections": 5,
+          "unreachable": [],
+          "m2": 202.5
+        }
+      ],
+      "stairs": [
+        {
+          "runInsideGallery": true,
+          "topLandingInsideGallery": true,
+          "riser": 0.17,
+          "tread": 0.277
+        }
+      ]
+    }
+  ]
+}

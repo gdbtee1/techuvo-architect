@@ -1,0 +1,134 @@
+.ta-blueprint-importer {
+  padding: 20px;
+  background: #f8faf8;
+  border: 1px solid #dce5dd;
+  color: #263c30;
+}
+.ta-blueprint-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.ta-blueprint-heading strong {
+  font-size: 15px;
+}
+.ta-blueprint-heading p,
+.ta-blueprint-calibration p {
+  margin: 5px 0 0;
+  color: #738376;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.ta-blueprint-upload {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 9px;
+  padding: 32px 15px;
+  border: 1px dashed #9eaf9f;
+  cursor: pointer;
+}
+.ta-blueprint-upload input {
+  display: none;
+}
+.ta-blueprint-upload span {
+  font-size: 11px;
+  color: #738376;
+}
+.ta-blueprint-preview {
+  background: #e8ece8;
+  padding: 10px;
+  max-height: 260px;
+  overflow: auto;
+}
+.ta-blueprint-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ta-blueprint-filename {
+  padding: 10px 0;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.ta-blueprint-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 13px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.ta-blueprint-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px;
+  border: 1px solid #cbd8cc;
+}
+.ta-blueprint-calibration {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #dce5dd;
+}
+.ta-blueprint-calibration strong {
+  font-size: 13px;
+}
+.ta-blueprint-calibrate {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #294636;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+.ta-blueprint-success {
+  color: #187744 !important;
+}
+.ta-blueprint-remove {
+  margin-top: 12px;
+  border: 0;
+  background: transparent;
+  color: #9b4444;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Interactive blueprint calibration */
+.ta-blueprint-measure-stage {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+}
+.ta-blueprint-measure-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+  user-select: none;
+}
+.ta-blueprint-measure-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ta-blueprint-measure-status {
+  margin-top: 14px;
+  padding: 12px;
+  background: #e9f0f6;
+  color: #34556c;
+  font-size: 12px;
+  font-weight: 600;
+}
+.ta-blueprint-reset-measure {
+  margin-top: 10px;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: #456f8c;
+  font-size: 12px;
+  cursor: pointer;
+}

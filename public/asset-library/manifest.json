@@ -1,0 +1,1406 @@
+{
+  "version": 1,
+  "generatedAt": "2026-10-29T19:01:48.368Z",
+  "models": [
+    {
+      "id": "kenney.furniture.bathroomcabinet",
+      "name": "bathroomcabinet",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bathroomcabinet.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bathroomcabinetdrawer",
+      "name": "bathroomcabinetdrawer",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bathroomcabinetdrawer.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bathroommirror",
+      "name": "bathroommirror",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bathroommirror.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bathroomsink",
+      "name": "bathroomsink",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bathroomsink.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bathroomsinksquare",
+      "name": "bathroomsinksquare",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bathroomsinksquare.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bathtub",
+      "name": "bathtub",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bathtub.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bear",
+      "name": "bear",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bear.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bedbunk",
+      "name": "bedbunk",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bedbunk.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.beddouble",
+      "name": "beddouble",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/beddouble.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bedsingle",
+      "name": "bedsingle",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bedsingle.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bench",
+      "name": "bench",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bench.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.benchcushion",
+      "name": "benchcushion",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/benchcushion.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.benchcushionlow",
+      "name": "benchcushionlow",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/benchcushionlow.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bookcaseclosed",
+      "name": "bookcaseclosed",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bookcaseclosed.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bookcasecloseddoors",
+      "name": "bookcasecloseddoors",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bookcasecloseddoors.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bookcaseclosedwide",
+      "name": "bookcaseclosedwide",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bookcaseclosedwide.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bookcaseopen",
+      "name": "bookcaseopen",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bookcaseopen.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.bookcaseopenlow",
+      "name": "bookcaseopenlow",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/bookcaseopenlow.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.books",
+      "name": "books",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/books.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.cabinetbed",
+      "name": "cabinetbed",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/cabinetbed.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.cabinetbeddrawer",
+      "name": "cabinetbeddrawer",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/cabinetbeddrawer.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.cabinetbeddrawertable",
+      "name": "cabinetbeddrawertable",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/cabinetbeddrawertable.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.cabinettelevision",
+      "name": "cabinettelevision",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/cabinettelevision.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.cabinettelevisiondoors",
+      "name": "cabinettelevisiondoors",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/cabinettelevisiondoors.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.cardboardboxclosed",
+      "name": "cardboardboxclosed",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/cardboardboxclosed.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.cardboardboxopen",
+      "name": "cardboardboxopen",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/cardboardboxopen.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.ceilingfan",
+      "name": "ceilingfan",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/ceilingfan.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.chair",
+      "name": "chair",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/chair.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.chaircushion",
+      "name": "chaircushion",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/chaircushion.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.chairdesk",
+      "name": "chairdesk",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/chairdesk.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.chairmoderncushion",
+      "name": "chairmoderncushion",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/chairmoderncushion.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.chairmodernframecushion",
+      "name": "chairmodernframecushion",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/chairmodernframecushion.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.chairrounded",
+      "name": "chairrounded",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/chairrounded.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.coatrack",
+      "name": "coatrack",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/coatrack.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.coatrackstanding",
+      "name": "coatrackstanding",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/coatrackstanding.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.computerkeyboard",
+      "name": "computerkeyboard",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/computerkeyboard.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.computermouse",
+      "name": "computermouse",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/computermouse.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.computerscreen",
+      "name": "computerscreen",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/computerscreen.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.desk",
+      "name": "desk",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/desk.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.deskcorner",
+      "name": "deskcorner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/deskcorner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.doorway",
+      "name": "doorway",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/doorway.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.doorwayfront",
+      "name": "doorwayfront",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/doorwayfront.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.doorwayopen",
+      "name": "doorwayopen",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/doorwayopen.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.dryer",
+      "name": "dryer",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/dryer.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.floorcorner",
+      "name": "floorcorner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/floorcorner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.floorcornerround",
+      "name": "floorcornerround",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/floorcornerround.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.floorfull",
+      "name": "floorfull",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/floorfull.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.floorhalf",
+      "name": "floorhalf",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/floorhalf.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.hoodlarge",
+      "name": "hoodlarge",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/hoodlarge.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.hoodmodern",
+      "name": "hoodmodern",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/hoodmodern.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenbar",
+      "name": "kitchenbar",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenbar.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenbarend",
+      "name": "kitchenbarend",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenbarend.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenblender",
+      "name": "kitchenblender",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenblender.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinet",
+      "name": "kitchencabinet",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinet.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinetcornerinner",
+      "name": "kitchencabinetcornerinner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinetcornerinner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinetcornerround",
+      "name": "kitchencabinetcornerround",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinetcornerround.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinetdrawer",
+      "name": "kitchencabinetdrawer",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinetdrawer.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinetupper",
+      "name": "kitchencabinetupper",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinetupper.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinetuppercorner",
+      "name": "kitchencabinetuppercorner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinetuppercorner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinetupperdouble",
+      "name": "kitchencabinetupperdouble",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinetupperdouble.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencabinetupperlow",
+      "name": "kitchencabinetupperlow",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencabinetupperlow.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchencoffeemachine",
+      "name": "kitchencoffeemachine",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchencoffeemachine.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenfridge",
+      "name": "kitchenfridge",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenfridge.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenfridgebuiltin",
+      "name": "kitchenfridgebuiltin",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenfridgebuiltin.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenfridgelarge",
+      "name": "kitchenfridgelarge",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenfridgelarge.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenfridgesmall",
+      "name": "kitchenfridgesmall",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenfridgesmall.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenmicrowave",
+      "name": "kitchenmicrowave",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenmicrowave.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchensink",
+      "name": "kitchensink",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchensink.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenstove",
+      "name": "kitchenstove",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenstove.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.kitchenstoveelectric",
+      "name": "kitchenstoveelectric",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/kitchenstoveelectric.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.lamproundfloor",
+      "name": "lamproundfloor",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/lamproundfloor.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.lamproundtable",
+      "name": "lamproundtable",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/lamproundtable.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.lampsquareceiling",
+      "name": "lampsquareceiling",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/lampsquareceiling.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.lampsquarefloor",
+      "name": "lampsquarefloor",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/lampsquarefloor.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.lampsquaretable",
+      "name": "lampsquaretable",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/lampsquaretable.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.lampwall",
+      "name": "lampwall",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/lampwall.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.laptop",
+      "name": "laptop",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/laptop.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungechair",
+      "name": "loungechair",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungechair.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungechairrelax",
+      "name": "loungechairrelax",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungechairrelax.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungedesignchair",
+      "name": "loungedesignchair",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungedesignchair.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungedesignsofa",
+      "name": "loungedesignsofa",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungedesignsofa.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungedesignsofacorner",
+      "name": "loungedesignsofacorner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungedesignsofacorner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungesofa",
+      "name": "loungesofa",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungesofa.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungesofacorner",
+      "name": "loungesofacorner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungesofacorner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungesofalong",
+      "name": "loungesofalong",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungesofalong.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.loungesofaottoman",
+      "name": "loungesofaottoman",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/loungesofaottoman.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.paneling",
+      "name": "paneling",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/paneling.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.pillow",
+      "name": "pillow",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/pillow.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.pillowblue",
+      "name": "pillowblue",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/pillowblue.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.pillowbluelong",
+      "name": "pillowbluelong",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/pillowbluelong.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.pillowlong",
+      "name": "pillowlong",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/pillowlong.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.plantsmall1",
+      "name": "plantsmall1",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/plantsmall1.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.plantsmall2",
+      "name": "plantsmall2",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/plantsmall2.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.plantsmall3",
+      "name": "plantsmall3",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/plantsmall3.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.pottedplant",
+      "name": "pottedplant",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/pottedplant.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.radio",
+      "name": "radio",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/radio.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.rugdoormat",
+      "name": "rugdoormat",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/rugdoormat.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.rugrectangle",
+      "name": "rugrectangle",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/rugrectangle.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.ruground",
+      "name": "ruground",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/ruground.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.rugrounded",
+      "name": "rugrounded",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/rugrounded.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.rugsquare",
+      "name": "rugsquare",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/rugsquare.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.shower",
+      "name": "shower",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/shower.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.showerround",
+      "name": "showerround",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/showerround.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.sidetable",
+      "name": "sidetable",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/sidetable.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.sidetabledrawers",
+      "name": "sidetabledrawers",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/sidetabledrawers.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.speaker",
+      "name": "speaker",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/speaker.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.speakersmall",
+      "name": "speakersmall",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/speakersmall.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.stairs",
+      "name": "stairs",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/stairs.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.stairscorner",
+      "name": "stairscorner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/stairscorner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.stairsopen",
+      "name": "stairsopen",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/stairsopen.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.stairsopensingle",
+      "name": "stairsopensingle",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/stairsopensingle.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.stoolbar",
+      "name": "stoolbar",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/stoolbar.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.stoolbarsquare",
+      "name": "stoolbarsquare",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/stoolbarsquare.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.table",
+      "name": "table",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/table.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tablecloth",
+      "name": "tablecloth",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tablecloth.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tablecoffee",
+      "name": "tablecoffee",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tablecoffee.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tablecoffeeglass",
+      "name": "tablecoffeeglass",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tablecoffeeglass.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tablecoffeeglasssquare",
+      "name": "tablecoffeeglasssquare",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tablecoffeeglasssquare.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tablecoffeesquare",
+      "name": "tablecoffeesquare",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tablecoffeesquare.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tablecross",
+      "name": "tablecross",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tablecross.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tablecrosscloth",
+      "name": "tablecrosscloth",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tablecrosscloth.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tableglass",
+      "name": "tableglass",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tableglass.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.tableround",
+      "name": "tableround",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/tableround.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.televisionantenna",
+      "name": "televisionantenna",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/televisionantenna.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.televisionmodern",
+      "name": "televisionmodern",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/televisionmodern.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.televisionvintage",
+      "name": "televisionvintage",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/televisionvintage.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.toaster",
+      "name": "toaster",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/toaster.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.toilet",
+      "name": "toilet",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/toilet.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.toiletsquare",
+      "name": "toiletsquare",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/toiletsquare.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.trashcan",
+      "name": "trashcan",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/trashcan.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.wall",
+      "name": "wall",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/wall.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.wallcorner",
+      "name": "wallcorner",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/wallcorner.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.wallcornerrond",
+      "name": "wallcornerrond",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/wallcornerrond.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.walldoorway",
+      "name": "walldoorway",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/walldoorway.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.walldoorwaywide",
+      "name": "walldoorwaywide",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/walldoorwaywide.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.wallhalf",
+      "name": "wallhalf",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/wallhalf.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.wallwindow",
+      "name": "wallwindow",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/wallwindow.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.wallwindowslide",
+      "name": "wallwindowslide",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/wallwindowslide.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.washer",
+      "name": "washer",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/washer.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    },
+    {
+      "id": "kenney.furniture.washerdryerstacked",
+      "name": "washerdryerstacked",
+      "category": "kenney/furniture",
+      "url": "/asset-library/models/kenney/furniture/washerdryerstacked.glb",
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "dimensions": null
+    }
+  ]
+}

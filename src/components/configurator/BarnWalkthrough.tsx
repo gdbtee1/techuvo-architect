@@ -100,6 +100,7 @@ export default function BarnWalkthrough({
     };
   }, [active, input]);
 
+  // eslint-disable-next-line react-hooks/immutability -- imperative first-person camera movement
   useFrame((_, delta) => {
     if (!active) return;
 
@@ -139,6 +140,7 @@ export default function BarnWalkthrough({
 
     const padding = 0.65;
 
+    // eslint-disable-next-line react-hooks/immutability -- constrain the first-person camera inside the barn
     camera.position.x = THREE.MathUtils.clamp(
       nextPosition.x,
       -halfW + padding,

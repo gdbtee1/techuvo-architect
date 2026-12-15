@@ -1,0 +1,79 @@
+{
+  "status": "conceptual_geometry_stair_void_check",
+  "masters": 8,
+  "errors": [],
+  "results": [
+    {
+      "name": "Contemporary Split-Wing Villa",
+      "levels": 2,
+      "stairs": [
+        {
+          "flightWidth": 1.35,
+          "flightLength": 6.4,
+          "voidArea": 11.63,
+          "upperDeckAreaCoveredByVoid": 0.0,
+          "supportedTopLanding": true
+        }
+      ]
+    },
+    {
+      "name": "Modern Luxury Estate",
+      "levels": 2,
+      "stairs": [
+        {
+          "flightWidth": 1.35,
+          "flightLength": 6.4,
+          "voidArea": 11.63,
+          "upperDeckAreaCoveredByVoid": 0.0,
+          "supportedTopLanding": true
+        }
+      ]
+    },
+    {
+      "name": "Wellness and Cultivation Retreat",
+      "levels": 1,
+      "stairs": []
+    },
+    {
+      "name": "Ag-Tourism Lodge and Event Pavilion",
+      "levels": 1,
+      "stairs": []
+    },
+    {
+      "name": "Linear Processing and Grow Facility",
+      "levels": 1,
+      "stairs": []
+    },
+    {
+      "name": "Hub-and-Spoke Greenhouse Plant",
+      "levels": 1,
+      "stairs": []
+    },
+    {
+      "name": "Barndominium Estate",
+      "levels": 2,
+      "stairs": [
+        {
+          "flightWidth": 1.35,
+          "flightLength": 6.4,
+          "voidArea": 11.63,
+          "upperDeckAreaCoveredByVoid": 0.0,
+          "supportedTopLanding": true
+        }
+      ]
+    },
+    {
+      "name": "Modern Farmhouse Compound",
+      "levels": 2,
+      "stairs": [
+        {
+          "flightWidth": 1.35,
+          "flightLength": 6.4,
+          "voidArea": 11.63,
+          "upperDeckAreaCoveredByVoid": 0.0,
+          "supportedTopLanding": true
+        }
+      ]
+    }
+  ]
+}

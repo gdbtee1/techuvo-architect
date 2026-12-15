@@ -43,6 +43,8 @@ export default function UniversalCamera({
   }, [width, length, floors, floorHeight]);
 
   // Camera presets and automatic building framing.
+  // Three.js camera and OrbitControls are intentionally mutated imperatively.
+  // eslint-disable-next-line react-hooks/immutability -- imperative Three.js camera setup
   useEffect(() => {
     const control = controls.current;
     if (!control) return;
@@ -69,6 +71,7 @@ export default function UniversalCamera({
     camera.position.copy(positions[view]);
 
     if (camera instanceof THREE.PerspectiveCamera) {
+      // eslint-disable-next-line react-hooks/immutability -- required Three.js projection configuration
       camera.near = 0.1;
       camera.far = Math.max(1000, d * 6);
       camera.aspect = size.width / Math.max(size.height, 1);

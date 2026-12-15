@@ -1,0 +1,23 @@
+/* Techuvo tablet contextual surface: deliberately scoped to touch tablets. */
+@media (hover: none) and (pointer: coarse) and (min-width: 700px) and (max-width: 1366px) {
+  .architect-app { --ipad-target: 46px; }
+  .architect-app .workspace-topbar button,
+  .architect-app .workspace-view-actions button,
+  .architect-app .history-controls button,
+  .architect-app .techuvo-unified-dock button,
+  .architect-app .techuvo-slideout-inspector button { min-width: var(--ipad-target); min-height: var(--ipad-target); }
+  .architect-app .techuvo-unified-dock { max-height: calc(100dvh - 160px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  .architect-app .techuvo-slideout-inspector { max-height: min(62dvh, 580px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  .architect-app .techuvo-slideout-inspector input,
+  .architect-app .techuvo-slideout-inspector select { min-height: 44px; font-size: 16px; }
+  .architect-app .techuvo-viewport-pane { min-width: 0; min-height: 0; }
+  .architect-app .techuvo-viewport-layout.mode-split { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: minmax(240px, 1fr) minmax(240px, 1fr) !important; }
+  .architect-app .techuvo-resize-divider { display: none !important; }
+  .architect-app .workspace-topbar { padding-top: max(8px, env(safe-area-inset-top)); }
+}
+@media (hover: none) and (pointer: coarse) and (min-width: 700px) and (max-width: 1366px) and (orientation: landscape) {
+  .architect-app .techuvo-viewport-layout.mode-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; grid-template-rows: minmax(0, 1fr) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .architect-app .techuvo-slideout-inspector { scroll-behavior: auto; }
+}

@@ -1,0 +1,28 @@
+
+/* TECHUVO_CATEGORY_MENU_SAFE_OFFSET_V5 */
+.architect-app .workspace-topbar {
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+.architect-app .workspace-topbar .techuvo-category-menu {
+  flex: 0 1 auto !important;
+  margin-left: 12px !important;
+  min-width: 0 !important;
+  z-index: 230 !important;
+}
+.architect-app .workspace-topbar .techuvo-category-menu summary {
+  box-sizing: border-box !important;
+  padding-left: 12px !important;
+  min-width: min(150px, 35vw) !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+}
+.architect-app .workspace-topbar .techuvo-category-menu-content {
+  box-sizing: border-box !important;
+  left: 12px !important;
+  width: min(236px, calc(100vw - 40px)) !important;
+  max-width: calc(100vw - 40px) !important;
+  overflow: visible !important;
+  z-index: 240 !important;
+}

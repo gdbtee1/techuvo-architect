@@ -1,0 +1,3304 @@
+{
+  "id": "cd825dcb-d816-51e9-ade2-8291a5c3dbe7",
+  "name": "Contemporary Split-Wing Villa \u2014 Deluxe (Concept)",
+  "units": "meters",
+  "walls": [
+    {
+      "id": "0ef0df13-290d-5880-9ddb-573eacbff406",
+      "start": {
+        "x": 11.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 11.0,
+        "y": 5.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "8e878ada-1e7a-5073-b9a6-add735d4597d",
+      "start": {
+        "x": 11.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 5.0,
+        "y": 5.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "502dfef3-5981-5ed7-894b-cc2e9143a2bb",
+      "start": {
+        "x": 5.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 5.0,
+        "y": 0.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "eb9cbdbc-e019-5059-aa4f-ee85e5fd990e",
+      "start": {
+        "x": 5.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 11.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "e339007d-f22e-5d0e-b234-df3621e2d8d1",
+      "start": {
+        "x": 15.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 15.0,
+        "y": 5.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "cdbffb46-bc02-552c-8fa9-d9c558e000fe",
+      "start": {
+        "x": 15.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 15.0,
+        "y": 9.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "b615d85a-9abe-5fcd-817a-a7feb66b0ffd",
+      "start": {
+        "x": 15.0,
+        "y": 9.0
+      },
+      "end": {
+        "x": 15.0,
+        "y": 11.4
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "08fcd039-dedd-586a-9589-63989dbdebe9",
+      "start": {
+        "x": 15.0,
+        "y": 11.4
+      },
+      "end": {
+        "x": 11.0,
+        "y": 11.4
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "67846998-74bb-5b5a-9446-cba3f66fd402",
+      "start": {
+        "x": 11.0,
+        "y": 11.4
+      },
+      "end": {
+        "x": 11.0,
+        "y": 5.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "a72be73f-fc18-50a8-a6dd-770839f5a773",
+      "start": {
+        "x": 11.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 15.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "2f29ba15-bce1-54e6-8ae6-30f16b17fcdc",
+      "start": {
+        "x": 5.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "ffcf745a-e6e5-555f-a81f-1f0186aa97f7",
+      "start": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "932be3e9-ac34-5117-98fd-d77409baca74",
+      "start": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 5.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "c927df1d-a343-5682-83ae-545b1b905caf",
+      "start": {
+        "x": 17.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 5.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "6009d73d-7e8e-59a5-9cb5-a79c562f4a1a",
+      "start": {
+        "x": 17.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 15.0,
+        "y": 5.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "862e5709-6de0-5ee4-bcb0-e6768cb00384",
+      "start": {
+        "x": 15.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 0.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "a1c1aacd-b279-5f9b-88ec-aa8a9070c14f",
+      "start": {
+        "x": 17.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 5.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "a5fec858-168e-5540-b6ad-a7da61f881b3",
+      "start": {
+        "x": 17.0,
+        "y": 5.5
+      },
+      "end": {
+        "x": 17.0,
+        "y": 9.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "23ace860-ee29-5c5f-8127-c2fce4917f8f",
+      "start": {
+        "x": 17.0,
+        "y": 9.0
+      },
+      "end": {
+        "x": 15.0,
+        "y": 9.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "f0ec3da3-db25-5183-9e96-b4dc08f94d0f",
+      "start": {
+        "x": 17.0,
+        "y": 9.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 10.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "45e8540b-a8f0-5ff1-9c2d-d85b736961ea",
+      "start": {
+        "x": 17.0,
+        "y": 10.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 12.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "465d0289-1c5e-562d-9158-e90910491fda",
+      "start": {
+        "x": 17.0,
+        "y": 12.5
+      },
+      "end": {
+        "x": 17.0,
+        "y": 13.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "06bc2419-5e46-5281-b84a-1d1626e2ccbc",
+      "start": {
+        "x": 17.0,
+        "y": 13.5
+      },
+      "end": {
+        "x": 15.0,
+        "y": 13.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "dd8b5c4b-e4c1-5e57-8f5c-85cbf64be8b9",
+      "start": {
+        "x": 15.0,
+        "y": 13.5
+      },
+      "end": {
+        "x": 15.0,
+        "y": 11.4
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "9b774ebf-6955-5c6e-9642-abe4989efeaa",
+      "start": {
+        "x": -10.0,
+        "y": 17.0
+      },
+      "end": {
+        "x": -4.0,
+        "y": 20.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "48682dae-e308-5b92-9733-33865a38a4f9",
+      "start": {
+        "x": -4.0,
+        "y": 20.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 12.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "ba56ff18-35ce-5f14-969e-dc5f3ab722cc",
+      "start": {
+        "x": 0.0,
+        "y": 12.5
+      },
+      "end": {
+        "x": 0.0,
+        "y": 11.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "4abb1026-094d-57c9-a33e-51a79e8e573c",
+      "start": {
+        "x": 0.0,
+        "y": 11.0
+      },
+      "end": {
+        "x": -7.3333,
+        "y": 11.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "10ce09aa-4fb0-59ed-961b-d5657e4b59aa",
+      "start": {
+        "x": -7.3333,
+        "y": 11.0
+      },
+      "end": {
+        "x": -10.0,
+        "y": 17.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "e2a380a1-4276-5057-89ab-b35bb87b5af0",
+      "start": {
+        "x": -6.0,
+        "y": 8.0
+      },
+      "end": {
+        "x": -7.3333,
+        "y": 11.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "6712a77a-4d68-59be-afa8-98555bc55090",
+      "start": {
+        "x": 0.0,
+        "y": 11.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 5.5
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "03681e40-4d2f-5927-bfaf-ab183f844ed2",
+      "start": {
+        "x": 0.0,
+        "y": 5.5
+      },
+      "end": {
+        "x": -6.0,
+        "y": 8.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "636040b7-5ab8-5377-be75-4bfdbe3ea6d5",
+      "start": {
+        "x": 17.0,
+        "y": 12.5
+      },
+      "end": {
+        "x": 21.0,
+        "y": 20.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "e4a897ff-3ed2-52c4-a093-db954ce9978e",
+      "start": {
+        "x": 21.0,
+        "y": 20.0
+      },
+      "end": {
+        "x": 27.0,
+        "y": 17.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "d2dedbf9-8207-5f9b-aa06-6be301d49435",
+      "start": {
+        "x": 27.0,
+        "y": 17.0
+      },
+      "end": {
+        "x": 23.8889,
+        "y": 10.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "92b74d26-d51f-53d8-b19c-f7ebecc3fef0",
+      "start": {
+        "x": 23.8889,
+        "y": 10.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 10.0
+      },
+      "thickness": 0.16,
+      "height": 3.6,
+      "materialId": "plaster-warm"
+    },
+    {
+      "id": "0c51503b-e440-52d1-813c-0c624725c682",
+      "start": {
+        "x": 23.0,
+        "y": 8.0
+      },
+      "end": {
+        "x": 17.0,
+        "y": 5.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "46e398c7-0574-5a56-a7da-171e76899dbe",
+      "start": {
+        "x": 23.8889,
+        "y": 10.0
+      },
+      "end": {
+        "x": 23.0,
+        "y": 8.0
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "41ecb3a3-f3aa-5f95-85cd-498276b98960",
+      "start": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 5.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "23195593-4a3a-5eab-b084-1f5f2fe9a62f",
+      "start": {
+        "x": 0.0,
+        "y": 12.5
+      },
+      "end": {
+        "x": 0.0,
+        "y": 13.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "6ee6d5c1-366e-51f8-84ea-0557b0f4e4d3",
+      "start": {
+        "x": 0.0,
+        "y": 13.5
+      },
+      "end": {
+        "x": 11.0,
+        "y": 13.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    },
+    {
+      "id": "67e9323b-4113-5997-8e77-64aa95f6698f",
+      "start": {
+        "x": 11.0,
+        "y": 13.5
+      },
+      "end": {
+        "x": 15.0,
+        "y": 13.5
+      },
+      "thickness": 0.24,
+      "height": 3.6,
+      "materialId": "concrete"
+    }
+  ],
+  "openings": [
+    {
+      "id": "d951d431-e7af-5ebf-88ac-f1b3a5bc2da6",
+      "wallId": "0ef0df13-290d-5880-9ddb-573eacbff406",
+      "type": "door",
+      "offset": 1.975,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "4fb17830-2715-5714-bad6-2d061169425e",
+      "wallId": "502dfef3-5981-5ed7-894b-cc2e9143a2bb",
+      "type": "door",
+      "offset": 1.975,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "cac8a532-d7b6-57d0-9a06-93ad48d82d97",
+      "wallId": "e339007d-f22e-5d0e-b234-df3621e2d8d1",
+      "type": "door",
+      "offset": 1.975,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "1374aaab-fc06-5966-99db-c221fd701cb8",
+      "wallId": "cdbffb46-bc02-552c-8fa9-d9c558e000fe",
+      "type": "door",
+      "offset": 1.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "982186d6-f571-5909-9215-303c5459579c",
+      "wallId": "b615d85a-9abe-5fcd-817a-a7feb66b0ffd",
+      "type": "door",
+      "offset": 0.675,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "1a775ca7-475c-52c9-ad75-dfc0bd72dd25",
+      "wallId": "ba56ff18-35ce-5f14-969e-dc5f3ab722cc",
+      "type": "door",
+      "offset": 0.75,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "d2d090de-56a8-5e8b-a0a5-dffc868926f9",
+      "wallId": "6712a77a-4d68-59be-afa8-98555bc55090",
+      "type": "door",
+      "offset": 2.225,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "ad83ac88-820b-5cd1-8d84-826471a8b387",
+      "wallId": "45e8540b-a8f0-5ff1-9c2d-d85b736961ea",
+      "type": "door",
+      "offset": 0.725,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "960b660f-ea90-5884-a381-e0b6182359d3",
+      "wallId": "92b74d26-d51f-53d8-b19c-f7ebecc3fef0",
+      "type": "door",
+      "offset": 2.919,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "cf378fc6-1096-540f-97e3-64b371c93159",
+      "wallId": "8e878ada-1e7a-5073-b9a6-add735d4597d",
+      "type": "door",
+      "offset": 2.475,
+      "width": 1.05,
+      "height": 2.35,
+      "sillHeight": 0
+    },
+    {
+      "id": "8a7414c6-38e0-5bf1-ba8b-b377d3255219",
+      "wallId": "eb9cbdbc-e019-5059-aa4f-ee85e5fd990e",
+      "type": "door",
+      "offset": 2.0,
+      "width": 2.0,
+      "height": 2.7,
+      "sillHeight": 0
+    },
+    {
+      "id": "8d12b3b2-d3e5-5d98-9ea0-818ea3e2130c",
+      "wallId": "6ee6d5c1-366e-51f8-84ea-0557b0f4e4d3",
+      "type": "door",
+      "offset": 4.15,
+      "width": 2.7,
+      "height": 2.6,
+      "sillHeight": 0
+    },
+    {
+      "id": "46770adb-726d-5ee5-b577-5bf173de8325",
+      "wallId": "ffcf745a-e6e5-555f-a81f-1f0186aa97f7",
+      "type": "window",
+      "offset": 1.7,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "1ddc3db1-9742-5f68-93e6-9fb1acc640fa",
+      "wallId": "c927df1d-a343-5682-83ae-545b1b905caf",
+      "type": "window",
+      "offset": 1.7,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "b5707466-0952-56c0-a5ab-f3b66525a382",
+      "wallId": "48682dae-e308-5b92-9733-33865a38a4f9",
+      "type": "window",
+      "offset": 3.1,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "79833f02-b7ae-5382-9f9d-1af134835a1f",
+      "wallId": "03681e40-4d2f-5927-bfaf-ab183f844ed2",
+      "type": "window",
+      "offset": 2.45,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "72c6ea51-6536-5d9a-8f93-09223a407b2d",
+      "wallId": "636040b7-5ab8-5377-be75-4bfdbe3ea6d5",
+      "type": "window",
+      "offset": 3.1,
+      "width": 2.3,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "ec69e44b-a796-5514-9ae4-86d311335266",
+      "wallId": "0c51503b-e440-52d1-813c-0c624725c682",
+      "type": "window",
+      "offset": 2.45,
+      "width": 1.6,
+      "height": 1.55,
+      "sillHeight": 0.85
+    },
+    {
+      "id": "070ac2f4-e594-565a-a0c4-9aa625f1757d",
+      "wallId": "67e9323b-4113-5997-8e77-64aa95f6698f",
+      "type": "window",
+      "offset": 2.0,
+      "width": 3.4,
+      "height": 2.3,
+      "sillHeight": 0.18
+    }
+  ],
+  "spaces": [
+    {
+      "id": "38cc6da8-8726-5095-8bc2-78aae892ea62",
+      "name": "Arrival Court Foyer",
+      "kind": "interior",
+      "techuvoRole": "foyer",
+      "boundary": [
+        {
+          "x": 11.0,
+          "y": 0.0
+        },
+        {
+          "x": 11.0,
+          "y": 5.0
+        },
+        {
+          "x": 5.0,
+          "y": 5.0
+        },
+        {
+          "x": 5.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "stone-travertine",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "8cba1d48-bccc-50b5-ad87-5dab6884ec5a",
+      "name": "Gallery Stair Hall",
+      "kind": "interior",
+      "techuvoRole": "stair",
+      "boundary": [
+        {
+          "x": 15.0,
+          "y": 0.0
+        },
+        {
+          "x": 15.0,
+          "y": 11.4
+        },
+        {
+          "x": 11.0,
+          "y": 11.4
+        },
+        {
+          "x": 11.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "stone-travertine",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": true,
+      "visible": true
+    },
+    {
+      "id": "e4dbd8a6-21d0-55a8-b464-5c99423c3861",
+      "name": "Architect Studio",
+      "kind": "interior",
+      "techuvoRole": "office",
+      "boundary": [
+        {
+          "x": 5.0,
+          "y": 0.0
+        },
+        {
+          "x": 5.0,
+          "y": 5.0
+        },
+        {
+          "x": 0.0,
+          "y": 5.0
+        },
+        {
+          "x": 0.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "8c043cce-5e9d-5190-aa26-0c0deb455d88",
+      "name": "Guest Bath",
+      "kind": "interior",
+      "techuvoRole": "bath",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 0.0
+        },
+        {
+          "x": 17.0,
+          "y": 5.0
+        },
+        {
+          "x": 15.0,
+          "y": 5.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.0
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "8f03b599-ad5a-5ea4-80b8-b9b5b8704783",
+      "name": "Butler Pantry",
+      "kind": "interior",
+      "techuvoRole": "pantry",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 5.0
+        },
+        {
+          "x": 17.0,
+          "y": 9.0
+        },
+        {
+          "x": 15.0,
+          "y": 9.0
+        },
+        {
+          "x": 15.0,
+          "y": 5.0
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "bc78bc93-df2b-590d-92f6-d81c58f84775",
+      "name": "Laundry Drop Zone",
+      "kind": "interior",
+      "techuvoRole": "mudroom",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 9.0
+        },
+        {
+          "x": 17.0,
+          "y": 13.5
+        },
+        {
+          "x": 15.0,
+          "y": 13.5
+        },
+        {
+          "x": 15.0,
+          "y": 9.0
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "e288fb79-bbbf-5e2c-981e-e2ed3be38f28",
+      "name": "Primary Suite & Fireplace Nook",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": -7.3333,
+          "y": 11.0
+        },
+        {
+          "x": 0.0,
+          "y": 11.0
+        },
+        {
+          "x": 0.0,
+          "y": 12.5
+        },
+        {
+          "x": -4.0,
+          "y": 20.0
+        },
+        {
+          "x": -10.0,
+          "y": 17.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "ba6c33e1-bd62-5c86-83f3-9c35bc71df93",
+      "name": "Primary Bath + Walk-In Wardrobe",
+      "kind": "interior",
+      "techuvoRole": "bath",
+      "boundary": [
+        {
+          "x": 0.0,
+          "y": 5.5
+        },
+        {
+          "x": 0.0,
+          "y": 11.0
+        },
+        {
+          "x": -7.3333,
+          "y": 11.0
+        },
+        {
+          "x": -6.0,
+          "y": 8.0
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "d1907fa3-2319-50d3-8731-ff5684307bda",
+      "name": "Guest Suite Wing",
+      "kind": "interior",
+      "techuvoRole": "bedroom",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 10.0
+        },
+        {
+          "x": 23.8889,
+          "y": 10.0
+        },
+        {
+          "x": 27.0,
+          "y": 17.0
+        },
+        {
+          "x": 21.0,
+          "y": 20.0
+        },
+        {
+          "x": 17.0,
+          "y": 12.5
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "ad81b928-f1b2-53bf-91d8-e9b8016b2f91",
+      "name": "Guest Spa Bath",
+      "kind": "interior",
+      "techuvoRole": "bath",
+      "boundary": [
+        {
+          "x": 23.8889,
+          "y": 10.0
+        },
+        {
+          "x": 17.0,
+          "y": 10.0
+        },
+        {
+          "x": 17.0,
+          "y": 5.5
+        },
+        {
+          "x": 23.0,
+          "y": 8.0
+        }
+      ],
+      "floor": {
+        "materialId": "ceramic-tile",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "6e646474-1d94-5ba0-876f-f78d36837944",
+      "name": "Rear Glass Terrace",
+      "kind": "patio",
+      "techuvoRole": "patio",
+      "boundary": [
+        {
+          "x": 17.0,
+          "y": 13.5
+        },
+        {
+          "x": 17.0,
+          "y": 17.0
+        },
+        {
+          "x": 0.0,
+          "y": 17.0
+        },
+        {
+          "x": 0.0,
+          "y": 13.5
+        }
+      ],
+      "floor": {
+        "materialId": "outdoor-pavers",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    },
+    {
+      "id": "12a8b486-b27b-560e-9a44-5f568d272247",
+      "name": "Double-Height Great Room \u00b7 Kitchen \u00b7 Glass Gallery",
+      "kind": "interior",
+      "techuvoRole": "living",
+      "boundary": [
+        {
+          "x": 11.0,
+          "y": 11.4
+        },
+        {
+          "x": 15.0,
+          "y": 11.4
+        },
+        {
+          "x": 15.0,
+          "y": 13.5
+        },
+        {
+          "x": 11.0,
+          "y": 13.5
+        },
+        {
+          "x": 0.0,
+          "y": 13.5
+        },
+        {
+          "x": 0.0,
+          "y": 5.0
+        },
+        {
+          "x": 11.0,
+          "y": 5.0
+        }
+      ],
+      "floor": {
+        "materialId": "oak-natural",
+        "rotation": 0,
+        "scale": 1
+      },
+      "elevation": 0,
+      "source": "manual",
+      "openToAbove": false,
+      "visible": true
+    }
+  ],
+  "sceneObjects": [
+    {
+      "id": "7578ac6d-3523-58eb-919b-36905660c00b",
+      "assetId": "modern-sofa",
+      "position": {
+        "x": 9.0,
+        "y": 10.471
+      },
+      "rotation": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  ],
+  "levels": [
+    {
+      "id": "31858d3c-251f-51b3-a777-befd922f0465",
+      "name": "Ground Floor",
+      "index": 0,
+      "elevation": 0,
+      "height": 3.6,
+      "walls": [
+        {
+          "id": "0ef0df13-290d-5880-9ddb-573eacbff406",
+          "start": {
+            "x": 11.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 11.0,
+            "y": 5.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "8e878ada-1e7a-5073-b9a6-add735d4597d",
+          "start": {
+            "x": 11.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 5.0,
+            "y": 5.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "502dfef3-5981-5ed7-894b-cc2e9143a2bb",
+          "start": {
+            "x": 5.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 5.0,
+            "y": 0.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "eb9cbdbc-e019-5059-aa4f-ee85e5fd990e",
+          "start": {
+            "x": 5.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 11.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "e339007d-f22e-5d0e-b234-df3621e2d8d1",
+          "start": {
+            "x": 15.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 15.0,
+            "y": 5.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "cdbffb46-bc02-552c-8fa9-d9c558e000fe",
+          "start": {
+            "x": 15.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 15.0,
+            "y": 9.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "b615d85a-9abe-5fcd-817a-a7feb66b0ffd",
+          "start": {
+            "x": 15.0,
+            "y": 9.0
+          },
+          "end": {
+            "x": 15.0,
+            "y": 11.4
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "08fcd039-dedd-586a-9589-63989dbdebe9",
+          "start": {
+            "x": 15.0,
+            "y": 11.4
+          },
+          "end": {
+            "x": 11.0,
+            "y": 11.4
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "67846998-74bb-5b5a-9446-cba3f66fd402",
+          "start": {
+            "x": 11.0,
+            "y": 11.4
+          },
+          "end": {
+            "x": 11.0,
+            "y": 5.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "a72be73f-fc18-50a8-a6dd-770839f5a773",
+          "start": {
+            "x": 11.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 15.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "2f29ba15-bce1-54e6-8ae6-30f16b17fcdc",
+          "start": {
+            "x": 5.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 5.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "ffcf745a-e6e5-555f-a81f-1f0186aa97f7",
+          "start": {
+            "x": 0.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "932be3e9-ac34-5117-98fd-d77409baca74",
+          "start": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 5.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "c927df1d-a343-5682-83ae-545b1b905caf",
+          "start": {
+            "x": 17.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 5.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "6009d73d-7e8e-59a5-9cb5-a79c562f4a1a",
+          "start": {
+            "x": 17.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 15.0,
+            "y": 5.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "862e5709-6de0-5ee4-bcb0-e6768cb00384",
+          "start": {
+            "x": 15.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "a1c1aacd-b279-5f9b-88ec-aa8a9070c14f",
+          "start": {
+            "x": 17.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 5.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "a5fec858-168e-5540-b6ad-a7da61f881b3",
+          "start": {
+            "x": 17.0,
+            "y": 5.5
+          },
+          "end": {
+            "x": 17.0,
+            "y": 9.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "23ace860-ee29-5c5f-8127-c2fce4917f8f",
+          "start": {
+            "x": 17.0,
+            "y": 9.0
+          },
+          "end": {
+            "x": 15.0,
+            "y": 9.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "f0ec3da3-db25-5183-9e96-b4dc08f94d0f",
+          "start": {
+            "x": 17.0,
+            "y": 9.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 10.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "45e8540b-a8f0-5ff1-9c2d-d85b736961ea",
+          "start": {
+            "x": 17.0,
+            "y": 10.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 12.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "465d0289-1c5e-562d-9158-e90910491fda",
+          "start": {
+            "x": 17.0,
+            "y": 12.5
+          },
+          "end": {
+            "x": 17.0,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "06bc2419-5e46-5281-b84a-1d1626e2ccbc",
+          "start": {
+            "x": 17.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 15.0,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "dd8b5c4b-e4c1-5e57-8f5c-85cbf64be8b9",
+          "start": {
+            "x": 15.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 15.0,
+            "y": 11.4
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "9b774ebf-6955-5c6e-9642-abe4989efeaa",
+          "start": {
+            "x": -10.0,
+            "y": 17.0
+          },
+          "end": {
+            "x": -4.0,
+            "y": 20.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "48682dae-e308-5b92-9733-33865a38a4f9",
+          "start": {
+            "x": -4.0,
+            "y": 20.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 12.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "ba56ff18-35ce-5f14-969e-dc5f3ab722cc",
+          "start": {
+            "x": 0.0,
+            "y": 12.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 11.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "4abb1026-094d-57c9-a33e-51a79e8e573c",
+          "start": {
+            "x": 0.0,
+            "y": 11.0
+          },
+          "end": {
+            "x": -7.3333,
+            "y": 11.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "10ce09aa-4fb0-59ed-961b-d5657e4b59aa",
+          "start": {
+            "x": -7.3333,
+            "y": 11.0
+          },
+          "end": {
+            "x": -10.0,
+            "y": 17.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "e2a380a1-4276-5057-89ab-b35bb87b5af0",
+          "start": {
+            "x": -6.0,
+            "y": 8.0
+          },
+          "end": {
+            "x": -7.3333,
+            "y": 11.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "6712a77a-4d68-59be-afa8-98555bc55090",
+          "start": {
+            "x": 0.0,
+            "y": 11.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 5.5
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "03681e40-4d2f-5927-bfaf-ab183f844ed2",
+          "start": {
+            "x": 0.0,
+            "y": 5.5
+          },
+          "end": {
+            "x": -6.0,
+            "y": 8.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "636040b7-5ab8-5377-be75-4bfdbe3ea6d5",
+          "start": {
+            "x": 17.0,
+            "y": 12.5
+          },
+          "end": {
+            "x": 21.0,
+            "y": 20.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "e4a897ff-3ed2-52c4-a093-db954ce9978e",
+          "start": {
+            "x": 21.0,
+            "y": 20.0
+          },
+          "end": {
+            "x": 27.0,
+            "y": 17.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "d2dedbf9-8207-5f9b-aa06-6be301d49435",
+          "start": {
+            "x": 27.0,
+            "y": 17.0
+          },
+          "end": {
+            "x": 23.8889,
+            "y": 10.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "92b74d26-d51f-53d8-b19c-f7ebecc3fef0",
+          "start": {
+            "x": 23.8889,
+            "y": 10.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 10.0
+          },
+          "thickness": 0.16,
+          "height": 3.6,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "0c51503b-e440-52d1-813c-0c624725c682",
+          "start": {
+            "x": 23.0,
+            "y": 8.0
+          },
+          "end": {
+            "x": 17.0,
+            "y": 5.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "46e398c7-0574-5a56-a7da-171e76899dbe",
+          "start": {
+            "x": 23.8889,
+            "y": 10.0
+          },
+          "end": {
+            "x": 23.0,
+            "y": 8.0
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "41ecb3a3-f3aa-5f95-85cd-498276b98960",
+          "start": {
+            "x": 0.0,
+            "y": 5.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 5.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "23195593-4a3a-5eab-b084-1f5f2fe9a62f",
+          "start": {
+            "x": 0.0,
+            "y": 12.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "6ee6d5c1-366e-51f8-84ea-0557b0f4e4d3",
+          "start": {
+            "x": 0.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 11.0,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        },
+        {
+          "id": "67e9323b-4113-5997-8e77-64aa95f6698f",
+          "start": {
+            "x": 11.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 15.0,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.6,
+          "materialId": "concrete"
+        }
+      ],
+      "openings": [
+        {
+          "id": "d951d431-e7af-5ebf-88ac-f1b3a5bc2da6",
+          "wallId": "0ef0df13-290d-5880-9ddb-573eacbff406",
+          "type": "door",
+          "offset": 1.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "4fb17830-2715-5714-bad6-2d061169425e",
+          "wallId": "502dfef3-5981-5ed7-894b-cc2e9143a2bb",
+          "type": "door",
+          "offset": 1.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "cac8a532-d7b6-57d0-9a06-93ad48d82d97",
+          "wallId": "e339007d-f22e-5d0e-b234-df3621e2d8d1",
+          "type": "door",
+          "offset": 1.975,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "1374aaab-fc06-5966-99db-c221fd701cb8",
+          "wallId": "cdbffb46-bc02-552c-8fa9-d9c558e000fe",
+          "type": "door",
+          "offset": 1.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "982186d6-f571-5909-9215-303c5459579c",
+          "wallId": "b615d85a-9abe-5fcd-817a-a7feb66b0ffd",
+          "type": "door",
+          "offset": 0.675,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "1a775ca7-475c-52c9-ad75-dfc0bd72dd25",
+          "wallId": "ba56ff18-35ce-5f14-969e-dc5f3ab722cc",
+          "type": "door",
+          "offset": 0.75,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "d2d090de-56a8-5e8b-a0a5-dffc868926f9",
+          "wallId": "6712a77a-4d68-59be-afa8-98555bc55090",
+          "type": "door",
+          "offset": 2.225,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "ad83ac88-820b-5cd1-8d84-826471a8b387",
+          "wallId": "45e8540b-a8f0-5ff1-9c2d-d85b736961ea",
+          "type": "door",
+          "offset": 0.725,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "960b660f-ea90-5884-a381-e0b6182359d3",
+          "wallId": "92b74d26-d51f-53d8-b19c-f7ebecc3fef0",
+          "type": "door",
+          "offset": 2.919,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "cf378fc6-1096-540f-97e3-64b371c93159",
+          "wallId": "8e878ada-1e7a-5073-b9a6-add735d4597d",
+          "type": "door",
+          "offset": 2.475,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "8a7414c6-38e0-5bf1-ba8b-b377d3255219",
+          "wallId": "eb9cbdbc-e019-5059-aa4f-ee85e5fd990e",
+          "type": "door",
+          "offset": 2.0,
+          "width": 2.0,
+          "height": 2.7,
+          "sillHeight": 0
+        },
+        {
+          "id": "8d12b3b2-d3e5-5d98-9ea0-818ea3e2130c",
+          "wallId": "6ee6d5c1-366e-51f8-84ea-0557b0f4e4d3",
+          "type": "door",
+          "offset": 4.15,
+          "width": 2.7,
+          "height": 2.6,
+          "sillHeight": 0
+        },
+        {
+          "id": "46770adb-726d-5ee5-b577-5bf173de8325",
+          "wallId": "ffcf745a-e6e5-555f-a81f-1f0186aa97f7",
+          "type": "window",
+          "offset": 1.7,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "1ddc3db1-9742-5f68-93e6-9fb1acc640fa",
+          "wallId": "c927df1d-a343-5682-83ae-545b1b905caf",
+          "type": "window",
+          "offset": 1.7,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "b5707466-0952-56c0-a5ab-f3b66525a382",
+          "wallId": "48682dae-e308-5b92-9733-33865a38a4f9",
+          "type": "window",
+          "offset": 3.1,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "79833f02-b7ae-5382-9f9d-1af134835a1f",
+          "wallId": "03681e40-4d2f-5927-bfaf-ab183f844ed2",
+          "type": "window",
+          "offset": 2.45,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "72c6ea51-6536-5d9a-8f93-09223a407b2d",
+          "wallId": "636040b7-5ab8-5377-be75-4bfdbe3ea6d5",
+          "type": "window",
+          "offset": 3.1,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "ec69e44b-a796-5514-9ae4-86d311335266",
+          "wallId": "0c51503b-e440-52d1-813c-0c624725c682",
+          "type": "window",
+          "offset": 2.45,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "070ac2f4-e594-565a-a0c4-9aa625f1757d",
+          "wallId": "67e9323b-4113-5997-8e77-64aa95f6698f",
+          "type": "window",
+          "offset": 2.0,
+          "width": 3.4,
+          "height": 2.3,
+          "sillHeight": 0.18
+        }
+      ],
+      "sceneObjects": [
+        {
+          "id": "7578ac6d-3523-58eb-919b-36905660c00b",
+          "assetId": "modern-sofa",
+          "position": {
+            "x": 9.0,
+            "y": 10.471
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      ],
+      "spaces": [
+        {
+          "id": "38cc6da8-8726-5095-8bc2-78aae892ea62",
+          "name": "Arrival Court Foyer",
+          "kind": "interior",
+          "techuvoRole": "foyer",
+          "boundary": [
+            {
+              "x": 11.0,
+              "y": 0.0
+            },
+            {
+              "x": 11.0,
+              "y": 5.0
+            },
+            {
+              "x": 5.0,
+              "y": 5.0
+            },
+            {
+              "x": 5.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "8cba1d48-bccc-50b5-ad87-5dab6884ec5a",
+          "name": "Gallery Stair Hall",
+          "kind": "interior",
+          "techuvoRole": "stair",
+          "boundary": [
+            {
+              "x": 15.0,
+              "y": 0.0
+            },
+            {
+              "x": 15.0,
+              "y": 11.4
+            },
+            {
+              "x": 11.0,
+              "y": 11.4
+            },
+            {
+              "x": 11.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": true,
+          "visible": true
+        },
+        {
+          "id": "e4dbd8a6-21d0-55a8-b464-5c99423c3861",
+          "name": "Architect Studio",
+          "kind": "interior",
+          "techuvoRole": "office",
+          "boundary": [
+            {
+              "x": 5.0,
+              "y": 0.0
+            },
+            {
+              "x": 5.0,
+              "y": 5.0
+            },
+            {
+              "x": 0.0,
+              "y": 5.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "8c043cce-5e9d-5190-aa26-0c0deb455d88",
+          "name": "Guest Bath",
+          "kind": "interior",
+          "techuvoRole": "bath",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 0.0
+            },
+            {
+              "x": 17.0,
+              "y": 5.0
+            },
+            {
+              "x": 15.0,
+              "y": 5.0
+            },
+            {
+              "x": 15.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "8f03b599-ad5a-5ea4-80b8-b9b5b8704783",
+          "name": "Butler Pantry",
+          "kind": "interior",
+          "techuvoRole": "pantry",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 5.0
+            },
+            {
+              "x": 17.0,
+              "y": 9.0
+            },
+            {
+              "x": 15.0,
+              "y": 9.0
+            },
+            {
+              "x": 15.0,
+              "y": 5.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "bc78bc93-df2b-590d-92f6-d81c58f84775",
+          "name": "Laundry Drop Zone",
+          "kind": "interior",
+          "techuvoRole": "mudroom",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 9.0
+            },
+            {
+              "x": 17.0,
+              "y": 13.5
+            },
+            {
+              "x": 15.0,
+              "y": 13.5
+            },
+            {
+              "x": 15.0,
+              "y": 9.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "e288fb79-bbbf-5e2c-981e-e2ed3be38f28",
+          "name": "Primary Suite & Fireplace Nook",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": -7.3333,
+              "y": 11.0
+            },
+            {
+              "x": 0.0,
+              "y": 11.0
+            },
+            {
+              "x": 0.0,
+              "y": 12.5
+            },
+            {
+              "x": -4.0,
+              "y": 20.0
+            },
+            {
+              "x": -10.0,
+              "y": 17.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "ba6c33e1-bd62-5c86-83f3-9c35bc71df93",
+          "name": "Primary Bath + Walk-In Wardrobe",
+          "kind": "interior",
+          "techuvoRole": "bath",
+          "boundary": [
+            {
+              "x": 0.0,
+              "y": 5.5
+            },
+            {
+              "x": 0.0,
+              "y": 11.0
+            },
+            {
+              "x": -7.3333,
+              "y": 11.0
+            },
+            {
+              "x": -6.0,
+              "y": 8.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "d1907fa3-2319-50d3-8731-ff5684307bda",
+          "name": "Guest Suite Wing",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 10.0
+            },
+            {
+              "x": 23.8889,
+              "y": 10.0
+            },
+            {
+              "x": 27.0,
+              "y": 17.0
+            },
+            {
+              "x": 21.0,
+              "y": 20.0
+            },
+            {
+              "x": 17.0,
+              "y": 12.5
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "ad81b928-f1b2-53bf-91d8-e9b8016b2f91",
+          "name": "Guest Spa Bath",
+          "kind": "interior",
+          "techuvoRole": "bath",
+          "boundary": [
+            {
+              "x": 23.8889,
+              "y": 10.0
+            },
+            {
+              "x": 17.0,
+              "y": 10.0
+            },
+            {
+              "x": 17.0,
+              "y": 5.5
+            },
+            {
+              "x": 23.0,
+              "y": 8.0
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "6e646474-1d94-5ba0-876f-f78d36837944",
+          "name": "Rear Glass Terrace",
+          "kind": "patio",
+          "techuvoRole": "patio",
+          "boundary": [
+            {
+              "x": 17.0,
+              "y": 13.5
+            },
+            {
+              "x": 17.0,
+              "y": 17.0
+            },
+            {
+              "x": 0.0,
+              "y": 17.0
+            },
+            {
+              "x": 0.0,
+              "y": 13.5
+            }
+          ],
+          "floor": {
+            "materialId": "outdoor-pavers",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "12a8b486-b27b-560e-9a44-5f568d272247",
+          "name": "Double-Height Great Room \u00b7 Kitchen \u00b7 Glass Gallery",
+          "kind": "interior",
+          "techuvoRole": "living",
+          "boundary": [
+            {
+              "x": 11.0,
+              "y": 11.4
+            },
+            {
+              "x": 15.0,
+              "y": 11.4
+            },
+            {
+              "x": 15.0,
+              "y": 13.5
+            },
+            {
+              "x": 11.0,
+              "y": 13.5
+            },
+            {
+              "x": 0.0,
+              "y": 13.5
+            },
+            {
+              "x": 0.0,
+              "y": 5.0
+            },
+            {
+              "x": 11.0,
+              "y": 5.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 0,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        }
+      ],
+      "staircases": [
+        {
+          "id": "30808f0c-f2bd-5591-83f9-40776fc023a8",
+          "name": "Main Interior Staircase",
+          "type": "straight",
+          "position": {
+            "x": 12.5,
+            "y": 5.2
+          },
+          "rotation": 0,
+          "sourceLevelId": "31858d3c-251f-51b3-a777-befd922f0465",
+          "destinationLevelId": "04abfa8c-ef1c-5132-b19e-c78ed9a93adb",
+          "width": 1.35,
+          "length": 6.4,
+          "totalRise": 3.9,
+          "stepCount": 23,
+          "landingDepth": 2.2,
+          "fitMode": "straight-v1",
+          "material": "oak",
+          "railingLeft": true,
+          "railingRight": true,
+          "enclosure": "half-wall",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "04abfa8c-ef1c-5132-b19e-c78ed9a93adb",
+      "name": "Second Floor",
+      "index": 1,
+      "elevation": 3.9,
+      "height": 3.2,
+      "walls": [
+        {
+          "id": "9f7d92dd-aab6-51cf-8203-daed525910bb",
+          "start": {
+            "x": 4.3,
+            "y": 0.0
+          },
+          "end": {
+            "x": 4.3,
+            "y": 5.8
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "35b00864-a545-54da-adcf-bd0f6d786357",
+          "start": {
+            "x": 4.3,
+            "y": 5.8
+          },
+          "end": {
+            "x": 0.0,
+            "y": 5.8
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "8e36c54e-77d8-5686-a74b-e42b5de94b72",
+          "start": {
+            "x": 0.0,
+            "y": 5.8
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "94a6d6cb-dcec-563d-8eb4-2ed75c6dcfc4",
+          "start": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 4.3,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "5d0639db-f1e2-532c-b5cb-c082dbadbe5c",
+          "start": {
+            "x": 10.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 10.0,
+            "y": 5.8
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "a4c15024-2f8b-5476-8894-03589cab1f80",
+          "start": {
+            "x": 10.0,
+            "y": 5.8
+          },
+          "end": {
+            "x": 4.3,
+            "y": 5.8
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "deb50e69-35da-508d-94cc-a5e18f4b0beb",
+          "start": {
+            "x": 4.3,
+            "y": 0.0
+          },
+          "end": {
+            "x": 10.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "a4cad6ea-fb20-5610-aad4-6c3f94fc6c4c",
+          "start": {
+            "x": 10.0,
+            "y": 5.8
+          },
+          "end": {
+            "x": 10.0,
+            "y": 10.7
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "0a30c3f9-5eb6-5b99-8a70-8faf6bd9a7f2",
+          "start": {
+            "x": 10.0,
+            "y": 10.7
+          },
+          "end": {
+            "x": 4.3,
+            "y": 10.7
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "2a7d1429-0dfa-5f86-8779-2019a8154e9e",
+          "start": {
+            "x": 4.3,
+            "y": 10.7
+          },
+          "end": {
+            "x": 0.0,
+            "y": 10.7
+          },
+          "thickness": 0.16,
+          "height": 3.5,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "cdf4337f-4bb3-58c7-8546-cfb000961869",
+          "start": {
+            "x": 0.0,
+            "y": 10.7
+          },
+          "end": {
+            "x": 0.0,
+            "y": 5.8
+          },
+          "thickness": 0.24,
+          "height": 3.5,
+          "materialId": "concrete"
+        },
+        {
+          "id": "a884120e-ab72-5745-8904-2d6a93f25833",
+          "start": {
+            "x": 4.3,
+            "y": 10.7
+          },
+          "end": {
+            "x": 4.3,
+            "y": 13.5
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "ca334981-6c20-55d4-ba2b-7fe50c9f08c3",
+          "start": {
+            "x": 4.3,
+            "y": 13.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "00924f38-9026-57d2-bc63-8ceb52e30b86",
+          "start": {
+            "x": 0.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 0.0,
+            "y": 10.7
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "fe6efa5c-a76d-57b1-ac39-91cb33366201",
+          "start": {
+            "x": 10.0,
+            "y": 10.7
+          },
+          "end": {
+            "x": 10.0,
+            "y": 13.5
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "2982b37c-7567-572e-8274-cbf27317b487",
+          "start": {
+            "x": 10.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 4.3,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "9b21919a-4c00-5032-a619-d4cdd8badc85",
+          "start": {
+            "x": 11.635,
+            "y": 13.5
+          },
+          "end": {
+            "x": 11.635,
+            "y": 8.56
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "5e3bbf5f-17ca-5f52-b091-035939d7ce52",
+          "start": {
+            "x": 11.635,
+            "y": 1.84
+          },
+          "end": {
+            "x": 11.635,
+            "y": 0.0
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "01703cd3-64dc-57ee-ac06-81277c9178d7",
+          "start": {
+            "x": 11.635,
+            "y": 0.0
+          },
+          "end": {
+            "x": 10.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "80857e22-396d-5071-9742-8a53ad716bad",
+          "start": {
+            "x": 10.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 11.635,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "fb8be2cc-cdab-54ee-a79d-e906596bbd35",
+          "start": {
+            "x": 15.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 13.365,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "86989466-0d96-5771-a1a5-f8d29210823f",
+          "start": {
+            "x": 13.365,
+            "y": 0.0
+          },
+          "end": {
+            "x": 13.365,
+            "y": 1.84
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "a9b88865-624b-5ec0-9871-e9a9c6faa3ac",
+          "start": {
+            "x": 13.365,
+            "y": 8.56
+          },
+          "end": {
+            "x": 13.365,
+            "y": 13.5
+          },
+          "thickness": 0.16,
+          "height": 3.2,
+          "materialId": "plaster-warm"
+        },
+        {
+          "id": "0324035e-6363-537e-b99d-1130d338072d",
+          "start": {
+            "x": 13.365,
+            "y": 13.5
+          },
+          "end": {
+            "x": 15.0,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "7f0fc866-32ba-5fe8-9605-69a896eef6ed",
+          "start": {
+            "x": 15.0,
+            "y": 13.5
+          },
+          "end": {
+            "x": 15.0,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "0a794e8c-2410-5bc7-83fe-8f9940b95e8c",
+          "start": {
+            "x": 13.365,
+            "y": 0.0
+          },
+          "end": {
+            "x": 11.635,
+            "y": 0.0
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        },
+        {
+          "id": "7018b03e-acf8-5184-8677-6472fafb19cd",
+          "start": {
+            "x": 11.635,
+            "y": 13.5
+          },
+          "end": {
+            "x": 13.365,
+            "y": 13.5
+          },
+          "thickness": 0.24,
+          "height": 3.2,
+          "materialId": "concrete"
+        }
+      ],
+      "openings": [
+        {
+          "id": "b706d158-52e5-5e08-bfd4-c4fae8485319",
+          "wallId": "35b00864-a545-54da-adcf-bd0f6d786357",
+          "type": "door",
+          "offset": 1.625,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "0fc5a953-e632-5b83-b929-5cd147be7406",
+          "wallId": "5d0639db-f1e2-532c-b5cb-c082dbadbe5c",
+          "type": "door",
+          "offset": 2.375,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "f41ff927-f8b5-5750-81c5-3d587d7572ab",
+          "wallId": "a4cad6ea-fb20-5610-aad4-6c3f94fc6c4c",
+          "type": "door",
+          "offset": 1.925,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "9f110533-7c49-5edb-b1df-be5d66f8b4c4",
+          "wallId": "2a7d1429-0dfa-5f86-8779-2019a8154e9e",
+          "type": "door",
+          "offset": 1.625,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "d67132a9-7e13-5d8a-a09a-cd63920c1cf8",
+          "wallId": "0a30c3f9-5eb6-5b99-8a70-8faf6bd9a7f2",
+          "type": "door",
+          "offset": 2.325,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "29147931-1d17-5ddf-af9e-81cf888dfbc3",
+          "wallId": "9b21919a-4c00-5032-a619-d4cdd8badc85",
+          "type": "door",
+          "offset": 1.945,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "6217a1f9-ab62-5637-98e9-1da3f7c02cfc",
+          "wallId": "a9b88865-624b-5ec0-9871-e9a9c6faa3ac",
+          "type": "door",
+          "offset": 1.945,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "1c69679c-617a-509f-9833-041bce66f052",
+          "wallId": "5e3bbf5f-17ca-5f52-b091-035939d7ce52",
+          "type": "door",
+          "offset": 0.92,
+          "width": 1.05,
+          "height": 2.35,
+          "sillHeight": 0
+        },
+        {
+          "id": "2fdcd0d9-075a-5d21-9514-18b45f6dec89",
+          "wallId": "8e36c54e-77d8-5686-a74b-e42b5de94b72",
+          "type": "window",
+          "offset": 1.75,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "2d56f3a1-c91e-50c8-9cb0-88ff2b21af5a",
+          "wallId": "deb50e69-35da-508d-94cc-a5e18f4b0beb",
+          "type": "window",
+          "offset": 1.7,
+          "width": 2.3,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "63bc5b90-e5e7-5aae-b4ec-545a3ce59800",
+          "wallId": "cdf4337f-4bb3-58c7-8546-cfb000961869",
+          "type": "window",
+          "offset": 2.45,
+          "width": 4.3,
+          "height": 2.3,
+          "sillHeight": 0.18
+        },
+        {
+          "id": "7218dbeb-685c-5594-824d-bd349301bdf8",
+          "wallId": "ca334981-6c20-55d4-ba2b-7fe50c9f08c3",
+          "type": "window",
+          "offset": 1.35,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "5cd231de-45de-5c41-b6c8-005340c289d7",
+          "wallId": "2982b37c-7567-572e-8274-cbf27317b487",
+          "type": "window",
+          "offset": 2.05,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        },
+        {
+          "id": "97586a65-a4d8-5cbb-bccf-3a0d9011e902",
+          "wallId": "7f0fc866-32ba-5fe8-9605-69a896eef6ed",
+          "type": "window",
+          "offset": 5.95,
+          "width": 1.6,
+          "height": 1.55,
+          "sillHeight": 0.85
+        }
+      ],
+      "sceneObjects": [],
+      "spaces": [
+        {
+          "id": "3457bc86-98c1-5a26-a516-70dfcf1a38ef",
+          "name": "Bedroom Three",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 4.3,
+              "y": 0.0
+            },
+            {
+              "x": 4.3,
+              "y": 5.8
+            },
+            {
+              "x": 0.0,
+              "y": 5.8
+            },
+            {
+              "x": 0.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "d9f8337e-dae0-5d72-938b-f00c95db6a49",
+          "name": "Bedroom Four",
+          "kind": "interior",
+          "techuvoRole": "bedroom",
+          "boundary": [
+            {
+              "x": 10.0,
+              "y": 0.0
+            },
+            {
+              "x": 10.0,
+              "y": 5.8
+            },
+            {
+              "x": 4.3,
+              "y": 5.8
+            },
+            {
+              "x": 4.3,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "2c28c398-04ec-5988-af07-a794306ed0ff",
+          "name": "Sky Lounge \u00b7 Courtyard View",
+          "kind": "interior",
+          "techuvoRole": "living",
+          "boundary": [
+            {
+              "x": 10.0,
+              "y": 5.8
+            },
+            {
+              "x": 10.0,
+              "y": 10.7
+            },
+            {
+              "x": 0.0,
+              "y": 10.7
+            },
+            {
+              "x": 0.0,
+              "y": 5.8
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "fec17eb5-1214-5f64-9a2b-a7e82656584a",
+          "name": "Upper Shared Bath",
+          "kind": "interior",
+          "techuvoRole": "bath",
+          "boundary": [
+            {
+              "x": 4.3,
+              "y": 10.7
+            },
+            {
+              "x": 4.3,
+              "y": 13.5
+            },
+            {
+              "x": 0.0,
+              "y": 13.5
+            },
+            {
+              "x": 0.0,
+              "y": 10.7
+            }
+          ],
+          "floor": {
+            "materialId": "ceramic-tile",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "1c9fb160-273a-5353-b526-ec6c5944306b",
+          "name": "Rooftop Sunroom",
+          "kind": "interior",
+          "techuvoRole": "office",
+          "boundary": [
+            {
+              "x": 10.0,
+              "y": 10.7
+            },
+            {
+              "x": 10.0,
+              "y": 13.5
+            },
+            {
+              "x": 4.3,
+              "y": 13.5
+            },
+            {
+              "x": 4.3,
+              "y": 10.7
+            }
+          ],
+          "floor": {
+            "materialId": "oak-natural",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "1299df8a-5dc8-5c77-8c80-48ebc7af9841",
+          "name": "Upper Gallery West",
+          "kind": "interior",
+          "techuvoRole": "hall",
+          "boundary": [
+            {
+              "x": 10.0,
+              "y": 13.5
+            },
+            {
+              "x": 10.0,
+              "y": 0.0
+            },
+            {
+              "x": 11.635,
+              "y": 0.0
+            },
+            {
+              "x": 11.635,
+              "y": 13.5
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "e688c063-1df6-58ac-ba89-5522dff0188d",
+          "name": "Upper Gallery East",
+          "kind": "interior",
+          "techuvoRole": "hall",
+          "boundary": [
+            {
+              "x": 15.0,
+              "y": 13.5
+            },
+            {
+              "x": 13.365,
+              "y": 13.5
+            },
+            {
+              "x": 13.365,
+              "y": 0.0
+            },
+            {
+              "x": 15.0,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "996a14bf-394c-50b7-a221-520165ea1f5d",
+          "name": "Upper Arrival Bridge",
+          "kind": "interior",
+          "techuvoRole": "hall",
+          "boundary": [
+            {
+              "x": 13.365,
+              "y": 0.0
+            },
+            {
+              "x": 13.365,
+              "y": 1.84
+            },
+            {
+              "x": 11.635,
+              "y": 1.84
+            },
+            {
+              "x": 11.635,
+              "y": 0.0
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "01b420d2-1973-5060-92a1-729f1ad90dfe",
+          "name": "Open Upper Stair Landing",
+          "kind": "interior",
+          "techuvoRole": "stair",
+          "boundary": [
+            {
+              "x": 11.635,
+              "y": 13.5
+            },
+            {
+              "x": 11.635,
+              "y": 8.56
+            },
+            {
+              "x": 13.365,
+              "y": 8.56
+            },
+            {
+              "x": 13.365,
+              "y": 13.5
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": true
+        },
+        {
+          "id": "1bf1aaeb-5e11-5560-a5ef-4d3d287554b3",
+          "name": "Open Stairwell Void",
+          "kind": "void",
+          "techuvoRole": "stair_void",
+          "boundary": [
+            {
+              "x": 13.365,
+              "y": 1.84
+            },
+            {
+              "x": 13.365,
+              "y": 8.56
+            },
+            {
+              "x": 11.635,
+              "y": 8.56
+            },
+            {
+              "x": 11.635,
+              "y": 1.84
+            }
+          ],
+          "floor": {
+            "materialId": "stone-travertine",
+            "rotation": 0,
+            "scale": 1
+          },
+          "elevation": 3.9,
+          "source": "manual",
+          "openToAbove": false,
+          "visible": false
+        }
+      ],
+      "staircases": []
+    }
+  ],
+  "activeLevelId": "31858d3c-251f-51b3-a777-befd922f0465",
+  "createdAt": "2026-11-12T00:00:00Z",
+  "updatedAt": "2026-11-12T00:00:00Z",
+  "roof": {
+    "style": "shed",
+    "pitch": 11,
+    "overhang": 0.9,
+    "ridgeDirection": "auto",
+    "finish": "metal-black"
+  },
+  "techuvoDesign": {
+    "masterId": "res_split_wing_villa",
+    "architecturalIdentity": "Glass Horizon",
+    "massing": "Angled split-wing courtyard",
+    "finishConcept": "concrete / charcoal cladding / low shed",
+    "catalogVersion": 15,
+    "qualityStatus": "preliminary_concept_qa_required",
+    "programSource": "original_curated_master",
+    "tier": "deluxe",
+    "furnishingLevel": "partial",
+    "specialtyCropEnabled": false
+  }
+}

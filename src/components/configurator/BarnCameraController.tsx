@@ -28,7 +28,10 @@ export default function BarnCameraController({
   const moving = useRef(false);
 
   const onComplete = useRef(onTransitionComplete);
-  onComplete.current = onTransitionComplete;
+
+  useEffect(() => {
+    onComplete.current = onTransitionComplete;
+  }, [onTransitionComplete]);
 
   useEffect(() => {
     const w = width * 0.3048;
@@ -76,6 +79,7 @@ export default function BarnCameraController({
     moving.current = true;
   }, [inside, width, length, resetSignal, camera]);
 
+  // eslint-disable-next-line react-hooks/immutability -- imperative camera transition and OrbitControls updates
   useFrame((_, delta) => {
     if (!moving.current) return;
 
@@ -83,6 +87,7 @@ export default function BarnCameraController({
 
     // Make OrbitControls release the camera during transitions.
     if (controls.current) {
+      // eslint-disable-next-line react-hooks/immutability -- release OrbitControls during camera transition
       controls.current.enabled = false;
     }
 

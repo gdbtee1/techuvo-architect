@@ -1,0 +1,23 @@
+/* Techuvo iPad workspace foundation: presentation only; no CAD state changes. */
+@media (min-width: 701px) and (max-width: 1180px) and (pointer: coarse) {
+  .architect-app { --techuvo-touch-target: 44px; }
+  .architect-app button, .architect-app summary, .architect-app [role="button"] { min-height: var(--techuvo-touch-target); }
+  .architect-app .workspace-topbar { padding-left: 16px !important; padding-right: 16px !important; min-height: 60px; gap: 10px; }
+  .architect-app .workspace-topbar .breadcrumb { display: none; }
+  .architect-app .workspace-topbar .workspace-view-actions { margin-left: auto; }
+  .architect-app .techuvo-unified-dock { max-width: min(100%, 680px); }
+  .architect-app .desktop-toolbar { gap: 4px; }
+  .architect-app .desktop-toolbar button { min-width: 44px; min-height: 44px; }
+  .architect-app .techuvo-viewport-layout.mode-split { grid-template-columns: minmax(0,1fr) !important; grid-template-rows: minmax(250px,1fr) minmax(250px,1fr) !important; }
+  .architect-app .techuvo-resize-divider { display: none !important; }
+  .architect-app .techuvo-slideout-inspector { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  .architect-app .techuvo-tool-inspector { max-height: min(66dvh, 640px); overflow-y: auto; overscroll-behavior: contain; }
+  .architect-app .cad-canvas-actions button { min-height: 44px; min-width: 44px; }
+}
+@media (pointer: coarse) {
+  .architect-app button:focus-visible, .architect-app summary:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+  .architect-app .techuvo-viewport-pane { min-width: 0; min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .architect-app *, .architect-app *::before, .architect-app *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

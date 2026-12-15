@@ -1517,3 +1517,1521 @@ button:disabled {
   }
 }
 
+
+/* ==========================================
+   TECHUVO ARCHITECT — DESIGN SYSTEM V1
+   ========================================== */
+
+:root {
+  --ta-canvas: #f8fafc;
+  --ta-surface: #ffffff;
+  --ta-surface-soft: #f1f5f9;
+  --ta-navy: #172d40;
+  --ta-text: #243746;
+  --ta-muted: #718497;
+  --ta-blue: #3478c8;
+  --ta-teal: #24a59b;
+  --ta-amber: #e6a15a;
+  --ta-border: #e2e8f0;
+
+  --ta-radius-sm: 8px;
+  --ta-radius-md: 12px;
+  --ta-radius-lg: 18px;
+
+  --ta-transition: 180ms ease;
+}
+
+/* Application foundation */
+.architect-app {
+  background: var(--ta-canvas);
+  color: var(--ta-text);
+}
+
+/* Premium light header */
+.architect-header {
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--ta-border);
+}
+
+.brand-mark {
+  background: var(--ta-blue);
+  border-radius: 10px;
+}
+
+.project-identity strong {
+  color: var(--ta-navy);
+  letter-spacing: .035em;
+}
+
+.project-identity span {
+  color: var(--ta-muted);
+}
+
+/* Workspace navigation */
+.workspace-topbar {
+  background: var(--ta-surface);
+  border-bottom: 1px solid var(--ta-border);
+}
+
+.view-switcher {
+  background: var(--ta-surface-soft);
+  border-radius: var(--ta-radius-sm);
+  padding: 3px;
+}
+
+.view-switcher button {
+  border-radius: 6px;
+  transition: background var(--ta-transition),
+              color var(--ta-transition);
+}
+
+.view-switcher button.selected {
+  background: var(--ta-blue);
+  color: #fff;
+}
+
+/* Inspector */
+.properties-panel {
+  background: var(--ta-surface);
+  border-left: 1px solid var(--ta-border);
+}
+
+.properties-heading h2 {
+  color: var(--ta-navy);
+  letter-spacing: -.035em;
+}
+
+.property-section {
+  border-bottom: 1px solid var(--ta-border);
+}
+
+.property-row strong {
+  color: var(--ta-text);
+}
+
+/* Buttons */
+.workspace-inspector-trigger {
+  border-radius: var(--ta-radius-sm);
+  transition: background var(--ta-transition),
+              border-color var(--ta-transition);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--ta-blue);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .architect-app *,
+  .architect-app *::before,
+  .architect-app *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+
+
+/* Explore Mode */
+
+.workspace-view-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.explore-toggle {
+  border: 0;
+  border-radius: 9px;
+  background: #183d4a;
+  color: white;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 11px 18px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.explore-toggle:hover {
+  background: #285d6c;
+}
+
+.explore-active .desktop-toolbar,
+.explore-active .properties-panel,
+.explore-active .workspace-status,
+.explore-active .mobile-tool-nav,
+.explore-active .mobile-history {
+  display: none !important;
+}
+
+.explore-active .architect-body {
+  display: flex !important;
+}
+
+.explore-active .design-main {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}
+
+.explore-active .drawing-surface,
+.explore-active .architect-view,
+.explore-active .architect-view-pane {
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  .workspace-view-actions {
+    gap: 5px;
+  }
+
+  .explore-toggle {
+    font-size: 11px;
+    padding: 9px 11px;
+  }
+}
+
+
+/* Refined workspace experience switch */
+
+.experience-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  border: 1px solid #e3e8ed;
+  border-radius: 12px;
+  background: #f2f4f6;
+  white-space: nowrap;
+}
+
+.experience-switch button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #66747e;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.experience-switch button.active {
+  background: #fff;
+  color: #182e3a;
+  box-shadow: 0 1px 5px rgba(20, 40, 50, .10);
+}
+
+.experience-switch button:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  .workspace-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .workspace-topbar .breadcrumb {
+    display: none;
+  }
+
+  .workspace-view-actions {
+    min-width: 0;
+    gap: 6px;
+  }
+
+  .experience-switch {
+    padding: 3px;
+    border-radius: 10px;
+  }
+
+  .experience-switch button {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .explore-active .history-controls {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .experience-switch button {
+    padding: 7px 9px;
+  }
+}
+
+
+/* Primary header experience navigation */
+
+.architect-header {
+  position: relative;
+}
+
+.header-experience {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+
+.header-center {
+  display: none !important;
+}
+
+.header-experience .experience-switch {
+  background: #f1f3f5;
+  border-color: #e5e9ed;
+  border-radius: 11px;
+  padding: 3px;
+}
+
+.header-experience .experience-switch button {
+  min-width: 92px;
+  padding: 9px 17px;
+  font-size: 12px;
+}
+
+.workspace-view-actions {
+  gap: 0;
+}
+
+@media (max-width: 900px) {
+  .architect-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .header-experience {
+    position: static;
+    transform: none;
+    order: 3;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .header-experience .experience-switch {
+    width: min(100%, 360px);
+  }
+
+  .header-experience .experience-switch button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 500px) {
+  .project-identity strong {
+    font-size: 11px;
+  }
+
+  .header-save span {
+    display: none;
+  }
+
+  .header-experience {
+    padding: 2px 0;
+  }
+}
+
+
+/* Techuvo Architect immersive walkthrough */
+
+.walkthrough-interface {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.walkthrough-welcome {
+  width: min(100%, 430px);
+  padding: 34px;
+  border: 1px solid rgba(255,255,255,.75);
+  border-radius: 24px;
+  background: rgba(255,255,255,.82);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  box-shadow: 0 22px 75px rgba(28,48,60,.12);
+  pointer-events: auto;
+  text-align: center;
+}
+
+.walkthrough-eyebrow {
+  display: block;
+  color: #668091;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .15em;
+  margin-bottom: 16px;
+}
+
+.walkthrough-welcome h2 {
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 650;
+  letter-spacing: -.04em;
+  color: #1d3441;
+  margin: 0 0 12px;
+}
+
+.walkthrough-welcome p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #647784;
+  margin: 0 0 24px;
+}
+
+.walkthrough-start {
+  width: 100%;
+  min-height: 52px;
+  border: none;
+  border-radius: 14px;
+  background: #263f4e;
+  color: white;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: transform .2s, background .2s;
+}
+
+.walkthrough-start:hover {
+  background: #35576b;
+  transform: translateY(-2px);
+}
+
+.walkthrough-hint {
+  display: block;
+  margin-top: 18px;
+  color: #82939d;
+  font-size: 11px;
+}
+
+.walkthrough-active {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 24px);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 16px;
+  background: rgba(255,255,255,.8);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 10px 40px rgba(28,48,60,.1);
+  pointer-events: auto;
+}
+
+.walkthrough-status,
+.walkthrough-keys {
+  color: #395361;
+  font-size: 12px;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.walkthrough-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.walkthrough-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4caf83;
+}
+
+.walkthrough-active button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #e8eef1;
+  color: #2d4655;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .walkthrough-welcome {
+    padding: 26px 20px;
+    border-radius: 20px;
+  }
+
+  .walkthrough-active {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: calc(100% - 24px);
+    gap: 10px;
+  }
+
+  .walkthrough-keys {
+    display: none;
+  }
+}
+
+
+/* Creative design tool library */
+
+.creative-tool-library {
+  width: 100%;
+  padding: 16px 20px 18px;
+  background: rgba(250, 252, 254, 0.94);
+  border-bottom: 1px solid rgba(115, 135, 153, 0.15);
+  color: #243848;
+}
+
+.creative-library-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.creative-library-header > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.creative-library-eyebrow {
+  color: #8293a1;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+}
+
+.creative-library-header strong {
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.creative-library-caption {
+  color: #8a9ba7;
+  font-size: 11px;
+}
+
+.creative-category-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.creative-category {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 145px;
+  padding: 10px 13px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #e3eaf0;
+  border-radius: 14px;
+  color: #435768;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s, transform 0.18s;
+}
+
+.creative-category:hover {
+  background: white;
+  transform: translateY(-1px);
+}
+
+.creative-category.is-selected {
+  border-color: #a7c4e6;
+  background: #f0f6ff;
+  color: #204a7d;
+}
+
+.creative-category > svg:last-child {
+  margin-left: auto;
+  opacity: 0.55;
+}
+
+.creative-category-icon {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.creative-build {
+  color: #3274cf;
+  background: #e7f0ff;
+}
+
+.creative-interior {
+  color: #9066c1;
+  background: #f1eafd;
+}
+
+.creative-materials {
+  color: #b77c27;
+  background: #fff2dd;
+}
+
+.creative-site {
+  color: #318a66;
+  background: #e3f5ea;
+}
+
+.creative-tool-panel {
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid #e7edf2;
+}
+
+.creative-panel-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.creative-panel-heading strong {
+  font-size: 13px;
+}
+
+.creative-panel-heading span {
+  font-size: 12px;
+  color: #81909c;
+}
+
+.creative-tool-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.creative-tool-item {
+  min-width: 95px;
+  min-height: 69px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 12px;
+  border: 1px solid #e5ebf0;
+  border-radius: 12px;
+  background: white;
+  color: #536778;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.creative-tool-item:hover:not(:disabled) {
+  border-color: #b2cde8;
+  background: #f6faff;
+}
+
+.creative-tool-item.is-active {
+  background: #e9f2ff;
+  border-color: #92b8e5;
+  color: #2663a6;
+}
+
+.creative-tool-item:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.creative-tool-item small {
+  font-size: 9px;
+  color: #7b8b98;
+}
+
+@media (max-width: 700px) {
+  .creative-tool-library {
+    padding: 12px;
+  }
+
+  .creative-library-header {
+    margin-bottom: 12px;
+  }
+
+  .creative-category-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .creative-category {
+    min-width: 0;
+    padding: 8px;
+    gap: 7px;
+  }
+
+  .creative-category-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .creative-tool-item {
+    min-width: 76px;
+    flex: 1 1 76px;
+  }
+}
+
+
+/* techuvo-viewport-first-v2 */
+
+/* The house and design canvas are the primary workspace. */
+.architect-app:not(.explore-active) {
+  position: relative;
+  overflow: hidden;
+}
+
+.architect-app:not(.explore-active) .architect-body {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Compact floating tool dock instead of a full-height sidebar. */
+@media (min-width: 701px) {
+
+
+  .architect-app:not(.explore-active)
+  .desktop-toolbar .toolbar-caption {
+    font-size: 9px;
+    letter-spacing: 0.09em;
+    color: #8192a1;
+  }
+
+  .architect-app:not(.explore-active)
+  .desktop-toolbar .tool-button {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    flex: 0 0 auto;
+    border-radius: 12px;
+  }
+
+  .architect-app:not(.explore-active)
+  .desktop-toolbar .tool-button.active {
+    background: #e7f0fd;
+    color: #286fc2;
+  }
+
+  .architect-app:not(.explore-active)
+  .desktop-toolbar .toolbar-divider {
+    width: 30px;
+    margin: 6px auto;
+  }
+}
+
+/* Reduce visual clutter around the actual design. */
+.architect-app:not(.explore-active) .architect-view-pane {
+  min-width: 0;
+  min-height: 0;
+}
+
+.architect-app:not(.explore-active) .camera-controls {
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 5px 22px rgba(30, 48, 65, 0.07);
+}
+
+.architect-app:not(.explore-active) .room-debug {
+  opacity: 0.65;
+  font-size: 10px;
+}
+
+/* Maintain the existing mobile toolbar behavior. */
+@media (max-width: 700px) {
+
+}
+
+
+/* Techuvo Architect: 3D-first modeling workspace */
+
+.floorplan-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 9px 14px;
+  border: 1px solid #dbe3e9;
+  border-radius: 10px;
+  background: #fff;
+  color: #31475a;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.floorplan-toggle:hover {
+  background: #f2f6fa;
+  border-color: #b8c9d9;
+}
+
+.floorplan-toggle[aria-pressed="true"] {
+  background: #eaf2fb;
+  color: #286fb7;
+}
+
+@media (max-width: 700px) {
+  .floorplan-toggle {
+    padding: 9px;
+  }
+
+  .floorplan-toggle span {
+    display: none;
+  }
+}
+
+
+/* TECHUVO GRAPHITE WORKSPACE V1 */
+
+.architect-app {
+  --graphite: #20252b;
+  --graphite-panel: #303740;
+  --graphite-hover: #3b4550;
+  --graphite-text: #eef3f7;
+  --graphite-muted: #a3b0bd;
+  --graphite-accent: #5296e8;
+}
+
+/* Dark professional application chrome */
+.architect-app .architect-header {
+  background: var(--graphite) !important;
+  border-bottom: 1px solid #39414a !important;
+  color: var(--graphite-text);
+}
+
+.architect-app .project-identity strong {
+  color: #f1f5f9 !important;
+}
+
+.architect-app .project-identity span,
+.architect-app .save-status,
+.architect-app .header-center {
+  color: var(--graphite-muted) !important;
+}
+
+.architect-app .brand-mark {
+  background: var(--graphite-accent);
+  color: white;
+}
+
+.architect-app .experience-switch {
+  background: #343c45 !important;
+  border-color: #424d58 !important;
+}
+
+.architect-app .experience-switch button {
+  color: #b8c4d0 !important;
+}
+
+.architect-app .experience-switch button.active {
+  background: #596575 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.architect-app .header-save {
+  background: #397fc5 !important;
+  color: white !important;
+  border-color: transparent !important;
+}
+
+/* Floating modeling dock */
+@media (min-width: 701px) {
+
+
+  .architect-app .desktop-toolbar .toolbar-caption {
+    color: #a5b3c2 !important;
+  }
+
+  .architect-app .desktop-toolbar .tool-button {
+    color: #c2ceda !important;
+    background: transparent;
+  }
+
+  .architect-app .desktop-toolbar .tool-button:hover {
+    color: #ffffff !important;
+    background: #414c58 !important;
+  }
+
+  .architect-app .desktop-toolbar .tool-button.active {
+    color: #9bcaff !important;
+    background: #244c75 !important;
+    box-shadow: inset 3px 0 0 #5296e8;
+  }
+
+  .architect-app .desktop-toolbar .toolbar-divider {
+    background: #4c5762 !important;
+  }
+}
+
+/* Modeling controls */
+.architect-app .workspace-topbar {
+  background: #303740 !important;
+  border-bottom: 1px solid #444e58 !important;
+  color: #edf3f7;
+}
+
+.architect-app .workspace-topbar .breadcrumb {
+  color: #b7c5d2 !important;
+}
+
+.architect-app .view-switcher {
+  background: #222931 !important;
+  border-color: #4b5662 !important;
+}
+
+.architect-app .view-switcher button {
+  color: #b9c7d3 !important;
+}
+
+.architect-app .view-switcher button.selected {
+  background: #397fc5 !important;
+  color: white !important;
+}
+
+.architect-app .floorplan-toggle {
+  background: #38434e !important;
+  color: #e1eaf3 !important;
+  border-color: #536171 !important;
+}
+
+.architect-app .floorplan-toggle:hover {
+  background: #455361 !important;
+}
+
+.architect-app .floorplan-toggle[aria-pressed="true"] {
+  background: #244c75 !important;
+  color: #a9d1ff !important;
+}
+
+/* Keep the actual design surfaces light and legible */
+.architect-app .design-main {
+  background: #dce2e5;
+}
+
+/* More restrained camera controls */
+.architect-app .camera-controls {
+  background: rgba(39, 45, 53, 0.92) !important;
+  border-color: #505b67 !important;
+  color: #edf3f7 !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+}
+
+.architect-app .camera-controls button {
+  color: #e0e8ef !important;
+}
+
+.architect-app .camera-controls button:hover {
+  background: #45515d !important;
+}
+
+/* Keyboard focus */
+.architect-app button:focus-visible {
+  outline: 2px solid #73b4ff;
+  outline-offset: 2px;
+}
+
+
+/* TECHUVO FLOATING SPLIT DRAWER V3 */
+
+/* Split mode now overlays the blueprint on the 3D scene. */
+.architect-view.architect-view-split {
+  position: absolute;
+  inset: 0;
+  display: block !important;
+  overflow: hidden;
+}
+
+/* Full-width 3D viewport behind the floor plan. */
+.architect-view-split > .architect-view-pane:nth-child(2) {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0;
+  flex: none !important;
+  border: none !important;
+  z-index: 1;
+}
+
+/* Floating blueprint editor. */
+.architect-view-split > .architect-view-pane:first-child {
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 118px;
+  width: min(440px, calc(100% - 150px)) !important;
+  height: auto !important;
+  min-height: 0;
+  flex: none !important;
+  z-index: 10;
+
+  overflow: hidden;
+  background: #f8fafb;
+  border: 1px solid #9daab5;
+  border-radius: 14px;
+
+  box-shadow:
+    0 20px 65px rgba(15, 23, 42, .25),
+    0 3px 12px rgba(15, 23, 42, .1);
+}
+
+/* Make sure the 2D editor fills the drawer. */
+.architect-view-split > .architect-view-pane:first-child > * {
+  width: 100%;
+  height: 100%;
+}
+
+/* Keep the tool dock above the viewport. */
+.desktop-toolbar {
+  z-index: 30;
+}
+
+/* Remove the old full-screen floor-plan label in split mode. */
+.drawing-surface:has(.architect-view-split) > .canvas-top-label {
+  display: none;
+}
+
+/* Prevent the scale marker from overlapping the drawer. */
+.drawing-surface:has(.architect-view-split) > .canvas-scale {
+  z-index: 2;
+}
+
+/* Mobile layout. */
+@media (max-width: 700px) {
+  .architect-view.architect-view-split {
+    display: block !important;
+  }
+
+  .architect-view-split > .architect-view-pane:first-child {
+    left: 12px;
+    right: 12px;
+    top: 12px;
+    bottom: 12px;
+    width: calc(100% - 24px) !important;
+    border-radius: 12px;
+  }
+
+  .architect-view-split > .architect-view-pane:nth-child(2) {
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+
+/* TECHUVO DRAWER HEADER V1 */
+
+.architect-view-split .techuvo-drawer-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 25;
+  height: 65px;
+  padding: 0 16px 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #303740;
+  border-bottom: 1px solid #46525d;
+  color: #f4f7fa;
+}
+
+.techuvo-drawer-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.techuvo-drawer-eyebrow {
+  color: #9eb0c1;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .11em;
+}
+
+.techuvo-drawer-heading strong {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.techuvo-drawer-close {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #647281;
+  border-radius: 8px;
+  background: #475462;
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.techuvo-drawer-close:hover {
+  background: #5a6d80;
+}
+
+.architect-view-split .cad-canvas-actions {
+  top: 80px !important;
+  right: 12px;
+}
+
+.architect-view-split .cad-zoom-indicator {
+  bottom: 16px;
+  left: 16px;
+}
+
+
+/* TECHUVO DRAWER HEADER HOTFIX V2 */
+
+/* Override any global panel/header layout rules. */
+.architect-view-split > .architect-view-pane:first-child
+  > .techuvo-drawer-header {
+  position: absolute !important;
+  inset: 0 0 auto 0 !important;
+  top: 0 !important;
+  bottom: auto !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 65px !important;
+  min-height: 65px !important;
+  max-height: 65px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0 16px 0 20px !important;
+  z-index: 25 !important;
+}
+
+/* Ensure the Konva blueprint editor remains visible. */
+.architect-view-split > .architect-view-pane:first-child
+  > .techuvo-drawer-header + * {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Keep the close button compact. */
+.architect-view-split .techuvo-drawer-close {
+  flex: 0 0 34px;
+  width: 34px !important;
+  height: 34px !important;
+}
+
+
+
+/* TECHUVO CONTEXTUAL TOOLS V3 */
+
+.architect-body {
+  position: relative;
+}
+
+
+
+.techuvo-tool-inspector-top {
+  height: 50px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #4b5967;
+}
+
+.techuvo-tool-inspector-top span {
+  color: #b0bfce;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.techuvo-tool-inspector-top button {
+  border: 0;
+  background: transparent;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.techuvo-tool-inspector-body {
+  padding: 20px 18px;
+}
+
+.techuvo-tool-inspector-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #466f9f;
+}
+
+.techuvo-tool-inspector-body h3 {
+  margin: 16px 0 9px;
+  font-size: 19px;
+}
+
+.techuvo-tool-inspector-body p {
+  margin: 0;
+  color: #c1ccd6;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.techuvo-tool-inspector-divider {
+  height: 1px;
+  margin: 22px 0 17px;
+  background: #53606c;
+}
+
+.techuvo-tool-inspector-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #aebdcc;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.techuvo-tool-inspector-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #6999ce;
+  border-radius: 8px;
+  background: #347bc1;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.techuvo-tool-inspector-action:hover {
+  background: #438fd7;
+}
+
+.techuvo-tool-inspector-tip {
+  margin-top: 16px;
+  color: #aab8c6;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+
+}
+
+/* ==========================================================
+   TECHUVO VIEWPORT DOCK — STRUCTURAL LAYOUT
+   The dock is now a direct child of drawing-surface.
+   No viewport header or status offsets required.
+   ========================================================== */
+
+.drawing-surface {
+  position: relative;
+}
+
+.drawing-surface > .techuvo-unified-dock {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  height: 100%;
+  width: max-content;
+  max-width: 100%;
+  z-index: 300;
+  pointer-events: none;
+}
+
+.drawing-surface > .techuvo-unified-dock > .desktop-toolbar {
+  position: relative;
+  inset: auto;
+  transform: none;
+
+  flex: 0 0 76px;
+  width: 76px;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 20px 8px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: #303740;
+  border: 0;
+  border-right: 1px solid #596574;
+  border-radius: 0;
+  box-shadow: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  pointer-events: auto;
+}
+
+.drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector {
+  position: relative;
+  inset: auto;
+  transform: none;
+
+  flex: 0 0 300px;
+  width: 300px;
+  max-width: calc(100vw - 76px);
+  height: fit-content;
+  max-height: 100%;
+
+  margin: 0;
+  background: #424b56;
+  color: #f4f7fa;
+  border: 0;
+  border-right: 1px solid #596574;
+  border-bottom: 1px solid #596574;
+  border-radius: 0 0 12px 0;
+
+  box-shadow: 14px 18px 35px rgba(15,23,42,.18);
+  overflow-y: auto;
+
+  transition:
+    opacity 180ms ease,
+    transform 240ms ease,
+    visibility 240ms ease;
+
+  pointer-events: auto;
+}
+
+.drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector.is-closed {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-18px);
+  pointer-events: none;
+}
+
+.drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector::before,
+.drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector::after {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .drawing-surface > .techuvo-unified-dock {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector {
+    transition: none;
+  }
+}
+
+
+/* TECHUVO_COORDINATED_EDITOR_V1
+   One dock, one active editor panel, one viewport layout.
+*/
+@media (min-width: 701px) {
+  .techuvo-coordinated-surface {
+    --techuvo-dock-width: 76px;
+    --techuvo-panel-width: 300px;
+  }
+
+  .techuvo-coordinated-surface
+  .architect-view-split > .architect-view-pane:first-child {
+    left: calc(var(--techuvo-dock-width) + 18px);
+    width: min(440px, calc(100% - var(--techuvo-dock-width) - 36px)) !important;
+    transition: left 180ms ease, width 180ms ease;
+  }
+
+  .techuvo-coordinated-surface.has-editor-panel
+  .architect-view-split > .architect-view-pane:first-child {
+    left: calc(var(--techuvo-dock-width) + var(--techuvo-panel-width) + 18px);
+    width: min(
+      440px,
+      calc(100% - var(--techuvo-dock-width) - var(--techuvo-panel-width) - 36px)
+    ) !important;
+  }
+}
+
+.techuvo-furnishings-content {
+  overflow-y: auto;
+  max-height: calc(100vh - 230px);
+  padding: 12px;
+}
+
+.techuvo-furnishings-content > * {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  position: relative;
+  inset: auto;
+  margin: 0 0 12px;
+  box-shadow: none;
+}
+
+.techuvo-furnishings-content input {
+  max-width: 100%;
+}
+
+.techuvo-furnishings-content button {
+  max-width: 100%;
+}
+
+@media (max-width: 700px) {
+  .techuvo-furnishings-content {
+    max-height: 65vh;
+  }
+}
+
+
+/* TECHUVO_PROPERTIES_DRAWER_V3 */
+
+.architect-app:not(.explore-active) .properties-panel {
+  display: block;
+  position: fixed;
+  top: 118px;
+  right: 0;
+  bottom: 0;
+  z-index: 80;
+  width: min(360px, 92vw);
+  max-width: 92vw;
+  box-sizing: border-box;
+  overflow-y: auto;
+  background: #f6f8f9;
+  border-left: 1px solid #c3d0d8;
+  box-shadow: -12px 0 35px rgba(18, 35, 50, 0.14);
+  transform: translateX(105%);
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 220ms ease, visibility 220ms ease;
+}
+
+.architect-app:not(.explore-active) .properties-panel.mobile-visible {
+  display: block;
+  transform: translateX(0);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.architect-app:not(.explore-active) .properties-panel .properties-close {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .architect-app:not(.explore-active) .properties-panel,
+  .architect-app:not(.explore-active) .properties-panel.mobile-visible {
+    top: 59px;
+    width: min(360px, 94vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .architect-app:not(.explore-active) .properties-panel {
+    transition: none;
+  }
+}
+
+
+/* TECHUVO_UNIFIED_WORKSPACES_V2 */
+
+.techuvo-workspace-switcher {
+  position: fixed;
+  top: 72px;
+  left: 240px;
+  z-index: 250;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  background: #27333e;
+  border: 1px solid #52606d;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .12);
+}
+
+.techuvo-workspace-switcher button {
+  appearance: none;
+  border: none;
+  border-radius: 5px;
+  padding: 9px 13px;
+  background: transparent;
+  color: #c7d1da;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.techuvo-workspace-switcher button:hover {
+  background: #394a59;
+}
+
+.techuvo-workspace-switcher button.active {
+  background: #347bb9;
+  color: white;
+}
+
+@media (max-width: 800px) {
+  .techuvo-workspace-switcher {
+    top: 120px;
+    left: 110px;
+    max-width: calc(100vw - 120px);
+    overflow-x: auto;
+  }
+
+  .techuvo-workspace-switcher button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
+
+.techuvo-workspace-switcher .techuvo-generate-button { background:#167c69; color:white; margin-left:8px; }

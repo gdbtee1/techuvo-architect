@@ -1,6 +1,6 @@
 import BarnInterior from "./BarnInterior";
 import * as THREE from "three";
-import { useMemo, useRef } from "react";
+import { useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 
 type EditableBuildingProps = {
@@ -194,7 +194,7 @@ export default function EditableBuilding({
   const trim = "#efe9dd";
   const roof = "#40504e";
 
-  const gable = useMemo(() => {
+  const gable = (() => {
     const shape = new THREE.Shape();
 
     roofPoints.forEach(([x, y], i) => {
@@ -204,7 +204,7 @@ export default function EditableBuilding({
 
     shape.closePath();
     return shape;
-  }, [w, roofRise, roofStyle]);
+  })();
 
   const sidingCount = Math.max(8, Math.ceil(h / 0.17));
 

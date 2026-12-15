@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Tiles001",
+  "name": "Tiles 001",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Tiles001/color.jpg",
+  "normal": "material-library/online/ambientcg_Tiles001/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Tiles001/roughness.jpg",
+  "installedAt": "2026-11-01T23:30:38.184836"
+}

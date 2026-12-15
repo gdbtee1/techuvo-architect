@@ -1,0 +1,21 @@
+/* Techuvo calm workspace: layout rules only; does not modify drawing or geometry. */
+.techuvo-viewport-pane--blueprint { display:flex !important; flex-direction:column !important; overflow:hidden !important; min-height:0; }
+.techuvo-viewport-pane--blueprint > .techuvo-calm-plan-header { flex:0 0 46px; min-height:46px; box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:0 14px; background:#f8fafb; border-bottom:1px solid #e1e6eb; color:#263440; font-size:13px; font-weight:650; position:relative; z-index:2; }
+.techuvo-calm-plan-tools { display:flex; gap:6px; }
+.techuvo-calm-plan-tools button, .techuvo-calm-inspector-controls button { border:1px solid #dce3e8; border-radius:7px; background:#fff; color:#405263; cursor:pointer; min-height:30px; padding:5px 9px; font:inherit; font-size:12px; }
+.techuvo-viewport-pane--blueprint > .techuvo-plan-live { position:relative !important; inset:auto !important; flex:1 1 auto; min-height:130px; width:100%; overflow:hidden; }
+.techuvo-viewport-pane--blueprint > .techuvo-contextual-inspector.techuvo-calm-inspector { position:relative !important; inset:auto !important; flex:0 0 min(34%, 290px); min-height:0; max-height:52%; overflow:hidden; box-sizing:border-box; padding:0 !important; background:#fff; border-top:1px solid #dde4e8; border-radius:0; display:flex; flex-direction:column; box-shadow:0 -3px 15px #1726370c; z-index:3; }
+.techuvo-viewport-pane--blueprint > .techuvo-contextual-inspector.techuvo-calm-inspector.is-expanded { flex-basis:50%; }
+.techuvo-viewport-pane--blueprint > .techuvo-contextual-inspector.techuvo-calm-inspector.is-collapsed { flex:0 0 50px; }
+.techuvo-calm-inspector .techuvo-contextual-heading { flex:0 0 50px; min-height:0; padding:8px 12px !important; border:0; display:flex; align-items:center; gap:8px; }
+.techuvo-calm-inspector .techuvo-contextual-heading h2 { margin:2px 0 0; font-size:15px; }
+.techuvo-calm-inspector .techuvo-contextual-heading span { font-size:9px; }
+.techuvo-calm-inspector-controls { display:flex; align-items:center; gap:5px; flex-shrink:0; }
+.techuvo-calm-inspector .techuvo-calm-inspector-scroll { overflow-y:auto; min-height:0; padding:0 12px 16px; overscroll-behavior:contain; }
+.techuvo-calm-inspector .techuvo-contextual-fields { width:100%; max-width:none; }
+.techuvo-calm-inspector .techuvo-contextual-fields > * { max-width:100%; }
+.techuvo-calm-delete { margin:16px 0 4px; background:transparent; border:0; color:#b4232c; padding:8px 0; cursor:pointer; font-size:12px; }
+.techuvo-calm-drawing-cancel { position:absolute; bottom:18px; left:50%; transform:translateX(-50%); z-index:8; }
+.techuvo-calm-drawing-cancel button { background:#273642; color:white; border:0; border-radius:8px; padding:9px 14px; cursor:pointer; box-shadow:0 4px 14px #0002; }
+@media (max-height:650px) { .techuvo-viewport-pane--blueprint > .techuvo-contextual-inspector.techuvo-calm-inspector { flex-basis:36%; } }
+@media (max-width:650px) { .techuvo-calm-inspector .techuvo-contextual-heading { padding:6px 9px !important; } .techuvo-calm-inspector-controls button { padding:4px 6px; } }

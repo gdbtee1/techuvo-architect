@@ -3,6 +3,8 @@ import type {
   Wall,
 } from "../../types/architecture";
 
+import { wallSamples } from "./curvedWall";
+
 import {
   intersectWalls,
 } from "./intersections";
@@ -20,7 +22,8 @@ type Edge = {
   twin: number;
 };
 
-const EPS = 1e-6;
+// Imported/editor wall endpoints may differ by 0.1 mm due to rounding.
+const EPS = 1e-3;
 
 function distance(a: Point2D, b: Point2D) {
   return Math.hypot(a.x - b.x, a.y - b.y);
@@ -39,8 +42,13 @@ function polygonArea(points: Point2D[]) {
 }
 
 export function detectPlanarRooms(
-  walls: Wall[]
+  sourceWalls: Wall[]
 ): PlanarRoom[] {
+  // Curves are discretized into the same segments used by the 3D renderer.
+  const walls: Wall[] = sourceWalls.flatMap((wall) => {
+    const points = wallSamples(wall);
+    return points.slice(1).map((end, i) => ({...wall, id: `${wall.id}:segment:${i}`, start: points[i], end, curveControl: undefined}));
+  });
   const vertices: Point2D[] = [];
 
   function vertexId(point: Point2D) {

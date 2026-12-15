@@ -1,0 +1,65 @@
+/* V80.5.2 universal User Mode focus. UI only; advanced Blender-style workspace unchanged. */
+.architect-app.techuvo-blender-layout.user-mode-v80[data-user-tool-v8052]:not([data-user-tool-v8052=""]) .techuvo-v80-user-panel{display:none!important}
+/* All selected tools use one left dock; viewports resize, not overlap. */
+.architect-app.techuvo-blender-layout.user-mode-v80[data-user-tool-v8052]:not([data-user-tool-v8052=""]) .architect-view.techuvo-viewport-layout{
+ position:absolute!important;left:clamp(260px,24vw,324px)!important;top:0!important;bottom:0!important;right:0!important;
+ inset:0 0 0 clamp(260px,24vw,324px)!important;width:calc(100% - clamp(260px,24vw,324px))!important;height:100%!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-v8052-focus-panel,
+.architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector {
+ box-sizing:border-box!important;position:absolute!important;top:0!important;left:0!important;
+ width:clamp(260px,24vw,324px)!important;max-width:clamp(260px,24vw,324px)!important;
+ height:100%!important;max-height:100%!important;overflow-y:auto!important;
+ background:#303030!important;color:#e3e3e3!important;border:0!important;border-right:1px solid #171717!important;
+ box-shadow:none!important;border-radius:0!important;overscroll-behavior:contain;scrollbar-width:thin;z-index:140!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-v8052-focus-panel[data-visible-v8052="false"] {display:none!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-v8052-focus-panel[data-visible-v8052="true"] {display:flex!important;flex-direction:column;gap:0}
+/* Do not expose legacy tool inspector when another User Mode focus tool is selected. */
+.architect-app.techuvo-blender-layout.user-mode-v80:not([data-user-tool-v8052="roof"]):not([data-user-tool-v8052="furnish"]) .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector {display:none!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v8052-focus-heading{display:flex;gap:8px;align-items:center;justify-content:space-between;min-height:44px;padding:8px 12px;background:#282828;border-bottom:1px solid #181818;font-size:13px;position:sticky;top:0;z-index:2}
+.architect-app.techuvo-blender-layout .techuvo-v8052-focus-heading button,
+.architect-app.techuvo-blender-layout .techuvo-v8052-all-tools{background:#414141!important;border:1px solid #555!important;color:#e9e9e9!important;min-height:32px;padding:5px 8px!important;font-size:11px!important;cursor:pointer;white-space:nowrap;border-radius:0!important}
+.architect-app.techuvo-blender-layout .techuvo-v8052-focus-heading button:hover,
+.architect-app.techuvo-blender-layout .techuvo-v8052-all-tools:hover{background:#527196!important}
+.architect-app.techuvo-blender-layout .techuvo-v8052-focus-intro{padding:12px;color:#cacaca;font-size:11px;line-height:1.5}
+.architect-app.techuvo-blender-layout .techuvo-v8052-view-controls{display:flex;gap:5px;padding:0 12px 12px}
+.architect-app.techuvo-blender-layout .techuvo-v8052-view-controls button{flex:1;min-height:32px;background:#3b3b3b;border:1px solid #595959;color:#dedede;font-size:11px;cursor:pointer;border-radius:0}
+.architect-app.techuvo-blender-layout .techuvo-v8052-view-controls button[aria-pressed="true"]{background:#466991;border-color:#7395b9;color:white}
+.architect-app.techuvo-blender-layout .techuvo-v8052-tip{margin:0 12px 12px;padding:10px;background:#252525;color:#adbdca;font-size:11px;line-height:1.5}
+.architect-app.techuvo-blender-layout .techuvo-v8052-widget-slot{flex:0 0 auto;min-height:0;overflow:visible}
+/* Dock original Site and Porch controls in the sidebar. Their internal logic, values and actions are unchanged. */
+.architect-app.techuvo-blender-layout .techuvo-v8052-widget-slot > .techuvo-v805-scene-panel{
+ position:relative!important;inset:auto!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;
+ display:block!important;width:100%!important;max-width:100%!important;max-height:none!important;
+ box-shadow:none!important;border:0!important;border-top:1px solid #202020!important;border-radius:0!important;
+ overflow:visible!important;box-sizing:border-box!important;
+}
+/* Hide duplicate collapsed Site/Porch badges when other User tools are active. */
+.architect-app.techuvo-blender-layout.user-mode-v80[data-user-tool-v8052]:not([data-user-tool-v8052=""]):not([data-user-tool-v8052="landscape"]) .techuvo-v805-site-float,
+.architect-app.techuvo-blender-layout.user-mode-v80[data-user-tool-v8052]:not([data-user-tool-v8052=""]):not([data-user-tool-v8052="porch"]) .techuvo-v805-platform-float{display:none!important}
+/* Existing roof/furniture inspector is the focused left dock, not a floating overlay. */
+.architect-app.techuvo-blender-layout.user-mode-v80:is([data-user-tool-v8052="roof"],[data-user-tool-v8052="furnish"]) .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector{display:flex!important;flex-direction:column}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-tool-inspector-top{height:auto!important;min-height:44px!important;gap:6px!important;display:flex!important;align-items:center!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-tool-inspector-top .techuvo-v8052-all-tools{margin-left:auto!important}
+/* Keep the viewport and controls usable on tablets; don't redesign the advanced shell. */
+@media(max-width:900px){
+ .architect-app.techuvo-blender-layout.user-mode-v80[data-user-tool-v8052]:not([data-user-tool-v8052=""]) .architect-view.techuvo-viewport-layout{inset:0 0 0 250px!important;left:250px!important;width:calc(100% - 250px)!important}
+ .architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-v8052-focus-panel,
+ .architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector{width:250px!important;max-width:250px!important}
+ .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-viewport-layout.mode-split{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) 8px minmax(0,1fr)!important}
+}
+@media(max-width:650px){
+ .architect-app.techuvo-blender-layout.user-mode-v80[data-user-tool-v8052]:not([data-user-tool-v8052=""]) .architect-view.techuvo-viewport-layout{
+  top:0!important;left:0!important;right:0!important;bottom:42%!important;inset:0 0 42% 0!important;width:100%!important;height:58%!important;
+ }
+ .architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-v8052-focus-panel,
+ .architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .techuvo-tool-inspector{
+  top:58%!important;bottom:0!important;left:0!important;right:0!important;width:100%!important;max-width:100%!important;height:42%!important;max-height:42%!important;
+  border-right:0!important;border-top:1px solid #151515!important;
+ }
+ .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-viewport-layout.mode-split{grid-template-rows:minmax(0,1fr) 6px minmax(0,1fr)!important}
+ .architect-app.techuvo-blender-layout .techuvo-v8052-focus-heading button,
+ .architect-app.techuvo-blender-layout .techuvo-v8052-all-tools{min-height:44px!important}
+}
+@media(prefers-reduced-motion:reduce){.architect-app.techuvo-blender-layout.user-mode-v80 .architect-view{transition:none!important}}

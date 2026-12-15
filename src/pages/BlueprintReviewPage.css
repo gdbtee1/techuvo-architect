@@ -1,0 +1,60 @@
+.ta-blueprint-review-page {
+  min-height: 100vh;
+  background: #f5f7f7;
+  color: #253c4a;
+}
+.ta-blueprint-review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px clamp(20px, 5vw, 80px);
+  border-bottom: 1px solid #dfe6e8;
+  background: white;
+}
+.ta-blueprint-review-back,
+.ta-blueprint-review-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 650;
+}
+.ta-blueprint-review-content {
+  width: min(100% - 36px, 740px);
+  margin: 55px auto 90px;
+}
+.ta-blueprint-review-intro {
+  margin-bottom: 30px;
+}
+.ta-blueprint-review-intro span {
+  color: #4c8aab;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .15em;
+}
+.ta-blueprint-review-intro h1 {
+  margin: 12px 0;
+  font-size: clamp(30px, 5vw, 49px);
+  letter-spacing: -.045em;
+}
+.ta-blueprint-review-intro p {
+  color: #718797;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.ta-blueprint-review-continue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 18px;
+  padding: 17px;
+  background: #253e4e;
+  color: white;
+  border: 0;
+  font-weight: 700;
+  cursor: pointer;
+}

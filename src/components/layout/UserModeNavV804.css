@@ -1,0 +1,20 @@
+/* V80.4: never silently clip the User/Guide workspaces on laptop-size windows. */
+.techuvo-blender-layout .header-experience.ta-blender-workspaces {
+  overflow-x: auto!important;
+  overflow-y: hidden!important;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+.techuvo-blender-layout .ta-blender-workspaces button {
+  flex: 0 0 auto!important;
+  padding-left: 8px!important;
+  padding-right: 8px!important;
+}
+.techuvo-blender-layout .ta-blender-workspaces button[title^="User:"] {
+  color: #8ce9f0!important;
+  font-weight: 700!important;
+}
+.techuvo-blender-layout .ta-blender-workspaces button[title^="User:"].active {
+  background: #135965!important;
+  color: #ffffff!important;
+}

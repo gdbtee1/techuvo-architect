@@ -1,0 +1,852 @@
+
+======================================================================
+src/components/viewport/Residential3D.tsx — LINES 1-285
+======================================================================
+   1 | import ArchitecturalRoof from "./architecture/ArchitecturalRoof";
+   2 | import SceneObjects3D from "./SceneObjects3D";
+   3 | import ArchitecturalEnvironment from "./environment/ArchitecturalEnvironment";
+   4 | /* TECHUVO CAMERA FRAMING V2 */
+   5 | import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
+   6 | import { useEffect, useMemo, useRef, useState } from "react";
+   7 | import * as THREE from "three";
+   8 | import { detectPlanarRooms } from "../../engine/geometry/planarRooms";
+   9 | import type { PlanarRoom } from "../../engine/geometry/planarRooms";
+  10 | import { Canvas, useThree, useFrame } from "@react-three/fiber";
+  11 | import {
+  12 |   OrbitControls,
+  13 | } from "@react-three/drei";
+  14 | 
+  15 | import { useArchitectStore } from "../../store/useArchitectStore";
+  16 | import type { Wall, Opening } from "../../types/architecture";
+  17 | 
+  18 | function ArchitecturalWall({
+  19 |   wall,
+  20 |   openings,
+  21 | }: {
+  22 |   wall: Wall;
+  23 |   openings: Opening[];
+  24 | }) {
+  25 |   const dx = wall.end.x - wall.start.x;
+  26 |   const dz = wall.end.y - wall.start.y;
+  27 |   const length = Math.hypot(dx, dz);
+  28 | 
+  29 |   if (length < 0.001) return null;
+  30 | 
+  31 |   const centerX = (wall.start.x + wall.end.x) / 2;
+  32 |   const centerZ = (wall.start.y + wall.end.y) / 2;
+  33 |   const rotation = -Math.atan2(dz, dx);
+  34 | 
+  35 |   const material = "#e4ded3";
+  36 |   const frameColor = "#e5e7e8";
+  37 | 
+  38 |   const validOpenings = openings
+  39 |     .filter((opening) => opening.wallId === wall.id)
+  40 |     .filter((opening) => {
+  41 |       const left = opening.offset - opening.width / 2;
+  42 |       const right = opening.offset + opening.width / 2;
+  43 | 
+  44 |       return (
+  45 |         left >= 0 &&
+  46 |         right <= length &&
+  47 |         opening.sillHeight >= 0 &&
+  48 |         opening.sillHeight + opening.height <= wall.height
+  49 |       );
+  50 |     })
+  51 |     .sort((a, b) => a.offset - b.offset);
+  52 | 
+  53 |   function wallBox(
+  54 |     key: string,
+  55 |     x: number,
+  56 |     bottom: number,
+  57 |     width: number,
+  58 |     height: number
+  59 |   ) {
+  60 |     if (width <= 0.001 || height <= 0.001) return null;
+  61 | 
+  62 |     return (
+  63 |       <mesh
+  64 |         key={key}
+  65 |         position={[x, bottom + height / 2, 0]}
+  66 |         castShadow
+  67 |         receiveShadow
+  68 |       >
+  69 |         <boxGeometry args={[width, height, wall.thickness]} />
+  70 |         <meshStandardMaterial
+  71 |           color={material}
+  72 |           roughness={0.85}
+  73 |         />
+  74 |       </mesh>
+  75 |     );
+  76 |   }
+  77 | 
+  78 |   const pieces: React.ReactNode[] = [];
+  79 |   let cursor = 0;
+  80 | 
+  81 |   validOpenings.forEach((opening) => {
+  82 |     const left = opening.offset - opening.width / 2;
+  83 |     const right = opening.offset + opening.width / 2;
+  84 | 
+  85 |     // Prevent overlapping geometry if old data is invalid.
+  86 |     if (left < cursor - 0.001) return;
+  87 | 
+  88 |     const beforeWidth = left - cursor;
+  89 | 
+  90 |     if (beforeWidth > 0.001) {
+  91 |       pieces.push(
+  92 |         wallBox(
+  93 |           `solid-${opening.id}`,
+  94 |           (cursor + left) / 2 - length / 2,
+  95 |           0,
+  96 |           beforeWidth,
+  97 |           wall.height
+  98 |         )
+  99 |       );
+ 100 |     }
+ 101 | 
+ 102 |     // Wall below a window.
+ 103 |     if (opening.sillHeight > 0) {
+ 104 |       pieces.push(
+ 105 |         wallBox(
+ 106 |           `sill-${opening.id}`,
+ 107 |           opening.offset - length / 2,
+ 108 |           0,
+ 109 |           opening.width,
+ 110 |           opening.sillHeight
+ 111 |         )
+ 112 |       );
+ 113 |     }
+ 114 | 
+ 115 |     // Wall above a door or window.
+ 116 |     const topStart = opening.sillHeight + opening.height;
+ 117 |     const topHeight = wall.height - topStart;
+ 118 | 
+ 119 |     if (topHeight > 0.001) {
+ 120 |       pieces.push(
+ 121 |         wallBox(
+ 122 |           `header-${opening.id}`,
+ 123 |           opening.offset - length / 2,
+ 124 |           topStart,
+ 125 |           opening.width,
+ 126 |           topHeight
+ 127 |         )
+ 128 |       );
+ 129 |     }
+ 130 | 
+ 131 |     const frameDepth = wall.thickness + 0.035;
+ 132 |     const frameWidth = 0.055;
+ 133 |     const baseY = opening.sillHeight;
+ 134 |     const localX = opening.offset - length / 2;
+ 135 | 
+ 136 |     // Basic opening surround.
+ 137 |     pieces.push(
+ 138 |       <group key={`frame-${opening.id}`}>
+ 139 |         {[-1, 1].map((side) => (
+ 140 |           <mesh
+ 141 |             key={side}
+ 142 |             position={[
+ 143 |               localX + side * (opening.width / 2),
+ 144 |               baseY + opening.height / 2,
+ 145 |               0,
+ 146 |             ]}
+ 147 |             castShadow
+ 148 |           >
+ 149 |             <boxGeometry
+ 150 |               args={[frameWidth, opening.height, frameDepth]}
+ 151 |             />
+ 152 |             <meshStandardMaterial color={frameColor} />
+ 153 |           </mesh>
+ 154 |         ))}
+ 155 | 
+ 156 |         <mesh
+ 157 |           position={[
+ 158 |             localX,
+ 159 |             baseY + opening.height,
+ 160 |             0,
+ 161 |           ]}
+ 162 |           castShadow
+ 163 |         >
+ 164 |           <boxGeometry
+ 165 |             args={[opening.width + frameWidth, frameWidth, frameDepth]}
+ 166 |           />
+ 167 |           <meshStandardMaterial color={frameColor} />
+ 168 |         </mesh>
+ 169 | 
+ 170 |         {opening.type === "window" && (
+ 171 |           <>
+ 172 |             <mesh
+ 173 |               position={[
+ 174 |                 localX,
+ 175 |                 baseY + opening.height / 2,
+ 176 |                 0,
+ 177 |               ]}
+ 178 |             >
+ 179 |               <boxGeometry
+ 180 |                 args={[
+ 181 |                   opening.width - frameWidth,
+ 182 |                   opening.height - frameWidth,
+ 183 |                   0.014,
+ 184 |                 ]}
+ 185 |               />
+ 186 |               <meshPhysicalMaterial
+ 187 |                 color="#b9dce7"
+ 188 |                 transparent
+ 189 |                 opacity={0.35}
+ 190 |                 metalness={0}
+ 191 |                 roughness={0.08}
+ 192 |                 depthWrite={false}
+ 193 |                 side={THREE.DoubleSide}
+ 194 |               />
+ 195 |             </mesh>
+ 196 | 
+ 197 |             <mesh position={[localX, baseY, 0]}>
+ 198 |               <boxGeometry
+ 199 |                 args={[
+ 200 |                   opening.width + frameWidth,
+ 201 |                   frameWidth,
+ 202 |                   frameDepth,
+ 203 |                 ]}
+ 204 |               />
+ 205 |               <meshStandardMaterial color={frameColor} />
+ 206 |             </mesh>
+ 207 |           </>
+ 208 |         )}
+ 209 |       </group>
+ 210 |     );
+ 211 | 
+ 212 |     cursor = right;
+ 213 |   });
+ 214 | 
+ 215 |   if (cursor < length) {
+ 216 |     pieces.push(
+ 217 |       wallBox(
+ 218 |         "final-solid",
+ 219 |         (cursor + length) / 2 - length / 2,
+ 220 |         0,
+ 221 |         length - cursor,
+ 222 |         wall.height
+ 223 |       )
+ 224 |     );
+ 225 |   }
+ 226 | 
+ 227 |   return (
+ 228 |     <group
+ 229 |       position={[centerX, 0, centerZ]}
+ 230 |       rotation={[0, rotation, 0]}
+ 231 |     >
+ 232 |       {pieces}
+ 233 |     </group>
+ 234 |   );
+ 235 | }
+ 236 | 
+ 237 | function ArchitecturalFloor({
+ 238 |   room,
+ 239 | }: {
+ 240 |   room: PlanarRoom;
+ 241 | }) {
+ 242 |   const geometry = useMemo(() => {
+ 243 |     const shape = new THREE.Shape();
+ 244 | 
+ 245 |     room.points.forEach((point, index) => {
+ 246 |       if (index === 0) {
+ 247 |         shape.moveTo(point.x, point.y);
+ 248 |       } else {
+ 249 |         shape.lineTo(point.x, point.y);
+ 250 |       }
+ 251 |     });
+ 252 | 
+ 253 |     shape.closePath();
+ 254 | 
+ 255 |     const result = new THREE.ShapeGeometry(shape);
+ 256 | 
+ 257 |     // ShapeGeometry uses the XY plane.
+ 258 |     // Rotate geometry into our XZ ground plane.
+ 259 |     result.rotateX(Math.PI / 2);
+ 260 | 
+ 261 |     return result;
+ 262 |   }, [room]);
+ 263 | 
+ 264 |   return (
+ 265 |     <mesh
+ 266 |       geometry={geometry}
+ 267 |       position={[0, 0.025, 0]}
+ 268 |       receiveShadow
+ 269 |     >
+ 270 |       <meshStandardMaterial
+ 271 |         color="#d4b99a"
+ 272 |         roughness={0.9}
+ 273 |         side={THREE.DoubleSide}
+ 274 |       />
+ 275 |     </mesh>
+ 276 |   );
+ 277 | }
+ 278 | 
+ 279 | 
+ 280 | type CameraView = "overview" | "top" | "interior" | "exterior";
+ 281 | 
+ 282 | 
+ 283 | function WalkthroughController({
+ 284 |   walls,
+ 285 |   openings,
+
+======================================================================
+src/components/viewport/Residential3D.tsx — LINES 610-720
+======================================================================
+ 610 |       maxDistance={200}
+ 611 |       minPolarAngle={0.05}
+ 612 |       maxPolarAngle={Math.PI - 0.05}
+ 613 |     />
+ 614 |   );
+ 615 | }
+ 616 | 
+ 617 | function ResidentialScene({
+ 618 |   view,
+ 619 |   resetVersion,
+ 620 |   explore,
+ 621 | }: {
+ 622 |   view: CameraView;
+ 623 |   resetVersion: number;
+ 624 |   explore: boolean;
+ 625 | }) {
+ 626 |   const walls = useArchitectStore(
+ 627 |     (state) => state.plan.walls
+ 628 |   );
+ 629 | 
+ 630 |   const openings = useArchitectStore(
+ 631 |     (state) => state.plan.openings
+ 632 |   );
+ 633 | 
+ 634 |   const plan = useArchitectStore((state) => state.plan);
+ 635 | 
+ 636 | 
+ 637 | 
+ 638 |   const rooms = useMemo(
+ 639 |     () => detectPlanarRooms(walls),
+ 640 |     [walls]
+ 641 |   );
+ 642 | 
+ 643 |   const bounds = walls.flatMap((wall) => [
+ 644 |     wall.start,
+ 645 |     wall.end,
+ 646 |   ]);
+ 647 | 
+ 648 |   const centerX = bounds.length
+ 649 |     ? (Math.min(...bounds.map((p) => p.x)) +
+ 650 |         Math.max(...bounds.map((p) => p.x))) / 2
+ 651 |     : 0;
+ 652 | 
+ 653 |   const centerZ = bounds.length
+ 654 |     ? (Math.min(...bounds.map((p) => p.y)) +
+ 655 |         Math.max(...bounds.map((p) => p.y))) / 2
+ 656 |     : 0;
+ 657 | 
+ 658 |   return (
+ 659 |     <>
+ 660 |       <ArchitecturalEnvironment plan={plan} />
+ 661 | 
+ 662 | 
+ 663 |       <ArchitecturalRoof plan={plan} visible={explore || view === "exterior"} />
+ 664 |       <SceneObjects3D />
+ 665 |       
+ 666 | 
+ 667 |       
+ 668 | 
+ 669 |       
+ 670 | 
+ 671 |       {explore ? (
+ 672 |         <WalkthroughController
+ 673 |           walls={walls}
+ 674 |           openings={openings}
+ 675 |         />
+ 676 |       ) : (
+ 677 |       <CameraController
+ 678 |         view={view}
+ 679 |         resetVersion={resetVersion}
+ 680 |         centerX={centerX}
+ 681 |         centerZ={centerZ}
+ 682 |         radius={Math.max(
+ 683 |           4,
+ 684 |           bounds.length
+ 685 |             ? Math.max(
+ 686 |                 Math.max(...bounds.map((p) => p.x)) -
+ 687 |                   Math.min(...bounds.map((p) => p.x)),
+ 688 |                 Math.max(...bounds.map((p) => p.y)) -
+ 689 |                   Math.min(...bounds.map((p) => p.y))
+ 690 |               )
+ 691 |             : 4
+ 692 |         )}
+ 693 |       />
+ 694 |       )}
+ 695 | 
+ 696 | 
+ 697 | 
+ 698 |       {rooms.map((room) => (
+ 699 |         <ArchitecturalFloor
+ 700 |           key={room.id}
+ 701 |           room={room}
+ 702 |         />
+ 703 |       ))}
+ 704 | 
+ 705 |       {walls.map((wall) => (
+ 706 |         <ArchitecturalWall
+ 707 |           key={wall.id}
+ 708 |           wall={wall}
+ 709 |           openings={openings}
+ 710 |         />
+ 711 |       ))}
+ 712 |     </>
+ 713 |   );
+ 714 | }
+ 715 | 
+ 716 | export default function Residential3D({
+ 717 |   explore = false,
+ 718 | }: {
+ 719 |   explore?: boolean;
+ 720 | }) {
+
+======================================================================
+src/components/viewport/environment/ArchitecturalEnvironment.tsx — LINES 1-160
+======================================================================
+   1 | import { useMemo } from "react";
+   2 | import * as THREE from "three";
+   3 | import { Sky } from "@react-three/drei";
+   4 | import type { FloorPlan } from "../../../types/architecture";
+   5 | 
+   6 | interface ArchitecturalEnvironmentProps {
+   7 |   plan: FloorPlan;
+   8 | }
+   9 | 
+  10 | export default function ArchitecturalEnvironment({
+  11 |   plan,
+  12 | }: ArchitecturalEnvironmentProps) {
+  13 |   const bounds = useMemo(() => {
+  14 |     const points = plan.walls.flatMap((wall) => [
+  15 |       wall.start,
+  16 |       wall.end,
+  17 |     ]);
+  18 | 
+  19 |     if (!points.length) {
+  20 |       return { x: 0, z: 0, width: 40, depth: 40 };
+  21 |     }
+  22 | 
+  23 |     const xs = points.map((p) => p.x);
+  24 |     const zs = points.map((p) => p.y);
+  25 | 
+  26 |     const minX = Math.min(...xs);
+  27 |     const maxX = Math.max(...xs);
+  28 |     const minZ = Math.min(...zs);
+  29 |     const maxZ = Math.max(...zs);
+  30 | 
+  31 |     return {
+  32 |       x: (minX + maxX) / 2,
+  33 |       z: (minZ + maxZ) / 2,
+  34 |       width: Math.max(40, maxX - minX + 24),
+  35 |       depth: Math.max(40, maxZ - minZ + 24),
+  36 |     };
+  37 |   }, [plan.walls]);
+  38 | 
+  39 |   const grassTexture = useMemo(() => {
+  40 |     const size = 128;
+  41 |     const data = new Uint8Array(size * size * 4);
+  42 | 
+  43 |     let seed = 142857;
+  44 |     const random = () => {
+  45 |       seed = (seed * 1664525 + 1013904223) >>> 0;
+  46 |       return seed / 4294967296;
+  47 |     };
+  48 | 
+  49 |     for (let i = 0; i < size * size; i++) {
+  50 |       const variation = random() * 40 - 20;
+  51 | 
+  52 |       data[i * 4] = Math.max(0, 77 + variation);
+  53 |       data[i * 4 + 1] = Math.max(0, 104 + variation);
+  54 |       data[i * 4 + 2] = Math.max(0, 59 + variation * 0.6);
+  55 |       data[i * 4 + 3] = 255;
+  56 |     }
+  57 | 
+  58 |     const texture = new THREE.DataTexture(
+  59 |       data,
+  60 |       size,
+  61 |       size,
+  62 |       THREE.RGBAFormat
+  63 |     );
+  64 | 
+  65 |     texture.wrapS = THREE.RepeatWrapping;
+  66 |     texture.wrapT = THREE.RepeatWrapping;
+  67 |     texture.repeat.set(12, 12);
+  68 |     texture.colorSpace = THREE.SRGBColorSpace;
+  69 |     texture.magFilter = THREE.LinearFilter;
+  70 |     texture.minFilter = THREE.LinearMipmapLinearFilter;
+  71 |     texture.generateMipmaps = true;
+  72 |     texture.needsUpdate = true;
+  73 | 
+  74 |     return texture;
+  75 |   }, []);
+  76 | 
+  77 |   return (
+  78 |     <>
+  79 |       <Sky
+  80 |         distance={450000}
+  81 |         sunPosition={[80, 110, -50]}
+  82 |         inclination={0.55}
+  83 |         azimuth={0.25}
+  84 |         turbidity={3}
+  85 |         rayleigh={2}
+  86 |         mieCoefficient={0.005}
+  87 |         mieDirectionalG={0.8}
+  88 |       />
+  89 | 
+  90 |       <hemisphereLight
+  91 |         args={["#EAF3FF", "#758368", 1.3]}
+  92 |       />
+  93 | 
+  94 |       <directionalLight
+  95 |         position={[35, 55, -25]}
+  96 |         intensity={3}
+  97 |         color="#FFF1D9"
+  98 |         castShadow
+  99 |         shadow-mapSize-width={2048}
+ 100 |         shadow-mapSize-height={2048}
+ 101 |         shadow-camera-left={-45}
+ 102 |         shadow-camera-right={45}
+ 103 |         shadow-camera-top={45}
+ 104 |         shadow-camera-bottom={-45}
+ 105 |         shadow-camera-near={0.5}
+ 106 |         shadow-camera-far={180}
+ 107 |         shadow-bias={-0.0002}
+ 108 |         shadow-normalBias={0.025}
+ 109 |       />
+ 110 | 
+ 111 |       <mesh
+ 112 |         position={[bounds.x, -0.08, bounds.z]}
+ 113 |         rotation={[-Math.PI / 2, 0, 0]}
+ 114 |         receiveShadow
+ 115 |       >
+ 116 |         <planeGeometry
+ 117 |           args={[bounds.width, bounds.depth]}
+ 118 |         />
+ 119 |         <meshStandardMaterial
+ 120 |           map={grassTexture}
+ 121 |           roughness={0.96}
+ 122 |           metalness={0}
+ 123 |         />
+ 124 |       </mesh>
+ 125 |     </>
+ 126 |   );
+ 127 | }
+
+======================================================================
+src/components/viewport/SceneObjects3D.tsx — LINES 1-160
+======================================================================
+   1 | import { useMemo } from "react";
+   2 | import { SCENE_ASSETS } from "../../data/sceneAssets";
+   3 | import { useArchitectStore } from "../../store/useArchitectStore";
+   4 | import type { SceneAssetId } from "../../types/sceneObjects";
+   5 | 
+   6 | type Part = {
+   7 |   position: [number, number, number];
+   8 |   size: [number, number, number];
+   9 |   color: string;
+  10 | };
+  11 | 
+  12 | function getParts(assetId: SceneAssetId): Part[] {
+  13 |   const asset = SCENE_ASSETS[assetId];
+  14 |   const { width: w, depth: d, height: h } = asset.dimensions;
+  15 |   const color = asset.previewColor;
+  16 | 
+  17 |   switch (assetId) {
+  18 |     case "modern-sofa":
+  19 |       return [
+  20 |         { position: [0, 0.24, 0], size: [w, 0.38, d], color },
+  21 |         { position: [0, 0.62, d / 2 - 0.12], size: [w, 0.46, 0.24], color },
+  22 |         { position: [-w / 2 + 0.12, 0.48, 0], size: [0.24, 0.48, d], color },
+  23 |         { position: [w / 2 - 0.12, 0.48, 0], size: [0.24, 0.48, d], color },
+  24 |       ];
+  25 | 
+  26 |     case "queen-bed":
+  27 |       return [
+  28 |         { position: [0, 0.20, 0], size: [w, 0.40, d], color: "#A88D76" },
+  29 |         { position: [0, 0.46, 0], size: [w - 0.08, 0.18, d - 0.12], color },
+  30 |         { position: [0, 0.62, d / 2 - 0.10], size: [w, 0.55, 0.20], color: "#8B796B" },
+  31 |         { position: [-0.40, 0.59, d / 2 - 0.42], size: [0.62, 0.12, 0.38], color: "#F2EEE8" },
+  32 |         { position: [0.40, 0.59, d / 2 - 0.42], size: [0.62, 0.12, 0.38], color: "#F2EEE8" },
+  33 |       ];
+  34 | 
+  35 |     case "dining-table":
+  36 |       return [
+  37 |         { position: [0, h - 0.05, 0], size: [w, 0.10, d], color },
+  38 |         ...[-1, 1].flatMap((x): Part[] =>
+  39 |           [-1, 1].map((z): Part => ({
+  40 |             position: [x * (w / 2 - 0.16), (h - 0.10) / 2, z * (d / 2 - 0.14)],
+  41 |             size: [0.10, h - 0.10, 0.10],
+  42 |             color: "#554437",
+  43 |           }))
+  44 |         ),
+  45 |       ];
+  46 | 
+  47 |     case "kitchen-island":
+  48 |       return [
+  49 |         { position: [0, h / 2 - 0.04, 0], size: [w - 0.10, h - 0.08, d - 0.10], color },
+  50 |         { position: [0, h - 0.02, 0], size: [w, 0.04, d], color: "#EAE7E1" },
+  51 |       ];
+  52 | 
+  53 |     case "bathroom-vanity":
+  54 |       return [
+  55 |         { position: [0, h / 2 - 0.05, 0], size: [w, h - 0.10, d], color },
+  56 |         { position: [0, h - 0.025, 0], size: [w + 0.05, 0.05, d + 0.04], color: "#F0EEE9" },
+  57 |       ];
+  58 | 
+  59 |     case "modern-suv":
+  60 |       return [
+  61 |         { position: [0, 0.65, 0], size: [w, 0.70, d], color },
+  62 |         { position: [0, 1.23, 0.15], size: [w - 0.20, 0.55, d * 0.56], color: "#4C5964" },
+  63 |         ...[-1, 1].flatMap((x): Part[] =>
+  64 |           [-1, 1].map((z): Part => ({
+  65 |             position: [x * (w / 2 - 0.12), 0.35, z * (d / 2 - 0.75)],
+  66 |             size: [0.22, 0.70, 0.70],
+  67 |             color: "#24272A",
+  68 |           }))
+  69 |         ),
+  70 |       ];
+  71 | 
+  72 |     case "landscape-tree":
+  73 |       return [
+  74 |         { position: [0, 1.25, 0], size: [0.28, 2.5, 0.28], color: "#79583C" },
+  75 |         { position: [0, 3.6, 0], size: [2.4, 2.8, 2.4], color },
+  76 |       ];
+  77 |   }
+  78 | }
+  79 | 
+  80 | export default function SceneObjects3D() {
+  81 |   const objects = useArchitectStore(
+  82 |     (state) => state.plan.sceneObjects ?? []
+  83 |   );
+  84 | 
+  85 |   const selectedId = useArchitectStore(
+  86 |     (state) => state.selectedObjectId
+  87 |   );
+  88 | 
+  89 |   const selectObject = useArchitectStore(
+  90 |     (state) => state.selectSceneObject
+  91 |   );
+  92 | 
+  93 |   const rendered = useMemo(
+  94 |     () =>
+  95 |       objects
+  96 |         .filter((object) => Boolean(SCENE_ASSETS[object.assetId]))
+  97 |         .map((object) => ({
+  98 |           object,
+  99 |           parts: getParts(object.assetId),
+ 100 |         })),
+ 101 |     [objects]
+ 102 |   );
+ 103 | 
+ 104 |   return (
+ 105 |     <group>
+ 106 |       {rendered.map(({ object, parts }) => (
+ 107 |         <group
+ 108 |           key={object.id}
+ 109 |           position={[object.position.x, 0, object.position.y]}
+ 110 |           rotation={[0, -object.rotation, 0]}
+ 111 |           scale={[object.scale.x, object.scale.z, object.scale.y]}
+ 112 |           onClick={(event) => {
+ 113 |             event.stopPropagation();
+ 114 |             selectObject(object.id);
+ 115 |           }}
+ 116 |         >
+ 117 |           {parts.map((part, index) => (
+ 118 |             <mesh
+ 119 |               key={index}
+ 120 |               position={part.position}
+ 121 |               castShadow
+ 122 |               receiveShadow
+ 123 |             >
+ 124 |               <boxGeometry args={part.size} />
+ 125 |               <meshStandardMaterial
+ 126 |                 color={
+ 127 |                   selectedId === object.id
+ 128 |                     ? "#D8A55D"
+ 129 |                     : part.color
+ 130 |                 }
+ 131 |                 roughness={0.65}
+ 132 |               />
+ 133 |             </mesh>
+ 134 |           ))}
+ 135 |         </group>
+ 136 |       ))}
+ 137 |     </group>
+ 138 |   );
+ 139 | }
+
+======================================================================
+src/components/viewport/architecture/ArchitecturalRoof.tsx — LINES 1-145
+======================================================================
+   1 | import { useMemo } from "react";
+   2 | import * as THREE from "three";
+   3 | import type { FloorPlan } from "../../../types/architecture";
+   4 | 
+   5 | interface Props {
+   6 |   plan: FloorPlan;
+   7 |   visible?: boolean;
+   8 | }
+   9 | 
+  10 | function createShingleTexture() {
+  11 |   const size = 512;
+  12 |   const canvas = document.createElement("canvas");
+  13 |   canvas.width = size;
+  14 |   canvas.height = size;
+  15 | 
+  16 |   const ctx = canvas.getContext("2d");
+  17 | 
+  18 |   if (!ctx) return null;
+  19 | 
+  20 |   ctx.fillStyle = "#353a3b";
+  21 |   ctx.fillRect(0, 0, size, size);
+  22 | 
+  23 |   let seed = 38471;
+  24 | 
+  25 |   function random() {
+  26 |     seed = (seed * 1664525 + 1013904223) >>> 0;
+  27 |     return seed / 4294967296;
+  28 |   }
+  29 | 
+  30 |   const shingleW = 64;
+  31 |   const shingleH = 32;
+  32 | 
+  33 |   for (let row = 0; row < size / shingleH; row++) {
+  34 |     const offset = (row % 2) * (shingleW / 2);
+  35 | 
+  36 |     for (
+  37 |       let x = -shingleW;
+  38 |       x < size + shingleW;
+  39 |       x += shingleW
+  40 |     ) {
+  41 |       const variation = Math.floor(random() * 26);
+  42 |       const shade = 45 + variation;
+  43 | 
+  44 |       ctx.fillStyle = `rgb(${shade}, ${shade + 3}, ${shade + 4})`;
+  45 | 
+  46 |       ctx.fillRect(
+  47 |         x + offset,
+  48 |         row * shingleH,
+  49 |         shingleW - 2,
+  50 |         shingleH - 2
+  51 |       );
+  52 | 
+  53 |       ctx.strokeStyle = "rgba(12,15,16,0.35)";
+  54 |       ctx.lineWidth = 1;
+  55 | 
+  56 |       ctx.strokeRect(
+  57 |         x + offset,
+  58 |         row * shingleH,
+  59 |         shingleW,
+  60 |         shingleH
+  61 |       );
+  62 | 
+  63 |       for (let i = 0; i < 20; i++) {
+  64 |         const px = x + offset + random() * shingleW;
+  65 |         const py = row * shingleH + random() * shingleH;
+  66 | 
+  67 |         ctx.fillStyle =
+  68 |           random() > 0.5
+  69 |             ? "rgba(255,255,255,0.09)"
+  70 |             : "rgba(0,0,0,0.12)";
+  71 | 
+  72 |         ctx.fillRect(px, py, 2, 2);
+  73 |       }
+  74 |     }
+  75 |   }
+  76 | 
+  77 |   const texture = new THREE.CanvasTexture(canvas);
+  78 |   texture.colorSpace = THREE.SRGBColorSpace;
+  79 |   texture.wrapS = THREE.RepeatWrapping;
+  80 |   texture.wrapT = THREE.RepeatWrapping;
+  81 |   texture.repeat.set(3, 3);
+  82 |   texture.anisotropy = 8;
+  83 | 
+  84 |   return texture;
+  85 | }
+  86 | 
+  87 | 
+  88 | function GableEnd({
+  89 |   width,
+  90 |   rise,
+  91 |   eaveY,
+  92 |   position,
+  93 |   rotationY = 0,
+  94 | }: {
+  95 |   width: number;
+  96 |   rise: number;
+  97 |   eaveY: number;
+  98 |   position: [number, number, number];
+  99 |   rotationY?: number;
+ 100 | }) {
+ 101 |   const geometry = useMemo(() => {
+ 102 |     const shape = new THREE.Shape();
+ 103 | 
+ 104 |     shape.moveTo(-width / 2, 0);
+ 105 |     shape.lineTo(width / 2, 0);
+ 106 |     shape.lineTo(0, rise);
+ 107 |     shape.closePath();
+ 108 | 
+ 109 |     const geometry = new THREE.ShapeGeometry(shape);
+ 110 |     geometry.computeVertexNormals();
+ 111 | 
+ 112 |     return geometry;
+ 113 |   }, [width, rise]);
+ 114 | 
+ 115 |   return (
+ 116 |     <mesh
+ 117 |       geometry={geometry}
+ 118 |       position={[
+ 119 |         position[0],
+ 120 |         eaveY,
+ 121 |         position[2],
+ 122 |       ]}
+ 123 |       rotation={[0, rotationY, 0]}
+ 124 |       castShadow
+ 125 |       receiveShadow
+ 126 |     >
+ 127 |       <meshStandardMaterial
+ 128 |         color="#D4D0C7"
+ 129 |         roughness={0.94}
+ 130 |         side={THREE.DoubleSide}
+ 131 |       />
+ 132 |     </mesh>
+ 133 |   );
+ 134 | }
+ 135 | 
+ 136 | 
+ 137 | function RoofTrim({
+ 138 |   start,
+ 139 |   end,
+ 140 |   thickness = 0.12,
+ 141 |   color = "#E5E2DA",
+ 142 | }: {
+ 143 |   start: [number, number, number];
+ 144 |   end: [number, number, number];
+ 145 |   thickness?: number;
+
+======================================================================
+src/components/viewport/architecture/ArchitecturalRoof.tsx — LINES 235-255
+======================================================================
+ 235 |     eaveY,
+ 236 |     rise,
+ 237 |     slopeLength,
+ 238 |     slopeAngle,
+ 239 |     alongZ,
+ 240 |   } = roof;
+ 241 | 
+ 242 |   const roofMaterialProps = {
+ 243 |     map: texture,
+ 244 |     color: "#FFFFFF",
+ 245 |     roughness: 0.92,
+ 246 |     metalness: 0,
+ 247 |     side: THREE.DoubleSide,
+ 248 |   };
+ 249 | 
+ 250 |   return (
+ 251 |     <group position={[centerX, 0, centerZ]}>
+ 252 |       {alongZ ? (
+ 253 |         <>
+ 254 |           {[-depth / 2, depth / 2].map((z) => (
+ 255 |             <group key={z}>

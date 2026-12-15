@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Carpet015",
+  "name": "Carpet 015",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Carpet015/color.jpg",
+  "normal": "material-library/online/ambientcg_Carpet015/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Carpet015/roughness.jpg",
+  "installedAt": "2026-11-04T20:18:32.042493"
+}

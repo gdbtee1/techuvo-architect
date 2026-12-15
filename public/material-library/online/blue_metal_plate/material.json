@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:blue_metal_plate",
+  "name": "Blue Metal Plate",
+  "provider": "Poly Haven",
+  "color": "material-library/online/blue_metal_plate/color.jpg",
+  "normal": "material-library/online/blue_metal_plate/normal.jpg",
+  "roughness": "material-library/online/blue_metal_plate/roughness.jpg",
+  "installedAt": "2026-11-26T18:46:41.514989"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:brown_mud",
+  "name": "Brown Mud",
+  "provider": "Poly Haven",
+  "color": "material-library/online/brown_mud/color.jpg",
+  "normal": "material-library/online/brown_mud/normal.jpg",
+  "roughness": "material-library/online/brown_mud/roughness.jpg",
+  "installedAt": "2026-11-01T23:36:50.252831"
+}

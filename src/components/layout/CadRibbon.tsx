@@ -1,123 +1,158 @@
+import { useState } from "react";
+import BuildingLevelsPanel from "./BuildingLevelsPanel";
+import "../../styles/building-levels.css";
 import {
-  FolderOpen,
-  SlidersHorizontal,
+  MousePointer2,
   PencilRuler,
-  Scale,
-  Move,
-  RotateCw,
-  Image as ImageIcon,
-  Monitor,
-  RefreshCw,
-  Box,
-  SunMedium,
-  LampDesk,
-  Camera,
-  ScanLine,
-  Shield,
-  AreaChart,
-  Mountain,
-  Video,
+  Footprints,
+  DoorOpen,
+  PanelsTopLeft,
+  Hand,
+  Ruler,
+  Sofa,
+  Palette,
+  Trees,
+  ChevronDown,
+  Layers3,
+  type LucideIcon,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 
-type RibbonItem = {
+import { useArchitectStore } from "../../store/useArchitectStore";
+import type { EditorTool } from "../../types/architecture";
+
+type Category = "build" | "interior" | "materials" | "site";
+
+type ToolItem = {
   label: string;
   icon: LucideIcon;
+  tool?: EditorTool;
 };
 
-type RibbonGroup = {
-  title: string;
-  items: RibbonItem[];
-};
-
-const topTabs = [
-  "FILE",
-  "PROJECT",
-  "CONSTRUCTION",
-  "3D",
-  "TERRAIN",
-  "2D VIEWS",
-  "EDIT",
-];
-
-const groups: RibbonGroup[] = [
+const categories: {
+  id: Category;
+  label: string;
+  icon: LucideIcon;
+  description: string;
+  items: ToolItem[];
+}[] = [
   {
-    title: "Project",
+    id: "build",
+    label: "Build",
+    icon: PencilRuler,
+    description: "Shape your space",
     items: [
-      { label: "Acquire", icon: FolderOpen },
-      { label: "Options", icon: SlidersHorizontal },
-      { label: "Edit", icon: PencilRuler },
-      { label: "Scale", icon: Scale },
+      { label: "Select", icon: MousePointer2, tool: "select" },
+      { label: "Walls", icon: PencilRuler, tool: "wall" },
+      // TECHUVO_STAIRCASE_TOOLBAR_V1
+      { label: "Staircase", icon: Footprints, tool: "staircase" },
+      { label: "Doors", icon: DoorOpen, tool: "door" },
+      { label: "Windows", icon: PanelsTopLeft, tool: "window" },
+      { label: "Pan", icon: Hand, tool: "pan" },
+      { label: "Measure", icon: Ruler, tool: "measure" },
     ],
   },
   {
-    title: "Modify",
+    id: "interior",
+    label: "Interior",
+    icon: Sofa,
+    description: "Furnish and personalize",
     items: [
-      { label: "Move", icon: Move },
-      { label: "Rotate", icon: RotateCw },
-      { label: "Background", icon: ImageIcon },
-      { label: "Display", icon: Monitor },
+      { label: "Furniture", icon: Sofa },
+      { label: "Room styling", icon: Layers3 },
     ],
   },
   {
-    title: "Scene",
+    id: "materials",
+    label: "Materials",
+    icon: Palette,
+    description: "Colors and finishes",
     items: [
-      { label: "Update", icon: RefreshCw },
-      { label: "Object", icon: Box },
-      { label: "Light", icon: SunMedium },
-      { label: "Lamp", icon: LampDesk },
+      { label: "Wall finishes", icon: Palette },
+      { label: "Flooring", icon: Layers3 },
     ],
   },
   {
-    title: "Views",
+    id: "site",
+    label: "Site",
+    icon: Trees,
+    description: "Design the surroundings",
     items: [
-      { label: "Camera", icon: Camera },
-      { label: "Section", icon: ScanLine },
-      { label: "Collision", icon: Shield },
-      { label: "Area", icon: AreaChart },
-    ],
-  },
-  {
-    title: "Output",
-    items: [
-      { label: "Terrain", icon: Mountain },
-      { label: "Video", icon: Video },
+      { label: "Landscape", icon: Trees },
     ],
   },
 ];
 
 export default function CadRibbon() {
+  const [category, setCategory] = useState<Category>("build");
+  const activeTool = useArchitectStore((state) => state.activeTool);
+  const setTool = useArchitectStore((state) => state.setTool);
+
+  const selected = categories.find((item) => item.id === category)!;
+
   return (
-    <div className="cad-ribbon-shell">
-      <div className="cad-ribbon-tabs">
-        {topTabs.map((tab, index) => (
+    <div className="creative-tool-library">\n      <BuildingLevelsPanel />
+      <div className="creative-library-header">
+        <div>
+          <span className="creative-library-eyebrow">DESIGN STUDIO</span>
+          <strong>Make something yours.</strong>
+        </div>
+        <span className="creative-library-caption">
+          Tools & elements
+        </span>
+      </div>
+
+      <div className="creative-category-row">
+        {categories.map(({ id, label, icon: Icon }) => (
           <button
-            key={tab}
-            className={
-              "cad-ribbon-tab " + (index === 1 ? "cad-ribbon-tab-active" : "")
-            }
+            key={id}
             type="button"
+            className={
+              "creative-category " +
+              (category === id ? "is-selected" : "")
+            }
+            aria-pressed={category === id}
+            onClick={() => setCategory(id)}
           >
-            {tab}
+            <span className={"creative-category-icon creative-" + id}>
+              <Icon size={19} strokeWidth={1.8} />
+            </span>
+            <span>{label}</span>
+            <ChevronDown
+              size={13}
+              className={category === id ? "creative-chevron-active" : ""}
+            />
           </button>
         ))}
       </div>
 
-      <div className="cad-ribbon-body">
-        {groups.map((group) => (
-          <div className="cad-ribbon-group" key={group.title}>
-            <div className="cad-ribbon-tools">
-              {group.items.map(({ label, icon: Icon }) => (
-                <button key={label} className="cad-ribbon-tool" type="button">
-                  <Icon size={17} strokeWidth={1.8} />
-                  <span>{label}</span>
-                </button>
-              ))}
-            </div>
+      <div className="creative-tool-panel">
+        <div className="creative-panel-heading">
+          <strong>{selected.label}</strong>
+          <span>{selected.description}</span>
+        </div>
 
-            <div className="cad-ribbon-group-title">{group.title}</div>
-          </div>
-        ))}
+        <div className="creative-tool-grid">
+          {selected.items.map(({ label, icon: Icon, tool }) => (
+            <button
+              key={label}
+              type="button"
+              disabled={!tool}
+              title={tool ? label : label + " — Coming soon"}
+              aria-pressed={tool ? activeTool === tool : undefined}
+              className={
+                "creative-tool-item " +
+                (tool && activeTool === tool ? "is-active" : "")
+              }
+              onClick={() => {
+                if (tool) setTool(tool);
+              }}
+            >
+              <Icon size={19} strokeWidth={1.8} />
+              <span>{label}</span>
+              {!tool && <small>Soon</small>}
+            </button>
+          ))}
+        </div>
       </div>
     </div>
   );

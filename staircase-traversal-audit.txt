@@ -1,0 +1,750 @@
+
+======================================================================
+src/components/viewport/EditableStaircases3D.tsx
+======================================================================
+   1 | 
+   2 | import { useMemo } from "react";
+   3 | import { CuboidCollider, RigidBody } from "@react-three/rapier";
+   4 | import * as THREE from "three";
+   5 | import type {
+   6 |   ArchitecturalStaircase,
+   7 |   FloorPlan,
+   8 | } from "../../types/architecture";
+   9 | 
+  10 | // TECHUVO_EDITABLE_STAIRS_3D_V1
+  11 | 
+  12 | type Segment = {
+  13 |   x: number;
+  14 |   y: number;
+  15 |   z: number;
+  16 |   w: number;
+  17 |   h: number;
+  18 |   d: number;
+  19 | };
+  20 | 
+  21 | type Flight = {
+  22 |   x: number;
+  23 |   z: number;
+  24 |   angle: number;
+  25 |   length: number;
+  26 |   width: number;
+  27 |   startRise: number;
+  28 |   endRise: number;
+  29 |   steps: number;
+  30 | };
+  31 | 
+  32 | const FINISHES: Record<
+  33 |   string,
+  34 |   { color: string; roughness: number; metalness: number }
+  35 | > = {
+  36 |   oak: {
+  37 |     color: "#b48a56",
+  38 |     roughness: 0.55,
+  39 |     metalness: 0,
+  40 |   },
+  41 |   walnut: {
+  42 |     color: "#593927",
+  43 |     roughness: 0.45,
+  44 |     metalness: 0,
+  45 |   },
+  46 |   concrete: {
+  47 |     color: "#aaa9a5",
+  48 |     roughness: 0.88,
+  49 |     metalness: 0,
+  50 |   },
+  51 |   marble: {
+  52 |     color: "#e5e0d7",
+  53 |     roughness: 0.22,
+  54 |     metalness: 0,
+  55 |   },
+  56 |   steel: {
+  57 |     color: "#777d82",
+  58 |     roughness: 0.35,
+  59 |     metalness: 0.85,
+  60 |   },
+  61 | };
+  62 | 
+  63 | function StairMaterial({ finish }: { finish: string }) {
+  64 |   const preset = FINISHES[finish] ?? FINISHES.oak;
+  65 | 
+  66 |   return (
+  67 |     <meshStandardMaterial
+  68 |       color={preset.color}
+  69 |       roughness={preset.roughness}
+  70 |       metalness={preset.metalness}
+  71 |     />
+  72 |   );
+  73 | }
+  74 | 
+  75 | function StairBlock({
+  76 |   segment,
+  77 |   finish,
+  78 | }: {
+  79 |   segment: Segment;
+  80 |   finish: string;
+  81 | }) {
+  82 |   return (
+  83 |     <RigidBody type="fixed" colliders={false}>
+  84 |       <mesh
+  85 |         position={[segment.x, segment.y, segment.z]}
+  86 |         castShadow
+  87 |         receiveShadow
+  88 |       >
+  89 |         <boxGeometry
+  90 |           args={[segment.w, segment.h, segment.d]}
+  91 |         />
+  92 |         <StairMaterial finish={finish} />
+  93 |       </mesh>
+  94 | 
+  95 |       <CuboidCollider
+  96 |         args={[
+  97 |           segment.w / 2,
+  98 |           segment.h / 2,
+  99 |           segment.d / 2,
+ 100 |         ]}
+ 101 |         position={[
+ 102 |           segment.x,
+ 103 |           segment.y,
+ 104 |           segment.z,
+ 105 |         ]}
+ 106 |       />
+ 107 |     </RigidBody>
+ 108 |   );
+ 109 | }
+ 110 | 
+ 111 | function StairFlight({
+ 112 |   flight,
+ 113 |   finish,
+ 114 |   railingLeft,
+ 115 |   railingRight,
+ 116 | }: {
+ 117 |   flight: Flight;
+ 118 |   finish: string;
+ 119 |   railingLeft: boolean;
+ 120 |   railingRight: boolean;
+ 121 | }) {
+ 122 |   const stepCount = Math.max(1, flight.steps);
+ 123 |   const treadDepth = flight.length / stepCount;
+ 124 |   const rise = (flight.endRise - flight.startRise) / stepCount;
+ 125 | 
+ 126 |   const steps = useMemo(() => {
+ 127 |     const result: Segment[] = [];
+ 128 | 
+ 129 |     for (let i = 0; i < stepCount; i++) {
+ 130 |       const top = flight.startRise + (i + 1) * rise;
+ 131 | 
+ 132 |       result.push({
+ 133 |         x: 0,
+ 134 |         y: top - Math.max(rise, 0.08) / 2,
+ 135 |         z: -flight.length / 2 +
+ 136 |           (i + 0.5) * treadDepth,
+ 137 |         w: flight.width,
+ 138 |         h: Math.max(rise, 0.08),
+ 139 |         d: treadDepth,
+ 140 |       });
+ 141 |     }
+ 142 | 
+ 143 |     return result;
+ 144 |   }, [
+ 145 |     flight.length,
+ 146 |     flight.width,
+ 147 |     flight.startRise,
+ 148 |     flight.endRise,
+ 149 |     stepCount,
+ 150 |     treadDepth,
+ 151 |     rise,
+ 152 |   ]);
+ 153 | 
+ 154 |   return (
+ 155 |     <group
+ 156 |       position={[flight.x, 0, flight.z]}
+ 157 |       rotation={[0, flight.angle, 0]}
+ 158 |     >
+ 159 |       {steps.map((step, index) => (
+ 160 |         <StairBlock
+ 161 |           key={index}
+ 162 |           segment={step}
+ 163 |           finish={finish}
+ 164 |         />
+ 165 |       ))}
+ 166 | 
+ 167 |       {[railingLeft, railingRight].map((enabled, side) => {
+ 168 |         if (!enabled) return null;
+ 169 | 
+ 170 |         const sideX = (
+ 171 |           side === 0 ? -1 : 1
+ 172 |         ) * (flight.width / 2 + 0.035);
+ 173 | 
+ 174 |         return (
+ 175 |           <group key={side}>
+ 176 |             {steps.filter((_, i) =>
+ 177 |               i % Math.max(1, Math.floor(stepCount / 5)) === 0
+ 178 |             ).map((step, index) => (
+ 179 |               <mesh
+ 180 |                 key={index}
+ 181 |                 position={[
+ 182 |                   sideX,
+ 183 |                   step.y + step.h / 2 + 0.45,
+ 184 |                   step.z,
+ 185 |                 ]}
+ 186 |                 castShadow
+ 187 |               >
+ 188 |                 <cylinderGeometry args={[0.025, 0.025, 0.9, 8]} />
+ 189 |                 <meshStandardMaterial
+ 190 |                   color="#363b40"
+ 191 |                   metalness={0.85}
+ 192 |                   roughness={0.25}
+ 193 |                 />
+ 194 |               </mesh>
+ 195 |             ))}
+ 196 |           </group>
+ 197 |         );
+ 198 |       })}
+ 199 |     </group>
+ 200 |   );
+ 201 | }
+ 202 | 
+ 203 | function EditableStaircase({
+ 204 |   stair,
+ 205 |   elevation,
+ 206 | }: {
+ 207 |   stair: ArchitecturalStaircase;
+ 208 |   elevation: number;
+ 209 | }) {
+ 210 |   const width = Math.max(0.7, stair.width);
+ 211 |   const length = Math.max(1.8, stair.length);
+ 212 |   const rise = Math.max(0.3, stair.totalRise);
+ 213 |   const count = Math.max(3, stair.stepCount);
+ 214 | 
+ 215 |   const layout = useMemo(() => {
+ 216 |     const flights: Flight[] = [];
+ 217 |     const landings: Segment[] = [];
+ 218 | 
+ 219 |     if (stair.type === "straight") {
+ 220 |       flights.push({
+ 221 |         x: 0,
+ 222 |         z: 0,
+ 223 |         angle: 0,
+ 224 |         length,
+ 225 |         width,
+ 226 |         startRise: 0,
+ 227 |         endRise: rise,
+ 228 |         steps: count,
+ 229 |       });
+ 230 |     } else if (stair.type === "l-shaped") {
+ 231 |       const half = Math.max(1.2, (length - width) / 2);
+ 232 |       const landingDepth = Math.max(
+ 233 |         width,
+ 234 |         stair.landingDepth
+ 235 |       );
+ 236 | 
+ 237 |       flights.push({
+ 238 |         x: 0,
+ 239 |         z: -half / 2 - landingDepth / 2,
+ 240 |         angle: 0,
+ 241 |         length: half,
+ 242 |         width,
+ 243 |         startRise: 0,
+ 244 |         endRise: rise / 2,
+ 245 |         steps: Math.max(2, Math.floor(count / 2)),
+ 246 |       });
+ 247 | 
+ 248 |       flights.push({
+ 249 |         x: half / 2 + landingDepth / 2,
+ 250 |         z: 0,
+ 251 |         angle: -Math.PI / 2,
+ 252 |         length: half,
+ 253 |         width,
+ 254 |         startRise: rise / 2,
+ 255 |         endRise: rise,
+ 256 |         steps: Math.max(2, Math.ceil(count / 2)),
+ 257 |       });
+ 258 | 
+ 259 |       landings.push({
+ 260 |         x: 0,
+ 261 |         y: rise / 2 - 0.09,
+ 262 |         z: 0,
+ 263 |         w: landingDepth,
+ 264 |         h: 0.18,
+ 265 |         d: landingDepth,
+ 266 |       });
+ 267 |     } else {
+ 268 |       const landingDepth = Math.max(
+ 269 |         width,
+ 270 |         stair.landingDepth
+ 271 |       );
+ 272 | 
+ 273 |       const flightLength = Math.max(
+ 274 |         1.2,
+ 275 |         length - landingDepth
+ 276 |       );
+ 277 | 
+ 278 |       flights.push({
+ 279 |         x: -width / 2,
+ 280 |         z: -landingDepth / 2,
+ 281 |         angle: 0,
+ 282 |         length: flightLength,
+ 283 |         width,
+ 284 |         startRise: 0,
+ 285 |         endRise: rise / 2,
+ 286 |         steps: Math.max(2, Math.floor(count / 2)),
+ 287 |       });
+ 288 | 
+ 289 |       flights.push({
+ 290 |         x: width / 2,
+ 291 |         z: -landingDepth / 2,
+ 292 |         angle: Math.PI,
+ 293 |         length: flightLength,
+ 294 |         width,
+ 295 |         startRise: rise / 2,
+ 296 |         endRise: rise,
+ 297 |         steps: Math.max(2, Math.ceil(count / 2)),
+ 298 |       });
+ 299 | 
+ 300 |       landings.push({
+ 301 |         x: 0,
+ 302 |         y: rise / 2 - 0.09,
+ 303 |         z: flightLength / 2,
+ 304 |         w: width * 2,
+ 305 |         h: 0.18,
+ 306 |         d: landingDepth,
+ 307 |       });
+ 308 |     }
+ 309 | 
+ 310 |     return { flights, landings };
+ 311 |   }, [
+ 312 |     stair.type,
+ 313 |     stair.landingDepth,
+ 314 |     width,
+ 315 |     length,
+ 316 |     rise,
+ 317 |     count,
+ 318 |   ]);
+ 319 | 
+ 320 |   return (
+ 321 |     <group
+ 322 |       position={[
+ 323 |         stair.position.x,
+ 324 |         elevation,
+ 325 |         stair.position.y,
+ 326 |       ]}
+ 327 |       rotation={[
+ 328 |         0,
+ 329 |         -THREE.MathUtils.degToRad(stair.rotation),
+ 330 |         0,
+ 331 |       ]}
+ 332 |     >
+ 333 |       {layout.flights.map((flight, index) => (
+ 334 |         <StairFlight
+ 335 |           key={index}
+ 336 |           flight={flight}
+ 337 |           finish={stair.material}
+ 338 |           railingLeft={stair.railingLeft}
+ 339 |           railingRight={stair.railingRight}
+ 340 |         />
+ 341 |       ))}
+ 342 | 
+ 343 |       {layout.landings.map((landing, index) => (
+ 344 |         <StairBlock
+ 345 |           key={`landing-${index}`}
+ 346 |           segment={landing}
+ 347 |           finish={stair.material}
+ 348 |         />
+ 349 |       ))}
+ 350 |     </group>
+ 351 |   );
+ 352 | }
+ 353 | 
+ 354 | export default function EditableStaircases3D({
+ 355 |   plan,
+ 356 | }: {
+ 357 |   plan: FloorPlan;
+ 358 | }) {
+ 359 |   const levels = plan.levels ?? [];
+ 360 | 
+ 361 |   return (
+ 362 |     <group>
+ 363 |       {levels.flatMap(level =>
+ 364 |         (level.staircases ?? [])
+ 365 |           .filter(stair => stair.visible)
+ 366 |           .map(stair => (
+ 367 |             <EditableStaircase
+ 368 |               key={stair.id}
+ 369 |               stair={stair}
+ 370 |               elevation={level.elevation}
+ 371 |             />
+ 372 |           ))
+ 373 |       )}
+ 374 |     </group>
+ 375 |   );
+ 376 | }
+
+======================================================================
+src/components/viewport/ConstructedStaircases.tsx
+======================================================================
+   1 | import type { FloorPlan, ArchitecturalSpace } from "../../types/architecture";
+   2 | 
+   3 | // TECHUVO_CONSTRUCTED_STAIRS_V1
+   4 | // A two-flight U-shaped stair with individual treads, mid-landing and handrails.
+   5 | function StairFlight({
+   6 |   x, z, y, width, length, rise, count, reverse = false,
+   7 | }: {
+   8 |   x: number; z: number; y: number; width: number;
+   9 |   length: number; rise: number; count: number; reverse?: boolean;
+  10 | }) {
+  11 |   const going = length / count;
+  12 |   const stepRise = rise / count;
+  13 |   return <group>
+  14 |     {Array.from({length: count}, (_, i) => {
+  15 |       const step = reverse ? count - i - 1 : i;
+  16 |       const height = (step + 1) * stepRise;
+  17 |       return <mesh key={i} castShadow receiveShadow
+  18 |         position={[x, y + height / 2, z + (i + 0.5) * going]}>
+  19 |         <boxGeometry args={[width, height, going + 0.008]} />
+  20 |         <meshStandardMaterial color="#b9b4aa" roughness={0.8}/>
+  21 |       </mesh>;
+  22 |     })}
+  23 |     {[-1,1].map(side => <group key={side}>
+  24 |       {Array.from({length:count}, (_,i) => {
+  25 |         const step = reverse ? count-i-1 : i;
+  26 |         return <mesh key={i} position={[x + side*(width/2-0.07), y+(step+1)*stepRise+0.45, z+(i+0.5)*going]}>
+  27 |           <boxGeometry args={[0.055,0.9,0.055]}/>
+  28 |           <meshStandardMaterial color="#4e5357" metalness={0.65} roughness={0.4}/>
+  29 |         </mesh>;
+  30 |       })}
+  31 |     </group>)}
+  32 |   </group>;
+  33 | }
+  34 | 
+  35 | function StairAssembly({space, height, elevation}: {space: ArchitecturalSpace; height:number; elevation:number}) {
+  36 |   const xs=space.boundary.map(p=>p.x), zs=space.boundary.map(p=>p.y);
+  37 |   const minX=Math.min(...xs), maxX=Math.max(...xs), minZ=Math.min(...zs), maxZ=Math.max(...zs);
+  38 |   const width=maxX-minX, depth=maxZ-minZ;
+  39 |   if(width<3 || depth<4) return null;
+  40 |   const sideMargin=0.35;
+  41 |   const landingDepth=1.25;
+  42 |   const flightLength=depth-landingDepth-0.5;
+  43 |   const flightWidth=(width-3*sideMargin)/2;
+  44 |   const flight1X=minX+sideMargin+flightWidth/2;
+  45 |   const flight2X=maxX-sideMargin-flightWidth/2;
+  46 |   const count=Math.max(10,Math.ceil(height/0.19/2));
+  47 |   return <group>
+  48 |     <StairFlight x={flight1X} z={minZ+0.25} y={elevation} width={flightWidth}
+  49 |       length={flightLength} rise={height/2} count={count}/>
+  50 |     <mesh castShadow receiveShadow position={[(minX+maxX)/2,elevation+height/2-0.1,maxZ-landingDepth/2]}>
+  51 |       <boxGeometry args={[width-0.5,0.2,landingDepth]}/>
+  52 |       <meshStandardMaterial color="#b9b4aa"/>
+  53 |     </mesh>
+  54 |     <StairFlight x={flight2X} z={minZ+0.25} y={elevation+height/2} width={flightWidth}
+  55 |       length={flightLength} rise={height/2} count={count} reverse/>
+  56 |   </group>;
+  57 | }
+  58 | 
+  59 | export default function ConstructedStaircases({plan}: {plan:FloorPlan}) {
+  60 |   // TECHUVO_PERSISTENT_STAIRCASES_V2
+  61 |   // Staircases are physical building structures, not active-level UI objects.
+  62 |   const levels = plan.levels ?? [];
+  63 | 
+  64 |   return (
+  65 |     <group>
+  66 |       {levels.slice(0, -1).flatMap(level =>
+  67 |         (level.spaces ?? [])
+  68 |           .filter(space => /stair core|grand stairwell/i.test(space.name))
+  69 |           .map(space => (
+  70 |             <StairAssembly
+  71 |               key={`${level.id}-${space.id}`}
+  72 |               space={space}
+  73 |               height={level.height}
+  74 |               elevation={level.elevation}
+  75 |             />
+  76 |           ))
+  77 |       )}
+  78 |     </group>
+  79 |   );
+  80 | }
+
+======================================================================
+src/components/viewport/MultiLevelStructure.tsx
+======================================================================
+   1 | import ArchitecturalSurfaceMaterial from "./ArchitecturalSurfaceMaterial";
+   2 | import type { FloorPlan, BuildingLevel, Wall, Opening, ArchitecturalSpace } from "../../types/architecture";
+   3 | import { CuboidCollider, RigidBody } from "@react-three/rapier";
+   4 | // TECHUVO_RAPIER_COLLIDERS_V1
+   5 | 
+   6 | // Secondary floors are rendered alongside the editable active floor. Each wall
+   7 | // is cut into solids around its door/window openings; this is not a flat facade.
+   8 | function LevelWall({ wall, openings, elevation }: {wall:Wall; openings:Opening[]; elevation:number}) {
+   9 |   const dx=wall.end.x-wall.start.x, dz=wall.end.y-wall.start.y;
+  10 |   const length=Math.hypot(dx,dz);
+  11 |   if(length<0.01)return null;
+  12 |   const cuts=openings.filter(o=>o.wallId===wall.id && o.width>0 && o.offset>=0 && o.offset+o.width<=length && o.sillHeight>=0 && o.sillHeight+o.height<=wall.height)
+  13 |     .sort((a,b)=>a.offset-b.offset);
+  14 |   const blocks:{x:number;y:number;w:number;h:number}[]=[];
+  15 |   const add=(a:number,b:number,low:number,high:number)=>{if(b-a>0.005&&high-low>0.005)blocks.push({x:(a+b)/2-length/2,y:(low+high)/2,w:b-a,h:high-low});};
+  16 |   let cursor=0;
+  17 |   for(const o of cuts){const left=o.offset,right=o.offset+o.width;if(left<cursor)continue;
+  18 |     add(cursor,left,0,wall.height);add(left,right,0,o.sillHeight);add(left,right,o.sillHeight+o.height,wall.height);cursor=right;
+  19 |   }
+  20 |   add(cursor,length,0,wall.height);
+  21 |   return <group position={[(wall.start.x+wall.end.x)/2,elevation,(wall.start.y+wall.end.y)/2]} rotation={[0,-Math.atan2(dz,dx),0]}>
+  22 |     {/* TECHUVO_WALL_COLLIDERS_V2 */}
+  23 |   {blocks.map((b, i) => (
+  24 |     <group key={i}>
+  25 |       <mesh position={[b.x, b.y, 0]} castShadow receiveShadow>
+  26 |         <boxGeometry args={[b.w, b.h, wall.thickness]} />
+  27 |         <ArchitecturalSurfaceMaterial finish={wall.materialId ?? "plaster-white"} width={b.w} height={b.h} />
+  28 |       </mesh>
+  29 |       <RigidBody type="fixed" colliders={false}>
+  30 |         <CuboidCollider
+  31 |           args={[b.w / 2, b.h / 2, wall.thickness / 2]}
+  32 |           position={[b.x, b.y, 0]}
+  33 |         />
+  34 |       </RigidBody>
+  35 |     </group>
+  36 |   ))}
+  37 |   </group>;
+  38 | }
+  39 | 
+  40 | // TECHUVO_STAIRWELL_OPENINGS_V1
+  41 | type FloorRect = {
+  42 |   minX: number;
+  43 |   maxX: number;
+  44 |   minZ: number;
+  45 |   maxZ: number;
+  46 | };
+  47 | 
+  48 | function subtractRect(
+  49 |   source: FloorRect,
+  50 |   opening: FloorRect
+  51 | ): FloorRect[] {
+  52 |   const x0 = Math.max(source.minX, opening.minX);
+  53 |   const x1 = Math.min(source.maxX, opening.maxX);
+  54 |   const z0 = Math.max(source.minZ, opening.minZ);
+  55 |   const z1 = Math.min(source.maxZ, opening.maxZ);
+  56 | 
+  57 |   if (x0 >= x1 || z0 >= z1) return [source];
+  58 | 
+  59 |   const result: FloorRect[] = [];
+  60 | 
+  61 |   if (source.minX < x0) {
+  62 |     result.push({
+  63 |       minX: source.minX,
+  64 |       maxX: x0,
+  65 |       minZ: source.minZ,
+  66 |       maxZ: source.maxZ,
+  67 |     });
+  68 |   }
+  69 | 
+  70 |   if (x1 < source.maxX) {
+  71 |     result.push({
+  72 |       minX: x1,
+  73 |       maxX: source.maxX,
+  74 |       minZ: source.minZ,
+  75 |       maxZ: source.maxZ,
+  76 |     });
+  77 |   }
+  78 | 
+  79 |   if (source.minZ < z0) {
+  80 |     result.push({
+  81 |       minX: x0,
+  82 |       maxX: x1,
+  83 |       minZ: source.minZ,
+  84 |       maxZ: z0,
+  85 |     });
+  86 |   }
+  87 | 
+  88 |   if (z1 < source.maxZ) {
+  89 |     result.push({
+  90 |       minX: x0,
+  91 |       maxX: x1,
+  92 |       minZ: z1,
+  93 |       maxZ: source.maxZ,
+  94 |     });
+  95 |   }
+  96 | 
+  97 |   return result.filter(rect =>
+  98 |     rect.maxX - rect.minX > 0.02 &&
+  99 |     rect.maxZ - rect.minZ > 0.02
+ 100 |   );
+ 101 | }
+ 102 | 
+ 103 | function SlabPiece({
+ 104 |   rect,
+ 105 |   elevation,
+ 106 | }: {
+ 107 |   rect: FloorRect;
+ 108 |   elevation: number;
+ 109 | }) {
+ 110 |   const width = rect.maxX - rect.minX;
+ 111 |   const depth = rect.maxZ - rect.minZ;
+ 112 |   const x = (rect.minX + rect.maxX) / 2;
+ 113 |   const z = (rect.minZ + rect.maxZ) / 2;
+ 114 | 
+ 115 |   if (width < 0.02 || depth < 0.02) return null;
+ 116 | 
+ 117 |   return (
+ 118 |     <group>
+ 119 |       <mesh
+ 120 |         position={[x, elevation - 0.12, z]}
+ 121 |         castShadow
+ 122 |         receiveShadow
+ 123 |       >
+ 124 |         <boxGeometry args={[width, 0.24, depth]} />
+ 125 |         <meshStandardMaterial
+ 126 |           color="#b6b6af"
+ 127 |           roughness={0.94}
+ 128 |         />
+ 129 |       </mesh>
+ 130 | 
+ 131 |       <RigidBody type="fixed" colliders={false}>
+ 132 |         <CuboidCollider
+ 133 |           args={[width / 2, 0.12, depth / 2]}
+ 134 |           position={[x, elevation - 0.12, z]}
+ 135 |         />
+ 136 |       </RigidBody>
+ 137 |     </group>
+ 138 |   );
+ 139 | }
+ 140 | 
+ 141 | function Slab({
+ 142 |   space,
+ 143 |   elevation,
+ 144 |   openings,
+ 145 | }: {
+ 146 |   space: ArchitecturalSpace;
+ 147 |   elevation: number;
+ 148 |   openings: FloorRect[];
+ 149 | }) {
+ 150 |   const isLanding = /stair landing/i.test(space.name);
+ 151 |   const isVoid = /stair core|grand stairwell|shaft|void|atrium/i
+ 152 |     .test(space.name);
+ 153 | 
+ 154 |   if (
+ 155 |     space.boundary.length < 3 ||
+ 156 |     (isVoid && !isLanding)
+ 157 |   ) {
+ 158 |     return null;
+ 159 |   }
+ 160 | 
+ 161 |   const xs = space.boundary.map(point => point.x);
+ 162 |   const zs = space.boundary.map(point => point.y);
+ 163 | 
+ 164 |   const initial: FloorRect = {
+ 165 |     minX: Math.min(...xs),
+ 166 |     maxX: Math.max(...xs),
+ 167 |     minZ: Math.min(...zs),
+ 168 |     maxZ: Math.max(...zs),
+ 169 |   };
+ 170 | 
+ 171 |   if (
+ 172 |     (initial.maxX - initial.minX) *
+ 173 |     (initial.maxZ - initial.minZ) < 0.2
+ 174 |   ) {
+ 175 |     return null;
+ 176 |   }
+ 177 | 
+ 178 |   // Preserve explicitly defined landing surfaces.
+ 179 |   let pieces = [initial];
+ 180 | 
+ 181 |   if (!isLanding) {
+ 182 |     for (const opening of openings) {
+ 183 |       pieces = pieces.flatMap(piece =>
+ 184 |         subtractRect(piece, opening)
+ 185 |       );
+ 186 |     }
+ 187 |   }
+ 188 | 
+ 189 |   return (
+ 190 |     <group>
+ 191 |       {pieces.map((rect, index) => (
+ 192 |         <SlabPiece
+ 193 |           key={index}
+ 194 |           rect={rect}
+ 195 |           elevation={elevation}
+ 196 |         />
+ 197 |       ))}
+ 198 |     </group>
+ 199 |   );
+ 200 | }
+ 201 | 
+ 202 | function staircaseOpening(
+ 203 |   stair: import("../../types/architecture").ArchitecturalStaircase
+ 204 | ): FloorRect {
+ 205 |   const width = Math.max(0.7, stair.width);
+ 206 |   const length = Math.max(1.8, stair.length);
+ 207 | 
+ 208 |   const halfWidth = stair.type === "u-shaped"
+ 209 |     ? width + 0.15
+ 210 |     : width / 2 + 0.15;
+ 211 | 
+ 212 |   const halfLength = length / 2 + 0.15;
+ 213 | 
+ 214 |   // Conservative axis-aligned bounding box.
+ 215 |   // Rotation-aware polygon cutting is a later refinement.
+ 216 |   const angle = -stair.rotation * Math.PI / 180;
+ 217 | 
+ 218 |   const extentX =
+ 219 |     Math.abs(Math.cos(angle)) * halfWidth +
+ 220 |     Math.abs(Math.sin(angle)) * halfLength;
+ 221 | 
+ 222 |   const extentZ =
+ 223 |     Math.abs(Math.sin(angle)) * halfWidth +
+ 224 |     Math.abs(Math.cos(angle)) * halfLength;
+ 225 | 
+ 226 |   return {
+ 227 |     minX: stair.position.x - extentX,
+ 228 |     maxX: stair.position.x + extentX,
+ 229 |     minZ: stair.position.y - extentZ,
+ 230 |     maxZ: stair.position.y + extentZ,
+ 231 |   };
+ 232 | }
+ 233 | 
+ 234 | function LevelShell({
+ 235 |   level,
+ 236 |   openings,
+ 237 | }: {
+ 238 |   level: BuildingLevel;
+ 239 |   openings: FloorRect[];
+ 240 | }) {
+ 241 |   return <group>
+ 242 |     {(level.spaces??[]).filter(s=>s.visible).map(s=><Slab key={s.id} space={s} elevation={level.elevation} openings={openings}/>)}
+ 243 |     {level.walls.map(w=><LevelWall key={w.id} wall={w} openings={level.openings} elevation={level.elevation}/>)}
+ 244 |   </group>;
+ 245 | }
+ 246 | export default function MultiLevelStructure({plan,explore}:{plan:FloorPlan;explore:boolean}){
+ 247 |   // Explore keeps the entire multi-story building visible.
+ 248 |   // The active floor is rendered by the main viewport.
+ 249 |   void explore;
+ 250 |   if(!plan.levels || plan.levels.length<2)return null;
+ 251 |   return (
+ 252 |     <group>
+ 253 |       {plan.levels
+ 254 |         .filter(level => level.id !== plan.activeLevelId)
+ 255 |         .map(level => {
+ 256 |           const lowerLevels = plan.levels!.filter(
+ 257 |             candidate =>
+ 258 |               candidate.elevation < level.elevation &&
+ 259 |               candidate.elevation + candidate.height >=
+ 260 |                 level.elevation - 0.15
+ 261 |           );
+ 262 | 
+ 263 |           const openings = lowerLevels.flatMap(lower =>
+ 264 |             (lower.staircases ?? [])
+ 265 |               .filter(stair =>
+ 266 |                 stair.visible &&
+ 267 |                 stair.destinationLevelId === level.id
+ 268 |               )
+ 269 |               .map(staircaseOpening)
+ 270 |           );
+ 271 | 
+ 272 |           return (
+ 273 |             <LevelShell
+ 274 |               key={level.id}
+ 275 |               level={level}
+ 276 |               openings={openings}
+ 277 |             />
+ 278 |           );
+ 279 |         })}
+ 280 |     </group>
+ 281 |   );
+ 282 | }

@@ -1,0 +1,33 @@
+/* V80.1 UI only: no geometry, renderer or collision overrides. */
+.architect-app .techuvo-v80-user-panel {
+  position:absolute;z-index:90;bottom:16px;left:50%;transform:translateX(-50%);
+  width:min(810px,calc(100% - 40px));box-sizing:border-box;
+  background:rgba(255,255,255,.98);color:#25424b;
+  border:1px solid #b5cbd0;border-radius:0;box-shadow:0 12px 42px #15232e40;
+  font-family:system-ui,sans-serif;pointer-events:auto;
+}
+.architect-app .techuvo-v80-panel-head {display:flex;align-items:center;justify-content:space-between;padding:10px 15px 6px;gap:10px;}
+.architect-app .techuvo-v80-panel-head strong{font-size:14px;letter-spacing:.01em;}
+.architect-app .techuvo-v80-panel-head small{display:block;color:#60757d;font-size:11px;margin-top:2px;}
+.architect-app .techuvo-v80-panel-head button {border:0;background:transparent;color:#45636c;cursor:pointer;padding:5px;}
+.architect-app .techuvo-v80-bubbles{display:flex;gap:6px;flex-wrap:wrap;padding:5px 14px 9px;}
+.architect-app .techuvo-v80-bubbles button{border:1px solid #cbdadd;background:#f4f8f8;color:#24474e;border-radius:0;
+  min-height:38px;display:flex;gap:6px;align-items:center;justify-content:center;padding:8px 11px;
+  cursor:pointer;font-size:12px;font-weight:650;flex:0 0 auto;}
+.architect-app .techuvo-v80-bubbles button:hover,.architect-app .techuvo-v80-bubbles button.chosen{border-color:#00a8b5;background:#dcf7f7;color:#12606b;}
+.architect-app .techuvo-v80-bubbles button:focus-visible,.architect-app .techuvo-v80-user-panel button:focus-visible{outline:2px solid #008e9b;outline-offset:2px;}
+.architect-app .techuvo-v80-step{display:flex;gap:9px;align-items:flex-start;margin:0 14px;padding:10px 12px;background:#edf4f5;max-height:108px;overflow:auto;}
+.architect-app .techuvo-v80-step strong{font-size:12px;}
+.architect-app .techuvo-v80-step p{margin:3px 0 0;font-size:11px;line-height:1.5;color:#4a6269;}
+.architect-app .techuvo-v80-user-panel footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 14px;}
+.architect-app .techuvo-v80-user-panel footer span{font-size:10px;color:#687f84;}
+.architect-app .techuvo-v80-user-panel footer button{background:transparent;color:#205963;cursor:pointer;border:0;text-decoration:underline;font-size:11px;font-weight:650;}
+@media(max-width:750px){.architect-app .techuvo-v80-user-panel{bottom:6px;width:calc(100% - 12px);max-height:62%;overflow:auto;}
+  .architect-app .techuvo-v80-bubbles button{font-size:11px;padding:6px 8px;min-height:33px;}
+  .architect-app .techuvo-v80-step{max-height:75px;}}
+
+/* User Mode declutters the advanced tools without changing actual tool state. */
+.architect-app.techuvo-blender-layout.user-mode-v80 .drawing-surface > .techuvo-unified-dock > .desktop-toolbar {visibility:hidden!important;pointer-events:none!important;}
+.architect-app.techuvo-blender-layout.user-mode-v80 .architect-view.techuvo-viewport-layout {
+  inset:0!important;width:100%!important;
+}

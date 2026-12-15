@@ -13,19 +13,14 @@ import {
 
 type SceneType = ArchitectureScene;
 
-export const heroScenes: SceneType[] = [
-  "estate",
-  "barn",
-  "farm",
-];
-
 function Structure({
   type,
 }: {
   type: SceneType;
 }) {
   const group = useRef<THREE.Group>(null);
-  const [modelAvailable, setModelAvailable] = useState(false);
+  const [modelStatus, setModelStatus] = useState<{ type: SceneType; available: boolean } | null>(null);
+  const modelAvailable = modelStatus?.type === type && modelStatus.available;
 
   useEffect(() => {
     let cancelled = false;
@@ -39,18 +34,17 @@ function Structure({
         });
 
         if (!cancelled) {
-          setModelAvailable(
-            response.ok &&
-            (response.headers.get("content-type") || "")
-              .includes("model/")
-          );
+          setModelStatus({
+            type,
+            available: response.ok &&
+              (response.headers.get("content-type") || "").includes("model/"),
+          });
         }
       } catch {
-        if (!cancelled) setModelAvailable(false);
+        if (!cancelled) setModelStatus({ type, available: false });
       }
     };
 
-    setModelAvailable(false);
     void checkModel();
 
     return () => {

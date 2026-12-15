@@ -1,0 +1,9 @@
+/* Resizable architectural workspace */
+.architect-app .techuvo-resize-divider { background:#d9e2e7; cursor:col-resize; touch-action:none; user-select:none; position:relative; z-index:8; display:flex; align-items:center; justify-content:center; border-left:1px solid #c6d0d7; border-right:1px solid #c6d0d7; }
+.architect-app .techuvo-resize-divider:hover, .architect-app .techuvo-resize-divider.is-dragging {background:#9cbbd1;}
+.architect-app .techuvo-resize-grip {width:3px;height:46px;border-left:1px solid #6d879c;border-right:1px solid #6d879c;}
+.architect-app .techuvo-resize-divider:focus-visible {outline:3px solid #2563eb;outline-offset:-2px;}
+@media(max-width:900px){
+ .architect-app .techuvo-resize-divider {display:none;}
+ .architect-app:not(.explore-active) .techuvo-viewport-layout.mode-split {grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(300px,1fr) minmax(300px,1fr)!important;}
+}

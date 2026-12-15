@@ -1,0 +1,130 @@
+
+/* Techuvo Architect — Building Levels */
+.ta-level-panel {
+  padding: 18px;
+  margin-bottom: 14px;
+  background: #f8f9f7;
+  border: 1px solid #e0e5de;
+  color: #24372b;
+}
+.ta-level-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.ta-level-heading h3 {
+  margin: 5px 0 0;
+  font-size: 17px;
+  font-weight: 650;
+}
+.ta-level-eyebrow {
+  font-size: 9px;
+  letter-spacing: .15em;
+  font-weight: 750;
+  color: #718073;
+}
+.ta-level-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.ta-level-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1px solid transparent;
+}
+.ta-level-row.is-active {
+  background: #e8eee8;
+  border-color: #cbd9ce;
+}
+.ta-level-select {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  gap: 11px;
+  padding: 11px;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.ta-level-indicator {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border: 1px solid #c9d4ca;
+}
+.ta-level-label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.ta-level-label strong {
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ta-level-label small {
+  color: #778479;
+  font-size: 10px;
+}
+.ta-level-rename {
+  display: grid;
+  place-items: center;
+  padding: 9px;
+  border: 0;
+  background: transparent;
+  color: #647768;
+  cursor: pointer;
+}
+.ta-level-rename-form {
+  position: absolute;
+  z-index: 5;
+  top: 100%;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 9px;
+  background: white;
+  border: 1px solid #cbd9ce;
+}
+.ta-level-rename-form input {
+  flex: 1 1 100%;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #cbd9ce;
+}
+.ta-level-rename-form button {
+  border: 1px solid #cbd9ce;
+  padding: 6px 10px;
+  background: #f5f7f4;
+  cursor: pointer;
+}
+.ta-level-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 12px;
+  padding: 11px;
+  border: 1px dashed #b6c6b9;
+  background: transparent;
+  color: #304d3d;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.ta-level-add:hover {
+  background: #e8eee8;
+}

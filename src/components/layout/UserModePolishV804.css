@@ -1,0 +1,97 @@
+/* V80.4: compact User Mode overlays the EXISTING Blender-style editor.
+   No changes to viewport, materials, title bar, outliner, or CAD geometry. */
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel {
+  top:12px!important;
+  bottom:auto!important;
+  left:12px!important;
+  transform:none!important;
+  width:244px!important;
+  max-width:calc(100% - 24px)!important;
+  max-height:calc(100% - 24px)!important;
+  overflow-y:auto!important;
+  background:#303030!important;
+  color:#e5e5e5!important;
+  border:1px solid #151515!important;
+  border-radius:0!important;
+  box-shadow:4px 8px 18px rgba(0,0,0,.35)!important;
+  scrollbar-width:thin;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-panel-head {
+  background:#282828!important;
+  border-bottom:1px solid #1a1a1a!important;
+  padding:10px 12px!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-panel-head strong{color:#e4e4e4!important;font-size:12px!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-panel-head small{color:#b1b1b1!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v804-panel-actions{display:flex;gap:2px;align-items:center}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v804-panel-actions button{
+  display:grid;place-items:center;min-height:32px;min-width:32px;color:#d2d2d2!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v804-panel-actions button:hover{background:#444!important;color:#fff!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-bubbles{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:5px!important;
+  padding:9px!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-bubbles button{
+  min-height:40px!important;
+  flex:unset!important;
+  background:#3b3b3b!important;
+  border:1px solid #222!important;
+  border-radius:0!important;
+  color:#dedede!important;
+  padding:7px 5px!important;
+  font-size:11px!important;
+  font-weight:500!important;
+  gap:5px!important;
+  min-width:0!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-bubbles button:hover,
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-bubbles button.chosen{
+  border-color:#477dc0!important;
+  background:#354c63!important;
+  color:#fff!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-step{
+  background:#242424!important;
+  color:#e0e0e0!important;
+  padding:10px!important;
+  margin:0 9px!important;
+  max-height:94px!important;
+  overflow-y:auto!important;
+}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-step p{color:#b4b4b4!important;font-size:11px!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-step strong{color:#f0f0f0!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel footer{padding:9px!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel footer span{color:#a7a7a7!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel footer button{color:#a3d4ff!important}
+.architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel button:focus-visible{
+  outline:2px solid #89bfff!important;outline-offset:1px!important;
+}
+/* Tablet: keep most of the viewport visible, touch-size targets, scrollable tool panel. */
+@media(max-width:900px){
+  .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel{
+    top:auto!important;bottom:max(8px,env(safe-area-inset-bottom))!important;
+    left:8px!important;max-height:min(44vh,310px)!important;
+    width:min(420px,calc(100% - 16px))!important;
+  }
+  .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-bubbles button{min-height:44px!important}
+}
+/* Phone: a slim horizontal tools drawer, never replace Blender workspace with a mobile site. */
+@media(max-width:600px){
+  .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel{
+    left:0!important;width:100%!important;max-width:100%!important;
+    bottom:0!important;max-height:230px!important;border-left:0!important;border-right:0!important;
+  }
+  .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-bubbles{
+    display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;
+    overscroll-behavior-x:contain;scrollbar-width:thin;
+  }
+  .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-bubbles button{
+    flex:0 0 82px!important;min-height:44px!important;flex-direction:column!important;
+    gap:2px!important;padding:5px!important;
+  }
+  .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-step{max-height:55px!important;overflow:auto!important}
+  .architect-app.techuvo-blender-layout.user-mode-v80 .techuvo-v80-user-panel footer{display:none!important}
+}

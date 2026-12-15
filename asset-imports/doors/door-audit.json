@@ -1,0 +1,77 @@
+[
+  {
+    "file": "asset-imports/doors/commercial/revolving-door.glb",
+    "sizeMB": 1.08,
+    "version": 2,
+    "meshes": 4,
+    "nodes": 5,
+    "materials": 4,
+    "pbrMaterials": 4,
+    "textures": 6,
+    "animations": 0,
+    "nodeNames": [
+      "revolving-door_body",
+      "revolving-door_glass_drum",
+      "revolving-door_glass_wings",
+      "revolving-door_wings",
+      "revolving-door"
+    ],
+    "possibleMovingParts": [
+      "revolving-door_body",
+      "revolving-door_glass_drum",
+      "revolving-door_glass_wings",
+      "revolving-door_wings",
+      "revolving-door"
+    ],
+    "interactiveReady": false,
+    "licenseVerified": false
+  },
+  {
+    "file": "asset-imports/doors/interior/hinged-door.glb",
+    "sizeMB": 1.12,
+    "version": 2,
+    "meshes": 2,
+    "nodes": 3,
+    "materials": 2,
+    "pbrMaterials": 2,
+    "textures": 6,
+    "animations": 0,
+    "nodeNames": [
+      "door_body",
+      "door_leaf",
+      "door"
+    ],
+    "possibleMovingParts": [
+      "door_body",
+      "door_leaf",
+      "door"
+    ],
+    "interactiveReady": false,
+    "licenseVerified": false
+  },
+  {
+    "file": "asset-imports/doors/specialty/concealed-bookcase-door.glb",
+    "sizeMB": 1.83,
+    "version": 2,
+    "meshes": 3,
+    "nodes": 4,
+    "materials": 4,
+    "pbrMaterials": 4,
+    "textures": 6,
+    "animations": 0,
+    "nodeNames": [
+      "secret-bookcase-door_body",
+      "secret-bookcase-door_web",
+      "secret-bookcase-door_door",
+      "secret-bookcase-door"
+    ],
+    "possibleMovingParts": [
+      "secret-bookcase-door_body",
+      "secret-bookcase-door_web",
+      "secret-bookcase-door_door",
+      "secret-bookcase-door"
+    ],
+    "interactiveReady": false,
+    "licenseVerified": false
+  }
+]

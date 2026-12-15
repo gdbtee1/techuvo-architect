@@ -6,5 +6,320 @@
     "color": "material-library/online/aerial_asphalt_01/color.jpg",
     "normal": "material-library/online/aerial_asphalt_01/normal.jpg",
     "roughness": "material-library/online/aerial_asphalt_01/roughness.jpg"
+  },
+  {
+    "id": "polyhaven:brick_4",
+    "name": "Brick 4",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_4/color.jpg",
+    "normal": "material-library/online/brick_4/normal.jpg",
+    "roughness": "material-library/online/brick_4/roughness.jpg",
+    "installedAt": "2026-11-01T23:01:45.364689"
+  },
+  {
+    "id": "polyhaven:blue_floor_tiles_01",
+    "name": "Blue Floor Tiles 01",
+    "provider": "Poly Haven",
+    "color": "material-library/online/blue_floor_tiles_01/color.jpg",
+    "normal": "material-library/online/blue_floor_tiles_01/normal.jpg",
+    "roughness": "material-library/online/blue_floor_tiles_01/roughness.jpg",
+    "installedAt": "2026-11-01T23:11:43.227037"
+  },
+  {
+    "id": "polyhaven:brick_floor_003",
+    "name": "Brick Floor 003",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_floor_003/color.jpg",
+    "normal": "material-library/online/brick_floor_003/normal.jpg",
+    "roughness": "material-library/online/brick_floor_003/roughness.jpg",
+    "installedAt": "2026-11-01T23:12:02.577968"
+  },
+  {
+    "id": "polyhaven:brick_moss_001",
+    "name": "Brick Moss 001",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_moss_001/color.jpg",
+    "normal": "material-library/online/brick_moss_001/normal.jpg",
+    "roughness": "material-library/online/brick_moss_001/roughness.jpg",
+    "installedAt": "2026-11-01T23:14:27.338299"
+  },
+  {
+    "id": "polyhaven:grey_cartago_03",
+    "name": "Grey Cartago 03",
+    "provider": "Poly Haven",
+    "color": "material-library/online/grey_cartago_03/color.jpg",
+    "normal": "material-library/online/grey_cartago_03/normal.jpg",
+    "roughness": "material-library/online/grey_cartago_03/roughness.jpg",
+    "installedAt": "2026-11-01T23:17:15.456491"
+  },
+  {
+    "id": "ambientcg:Bricks014",
+    "name": "Bricks 014",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Bricks014/color.jpg",
+    "normal": "material-library/online/ambientcg_Bricks014/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Bricks014/roughness.jpg",
+    "installedAt": "2026-11-01T23:23:08.133585"
+  },
+  {
+    "id": "ambientcg:Marble001",
+    "name": "Marble 001",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Marble001/color.jpg",
+    "normal": "material-library/online/ambientcg_Marble001/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Marble001/roughness.jpg",
+    "installedAt": "2026-11-01T23:26:23.984903"
+  },
+  {
+    "id": "ambientcg:Plaster001",
+    "name": "Plaster 001",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Plaster001/color.jpg",
+    "normal": "material-library/online/ambientcg_Plaster001/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Plaster001/roughness.jpg",
+    "installedAt": "2026-11-01T23:26:30.459348"
+  },
+  {
+    "id": "polyhaven:jolcham_oak_bark_01",
+    "name": "Jolcham Oak Bark 01",
+    "provider": "Poly Haven",
+    "color": "material-library/online/jolcham_oak_bark_01/color.jpg",
+    "normal": "material-library/online/jolcham_oak_bark_01/normal.jpg",
+    "roughness": "material-library/online/jolcham_oak_bark_01/roughness.jpg",
+    "installedAt": "2026-11-01T23:27:40.399853"
+  },
+  {
+    "id": "ambientcg:Marble005",
+    "name": "Marble 005",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Marble005/color.jpg",
+    "normal": "material-library/online/ambientcg_Marble005/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Marble005/roughness.jpg",
+    "installedAt": "2026-11-01T23:28:00.823010"
+  },
+  {
+    "id": "ambientcg:Bricks036",
+    "name": "Bricks 036",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Bricks036/color.jpg",
+    "normal": "material-library/online/ambientcg_Bricks036/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Bricks036/roughness.jpg",
+    "installedAt": "2026-11-01T23:29:59.698125"
+  },
+  {
+    "id": "ambientcg:WoodFloor001",
+    "name": "Wood Floor 001",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_WoodFloor001/color.jpg",
+    "normal": "material-library/online/ambientcg_WoodFloor001/normal.jpg",
+    "roughness": "material-library/online/ambientcg_WoodFloor001/roughness.jpg",
+    "installedAt": "2026-11-01T23:30:36.179110"
+  },
+  {
+    "id": "ambientcg:Concrete001",
+    "name": "Concrete 001",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Concrete001/color.jpg",
+    "normal": "material-library/online/ambientcg_Concrete001/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Concrete001/roughness.jpg",
+    "installedAt": "2026-11-01T23:30:37.216858"
+  },
+  {
+    "id": "ambientcg:Tiles001",
+    "name": "Tiles 001",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Tiles001/color.jpg",
+    "normal": "material-library/online/ambientcg_Tiles001/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Tiles001/roughness.jpg",
+    "installedAt": "2026-11-01T23:30:38.184836"
+  },
+  {
+    "id": "ambientcg:Grass005",
+    "name": "Grass 005",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Grass005/color.jpg",
+    "normal": "material-library/online/ambientcg_Grass005/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Grass005/roughness.jpg",
+    "installedAt": "2026-11-01T23:31:56.733859"
+  },
+  {
+    "id": "ambientcg:Grass006",
+    "name": "Grass 006",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Grass006/color.jpg",
+    "normal": "material-library/online/ambientcg_Grass006/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Grass006/roughness.jpg",
+    "installedAt": "2026-11-01T23:32:25.154322"
+  },
+  {
+    "id": "polyhaven:brown_mud",
+    "name": "Brown Mud",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brown_mud/color.jpg",
+    "normal": "material-library/online/brown_mud/normal.jpg",
+    "roughness": "material-library/online/brown_mud/roughness.jpg",
+    "installedAt": "2026-11-01T23:36:50.252831"
+  },
+  {
+    "id": "ambientcg:Bricks113B",
+    "name": "Bricks 113 B",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Bricks113B/color.jpg",
+    "normal": "material-library/online/ambientcg_Bricks113B/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Bricks113B/roughness.jpg",
+    "installedAt": "2026-11-02T00:16:32.815544"
+  },
+  {
+    "id": "ambientcg:Bricks076C",
+    "name": "Bricks 076 C",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Bricks076C/color.jpg",
+    "normal": "material-library/online/ambientcg_Bricks076C/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Bricks076C/roughness.jpg",
+    "installedAt": "2026-11-02T00:17:16.186497"
+  },
+  {
+    "id": "polyhaven:box_profile_metal_sheet",
+    "name": "Box Profile Metal Sheet",
+    "provider": "Poly Haven",
+    "color": "material-library/online/box_profile_metal_sheet/color.jpg",
+    "normal": "material-library/online/box_profile_metal_sheet/normal.jpg",
+    "roughness": "material-library/online/box_profile_metal_sheet/roughness.jpg",
+    "installedAt": "2026-11-04T20:17:29.031182"
+  },
+  {
+    "id": "ambientcg:Carpet015",
+    "name": "Carpet 015",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Carpet015/color.jpg",
+    "normal": "material-library/online/ambientcg_Carpet015/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Carpet015/roughness.jpg",
+    "installedAt": "2026-11-04T20:18:32.042493"
+  },
+  {
+    "id": "ambientcg:Wood049",
+    "name": "Wood 049",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Wood049/color.jpg",
+    "normal": "material-library/online/ambientcg_Wood049/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Wood049/roughness.jpg",
+    "installedAt": "2026-11-05T17:05:57.014610"
+  },
+  {
+    "id": "polyhaven:asbestos_sheet_02",
+    "name": "Asbestos Sheet 02",
+    "provider": "Poly Haven",
+    "color": "material-library/online/asbestos_sheet_02/color.jpg",
+    "normal": "material-library/online/asbestos_sheet_02/normal.jpg",
+    "roughness": "material-library/online/asbestos_sheet_02/roughness.jpg",
+    "installedAt": "2026-11-13T20:34:57.065988"
+  },
+  {
+    "id": "polyhaven:oak_veneer_01",
+    "name": "Oak Veneer 01",
+    "provider": "Poly Haven",
+    "color": "material-library/online/oak_veneer_01/color.jpg",
+    "normal": "material-library/online/oak_veneer_01/normal.jpg",
+    "roughness": "material-library/online/oak_veneer_01/roughness.jpg",
+    "installedAt": "2026-11-14T18:37:12.856424"
+  },
+  {
+    "id": "ambientcg:Asphalt023L",
+    "name": "Asphalt 023 L",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Asphalt023L/color.jpg",
+    "normal": "material-library/online/ambientcg_Asphalt023L/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Asphalt023L/roughness.jpg",
+    "installedAt": "2026-11-15T22:00:06.929672"
+  },
+  {
+    "id": "polyhaven:cobblestone_floor_05",
+    "name": "Cobblestone Floor 05",
+    "provider": "Poly Haven",
+    "color": "material-library/online/cobblestone_floor_05/color.jpg",
+    "normal": "material-library/online/cobblestone_floor_05/normal.jpg",
+    "roughness": "material-library/online/cobblestone_floor_05/roughness.jpg",
+    "installedAt": "2026-11-15T22:00:28.038244"
+  },
+  {
+    "id": "ambientcg:Asphalt007",
+    "name": "Asphalt 007",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Asphalt007/color.jpg",
+    "normal": "material-library/online/ambientcg_Asphalt007/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Asphalt007/roughness.jpg",
+    "installedAt": "2026-11-26T15:48:47.256290"
+  },
+  {
+    "id": "ambientcg:Asphalt020S",
+    "name": "Asphalt 020 S",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Asphalt020S/color.jpg",
+    "normal": "material-library/online/ambientcg_Asphalt020S/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Asphalt020S/roughness.jpg",
+    "installedAt": "2026-11-26T15:49:28.715088"
+  },
+  {
+    "id": "polyhaven:brick_crosswalk",
+    "name": "Brick Crosswalk",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_crosswalk/color.jpg",
+    "normal": "material-library/online/brick_crosswalk/normal.jpg",
+    "roughness": "material-library/online/brick_crosswalk/roughness.jpg",
+    "installedAt": "2026-11-26T17:51:32.019389"
+  },
+  {
+    "id": "polyhaven:brick_floor_04",
+    "name": "Brick Floor 04",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_floor_04/color.jpg",
+    "normal": "material-library/online/brick_floor_04/normal.jpg",
+    "roughness": "material-library/online/brick_floor_04/roughness.jpg",
+    "installedAt": "2026-11-26T17:52:00.975442"
+  },
+  {
+    "id": "polyhaven:brick_pavement_03",
+    "name": "Brick Pavement 03",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_pavement_03/color.jpg",
+    "normal": "material-library/online/brick_pavement_03/normal.jpg",
+    "roughness": "material-library/online/brick_pavement_03/roughness.jpg",
+    "installedAt": "2026-11-26T17:52:31.095387"
+  },
+  {
+    "id": "polyhaven:cobblestone_floor_07",
+    "name": "Cobblestone Floor 07",
+    "provider": "Poly Haven",
+    "color": "material-library/online/cobblestone_floor_07/color.jpg",
+    "normal": "material-library/online/cobblestone_floor_07/normal.jpg",
+    "roughness": "material-library/online/cobblestone_floor_07/roughness.jpg",
+    "installedAt": "2026-11-26T17:53:04.608256"
+  },
+  {
+    "id": "polyhaven:blue_metal_plate",
+    "name": "Blue Metal Plate",
+    "provider": "Poly Haven",
+    "color": "material-library/online/blue_metal_plate/color.jpg",
+    "normal": "material-library/online/blue_metal_plate/normal.jpg",
+    "roughness": "material-library/online/blue_metal_plate/roughness.jpg",
+    "installedAt": "2026-11-26T18:46:41.514989"
+  },
+  {
+    "id": "ambientcg:Bricks077",
+    "name": "Bricks 077",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Bricks077/color.jpg",
+    "normal": "material-library/online/ambientcg_Bricks077/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Bricks077/roughness.jpg",
+    "installedAt": "2026-11-26T20:23:02.503869"
+  },
+  {
+    "id": "ambientcg:Bricks058",
+    "name": "Bricks 058",
+    "provider": "ambientCG",
+    "color": "material-library/online/ambientcg_Bricks058/color.jpg",
+    "normal": "material-library/online/ambientcg_Bricks058/normal.jpg",
+    "roughness": "material-library/online/ambientcg_Bricks058/roughness.jpg",
+    "installedAt": "2026-11-26T20:23:26.897079"
   }
 ]

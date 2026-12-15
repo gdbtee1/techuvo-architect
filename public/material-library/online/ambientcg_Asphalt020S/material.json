@@ -1,0 +1,9 @@
+{
+  "id": "ambientcg:Asphalt020S",
+  "name": "Asphalt 020 S",
+  "provider": "ambientCG",
+  "color": "material-library/online/ambientcg_Asphalt020S/color.jpg",
+  "normal": "material-library/online/ambientcg_Asphalt020S/normal.jpg",
+  "roughness": "material-library/online/ambientcg_Asphalt020S/roughness.jpg",
+  "installedAt": "2026-11-26T15:49:28.715088"
+}
