@@ -4,7 +4,7 @@
   display:none;
 }
 
-@media(max-width:900px) {
+@media(max-width:900px), (pointer:coarse) and (max-height:600px) {
 
   .architect-app.techuvo-blender-layout {
     height:100dvh !important;
@@ -201,4 +201,44 @@
   .techuvo-mobile-notice-v52 span {
     display:none;
   }
+}
+
+/* Immersive horizontal phone workspace */
+@media (orientation:landscape) and
+(pointer:coarse) and (max-height:600px) {
+
+  .architect-app.techuvo-blender-layout {
+    width:100vw !important;
+    height:100dvh !important;
+    max-height:100dvh !important;
+    overflow:hidden !important;
+  }
+
+  .architect-app.techuvo-blender-layout .architect-header {
+    height:44px !important;
+    min-height:44px !important;
+    padding-left:max(8px,env(safe-area-inset-left)) !important;
+    padding-right:max(8px,env(safe-area-inset-right)) !important;
+  }
+
+  .architect-app .mobile-history,
+  .architect-app .ta-blender-titlebar {
+    display:none !important;
+  }
+
+  .architect-app .techuvo-mobile-notice-v52 {
+    top:50px;
+  }
+
+  .techuvo-mobile-notice-v52 span {
+    display:none;
+  }
+}
+
+html:fullscreen,
+html:fullscreen body,
+html:fullscreen #root {
+  width:100%;
+  height:100%;
+  overflow:hidden;
 }

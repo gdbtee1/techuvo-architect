@@ -98,10 +98,18 @@ const tools: {
   { id: "measure", label: "Measure", icon: Ruler },
 ];
 
-function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: {
+function ArchitectWorkspaceEditor({
+  category,
+  onCategoryChange,
+  onNewConcept,
+  launchDemoV54,
+  onDemoEnteredV54
+}: {
   category: TechuvoDesignCategory;
   onCategoryChange: (category: TechuvoDesignCategory) => void;
   onNewConcept: () => void;
+  launchDemoV54: boolean;
+  onDemoEnteredV54: () => void;
 }) {
   const [printPlanOpenV78, setPrintPlanOpenV78] = useState(false);
   const [userModeV80,setUserModeV80]=useState(false);
@@ -109,8 +117,41 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
   const [userToolV80Active,setUserToolV80Active]=useState<UserToolV80|null>(null);
   const [userToolPanelHiddenV806,setUserToolPanelHiddenV806]=useState(false);
   // TECHUVO_MOBILE_DEMO_V52
+
+  // TECHUVO_IMMERSIVE_V53
+  const [fullscreenV53,setFullscreenV53] = useState(
+    ()=>Boolean(document.fullscreenElement)
+  );
+
+  useEffect(()=>{
+    const sync=()=>setFullscreenV53(
+      Boolean(document.fullscreenElement)
+    );
+    document.addEventListener("fullscreenchange",sync);
+    return ()=>document.removeEventListener("fullscreenchange",sync);
+  },[]);
+
+  async function toggleFullscreenV53() {
+    try {
+      if(document.fullscreenElement) {
+        await document.exitFullscreen();
+      } else if(document.documentElement.requestFullscreen &&
+                document.fullscreenEnabled) {
+        await document.documentElement.requestFullscreen({
+          navigationUI:"hide"
+        });
+      } else {
+        window.alert(
+          "For a fullscreen app experience on iPhone, use Safari's Share menu and Add to Home Screen."
+        );
+      }
+    } catch {
+      window.alert("Fullscreen is unavailable in this browser.");
+    }
+  }
+
   const [compactV52,setCompactV52] = useState(
-    ()=>window.matchMedia("(max-width:900px)").matches
+    ()=>window.matchMedia("(max-width:900px), (pointer:coarse) and (max-height:600px)").matches
   );
   const [mobileToolsV52,setMobileToolsV52] = useState(false);
   const [mobileNoticeV52,setMobileNoticeV52] = useState(
@@ -118,7 +159,7 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
   );
 
   useEffect(()=>{
-    const media=window.matchMedia("(max-width:900px)");
+    const media=window.matchMedia("(max-width:900px), (pointer:coarse) and (max-height:600px)");
     const update=()=>setCompactV52(media.matches);
     media.addEventListener("change",update);
     return ()=>media.removeEventListener("change",update);
@@ -379,6 +420,20 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
     if(route.action==='landscape')window.dispatchEvent(new Event('techuvo:v80:open-site'));
   }
 
+  // TECHUVO_DEMO_STARTUP_V54
+  useEffect(()=>{
+    if(!launchDemoV54)return;
+    setEditorMode("3d");
+    if(!exploreMode)toggleExplore();
+    onDemoEnteredV54();
+  },[
+    launchDemoV54,
+    exploreMode,
+    toggleExplore,
+    setEditorMode,
+    onDemoEnteredV54
+  ]);
+
   function exportPlan() {
               const blob = new Blob(
                 [JSON.stringify(plan, null, 2)],
@@ -517,6 +572,13 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
           <details className="techuvo-mobile-menu-v52">
             <summary>Menu ☰</summary>
             <div className="techuvo-mobile-menu-content-v52">
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                void toggleFullscreenV53();
+              }}>
+                {fullscreenV53?"Exit fullscreen":"Enter fullscreen"}
+              </button>
+
               <button onClick={event=>{
                 event.currentTarget.closest("details")?.removeAttribute("open");
                 onNewConcept();
@@ -1460,6 +1522,7 @@ type TechuvoDesignCategory =
 
 export default function ArchitectWorkspace() {
   const [showPrebuilts, setShowPrebuilts] = useState(false);
+  const [launchDemoV54,setLaunchDemoV54] = useState(false);
   const [designCategory, setDesignCategory] =
     useState<TechuvoDesignCategory>(() => {
       const value = localStorage.getItem("techuvo-architect-active-category-v1");
@@ -1479,6 +1542,84 @@ export default function ArchitectWorkspace() {
 
     const projects = readStoredProjects();
     const stored = projects[designCategory];
+
+    // First-time visitors only. Existing projects and generated
+    // handoffs always retain priority over the demo startup.
+    const existingProjectV54 = Object.values(projects).some(
+      value=>isWorkspacePlan(value)
+    );
+
+    const emptyPlanV54 =
+      currentPlan.name === "Untitled Residence" &&
+      currentPlan.walls.length === 0 &&
+      currentPlan.openings.length === 0 &&
+      !(currentPlan.spaces?.length) &&
+      !(currentPlan.sceneObjects?.length) &&
+      !(currentPlan.levels?.some(level=>
+        level.walls.length ||
+        level.openings.length ||
+        level.spaces?.length ||
+        level.staircases?.length
+      ));
+
+    if(
+      !incomingId &&
+      !existingProjectV54 &&
+      emptyPlanV54 &&
+      !localStorage.getItem("techuvo-demo-started-v54")
+    ) {
+      try {
+        const demo=createConstructedTemplate("agricultural");
+        const issues=validateConstructedPlan(demo);
+
+        if(issues.length)throw new Error(issues.join("; "));
+
+        // Preserve the original empty workspace.
+        projects[designCategory]=currentPlan;
+        projects.agricultural=demo;
+
+        localStorage.setItem(
+          TECHUVO_PROJECT_KEY,
+          JSON.stringify(projects)
+        );
+        localStorage.setItem(
+          TECHUVO_ACTIVE_KEY,
+          "agricultural"
+        );
+        localStorage.setItem(
+          "techuvo-demo-started-v54",
+          "1"
+        );
+
+        useArchitectStore.setState({
+          plan:demo,
+          past:[],
+          future:[],
+          selectedWallId:null,
+          selectedOpeningId:null,
+          selectedObjectId:null,
+          selectedSpaceId:null,
+          activeTool:"select",
+          editorMode:"3d"
+        });
+
+        setDesignCategory("agricultural");
+
+        // Phones enter the immersive experience automatically.
+        // Desktop retains its professional workspace.
+        if(window.matchMedia("(pointer:coarse)").matches) {
+          setLaunchDemoV54(true);
+        }
+
+        console.info("[TECHUVO V54 DEMO]",demo.name);
+
+        return;
+
+      } catch(error) {
+        console.warn("Demo startup skipped:",error);
+      }
+    }
+
 
     if (isWorkspacePlan(stored)) {
       useArchitectStore.setState({
@@ -1503,6 +1644,8 @@ export default function ArchitectWorkspace() {
           if (id !== designCategory && switchCategoryTemplate(id)) setDesignCategory(id);
         }}
         onNewConcept={() => setShowPrebuilts(true)}
+        launchDemoV54={launchDemoV54}
+        onDemoEnteredV54={()=>setLaunchDemoV54(false)}
       />
       {showPrebuilts && <PrebuiltDesignGallery
         onClose={() => setShowPrebuilts(false)}
@@ -1552,10 +1695,18 @@ export default function ArchitectWorkspace() {
               plan: next, past: [], future: [],
               selectedWallId: null, selectedOpeningId: null,
               selectedObjectId: null, selectedSpaceId: null,
-              activeTool: "select", editorMode: "split",
+              activeTool: "select",
+              editorMode: window.matchMedia(
+                "(pointer:coarse)"
+              ).matches ? "3d" : "split",
             });
             setDesignCategory(nextCategory);
             setShowPrebuilts(false);
+
+            if(window.matchMedia("(pointer:coarse)").matches) {
+              setLaunchDemoV54(true);
+            }
+
           } catch (error) {
             window.alert("Could not generate design: " + String(error));
           }
