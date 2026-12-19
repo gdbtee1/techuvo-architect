@@ -1,3 +1,5 @@
+import LightingStudioV8016B45
+  from "./LightingStudioV8016B45";
 import type {RenderExportPresetV774} from '../../../engine/render/renderQualityV774';
 import { resolvedSiteVisualsV75, type SiteDisplayModeV75, type SiteVisualSettingsV75 } from '../../../engine/site/siteVisualsV75';
 import { useEffect, useMemo, useState } from 'react';
@@ -62,6 +64,11 @@ export default function SiteControlsV74({onCapture,capturing,captureStatus,displ
           <option value="render">Render — no grid or lot guides</option>
         </select>
       </label>
+      <LightingStudioV8016B45
+        visuals={visuals}
+        onChange={applyVisuals}
+      />
+
       <label style={labelStyle}>Site environment
         <select aria-label="Site environment preset" value={site.preset}
           onChange={e=>apply({preset:e.target.value as SitePresetV74})} style={inputStyle}>
@@ -223,7 +230,20 @@ export default function SiteControlsV74({onCapture,capturing,captureStatus,displ
       <div style={{fontSize:10,color:'#71868d',lineHeight:1.5}}>Building move/rotation and paid render credits are not enabled until scene physics and backend settlement are connected.</div>
     </div>}
   </div>;
-  const portalTarget=focusDockedV8052 && typeof document!=='undefined'
-    ? document.getElementById('techuvo-v8052-site-slot') : null;
-  return portalTarget ? createPortal(controls,portalTarget) : controls;
+  const [portalTargetV44F,setPortalTargetV44F] =
+    useState<HTMLElement | null>(null);
+
+  useEffect(()=>{
+    const target = focusDockedV8052
+      ? document.getElementById('techuvo-v8052-site-slot')
+      : null;
+
+    setPortalTargetV44F(previous =>
+      previous === target ? previous : target
+    );
+  });
+
+  return focusDockedV8052 && portalTargetV44F
+    ? createPortal(controls,portalTargetV44F)
+    : null;
 }

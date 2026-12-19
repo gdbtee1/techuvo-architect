@@ -1,3 +1,5 @@
+import WallJunctionsV8016B38 from "./WallJunctionsV8016B38";
+import {wallCoreFinishV34} from "../../engine/lighting/wallFinishContinuityV8016B34";
 import {finishUsesWallFacesV8016B5} from '../../engine/geometry/floorFinishBoundsV8016B5';
 import type {FloorRect} from "../../engine/geometry/stairOpeningGeometry";
 import {isFloorVoidV73B} from "../../engine/geometry/levelCutoutParityV53";
@@ -94,7 +96,7 @@ function LevelWall({
                     args={[width + 0.002, height, wall.thickness]}
                   />
                   <ArchitecturalSurfaceMaterial
-                    finish={wall.materialId ?? "plaster-white"}
+                    finish={wallCoreFinishV34(wall)}
                     width={width}
                     height={height}
                   />
@@ -154,11 +156,18 @@ function LevelWall({
               args={[block.width, block.height, block.thickness]}
             />
             <ArchitecturalSurfaceMaterial
-              finish={wall.materialId ?? "plaster-white"}
+              finish={wallCoreFinishV34(wall)}
               width={block.width}
               height={block.height}
             />
-            <WallSideFinishesV73O wall={wall} width={block.width} height={block.height} depth={block.thickness}/>
+            <WallSideFinishesV73O
+              wall={wall}
+              width={block.width}
+              height={block.height}
+              depth={block.thickness}
+              sectionX={block.x}
+              sectionY={block.y}
+            />
           </mesh>
 
           <RigidBody type="fixed" colliders={false}>
@@ -224,6 +233,7 @@ function Slab({space,elevation,openings,linkedOpenings,levelId,editable,finish,r
         height={2*(space.floor.scale||1)}
         side={THREE.DoubleSide}
         tint={space.floor.color}
+        surfaceFinishV27={space.floor.surfaceFinishV27}
         worldUV floorSurface
       />
     </mesh>}
@@ -243,6 +253,11 @@ function LevelShell({plan,level,editable,hideSlabVisuals=false}:{plan:FloorPlan;
       elevation={assembly.elevation} openings={assembly.cutouts.legacy} linkedOpenings={assembly.cutouts.linked}
       wallMasks={finishUsesWallFacesV8016B5(region.space)?assembly.finishMasks:[]} levelId={level.id} editable={editable} finish={level.slabFinishV44} hideVisuals={hideSlabVisuals}/>
       </group>) }
+    <WallJunctionsV8016B38
+      walls={level.walls}
+      openings={level.openings}
+      elevation={level.elevation}
+    />
     {level.walls.map(w=><group key={w.id} name={`v72:inactive-wall:${level.id}:${w.id}`}>
       <LevelWall wall={w} openings={level.openings} elevation={level.elevation}/>
     </group>)}

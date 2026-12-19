@@ -131,7 +131,8 @@ function LandingInfillV54({triangles,level}:{triangles:TriangleV24[];level:Build
   {upperFloor?.floor&&<mesh geometry={topping} position={[0,.035,0]} receiveShadow>
     <ArchitecturalSurfaceMaterial finish={upperFloor.floor.materialId}
       width={2*(upperFloor.floor.scale||1)} height={2*(upperFloor.floor.scale||1)}
-      side={THREE.DoubleSide} tint={upperFloor.floor.color} worldUV floorSurface/>
+      side={THREE.DoubleSide} tint={upperFloor.floor.color}
+      surfaceFinishV27={upperFloor.floor.surfaceFinishV27} worldUV floorSurface/>
   </mesh>}
   <RigidBody type="fixed" colliders={false}>
    <TrimeshCollider args={[collision[0],collision[1]]}/>

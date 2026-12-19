@@ -135,7 +135,20 @@ export default function ExteriorPlatformControlsV76({focusDockedV8052=false}:{fo
       <div style={{fontSize:10,lineHeight:1.5,color:'#677c82'}}>V80.3: direct 3D move and corner resize for user-created rectangular platforms. Roof connections, stairs, railings and structural engineering are not verified.</div>
     </div>}
   </div>;
-  const portalTarget=focusDockedV8052 && typeof document!=='undefined'
-    ? document.getElementById('techuvo-v8052-porch-slot') : null;
-  return portalTarget ? createPortal(controls,portalTarget) : controls;
+  const [portalTargetV44F,setPortalTargetV44F] =
+    useState<HTMLElement | null>(null);
+
+  useEffect(()=>{
+    const target = focusDockedV8052
+      ? document.getElementById('techuvo-v8052-porch-slot')
+      : null;
+
+    setPortalTargetV44F(previous =>
+      previous === target ? previous : target
+    );
+  });
+
+  return focusDockedV8052 && portalTargetV44F
+    ? createPortal(controls,portalTargetV44F)
+    : null;
 }

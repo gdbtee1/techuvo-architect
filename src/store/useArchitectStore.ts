@@ -1,3 +1,4 @@
+import {isSurfaceFinishV27} from "../engine/lighting/surfaceFinishV8016B27";
 import {approximateOverlapAreaV67B,polygonAreaV67B} from '../engine/geometry/floorRegionsV67B';
 import {triangulateFloorRegionV54} from '../engine/geometry/stairConstructionV54';
 import {reconcileStairSlabsV796} from "../engine/validation/reconcileStairSlabsV796";
@@ -141,6 +142,9 @@ interface ArchitectState {
   selectFloorRoom: (room: { id: string; points: Point2D[]; area: number }) => void;
   selectSpace: (id: string | null) => void;
   updateFloorMaterial: (materialId: import("../types/architecture").FloorMaterialId, all?: boolean) => void;
+  updateSurfaceFinishV27: (
+    finish: import("../types/architecture").SurfaceFinishV27
+  ) => void;
 
   addSceneObject: (
     assetId: SceneAssetId,
@@ -191,7 +195,7 @@ interface ArchitectState {
 
   selectedOpeningId: string | null;
   selectOpening: (id: string | null) => void;
-  updateOpening: (id: string, changes: Partial<Pick<Opening, "offset" | "width" | "height" | "sillHeight" | "trimProfile" | "trimFinish" | "doorFinish" | "glazing" | "windowDivisions" | "shapePoints">>) => boolean;
+  updateOpening: (id: string, changes: Partial<Pick<Opening, "offset" | "width" | "height" | "sillHeight" | "trimProfile" | "trimFinish" | "doorFinish" | "doorDesignV48" | "glazing" | "windowDivisions" | "shapePoints">>) => boolean;
   deleteOpening: (id: string) => void;
 
   deleteSelectedWall: () => void;
@@ -1070,6 +1074,45 @@ deleteManualFloorV63: (id) => set(state=>{
       return {past:[...state.past,state.plan].slice(-50),future:[],
         plan:synchronizeActiveLevel({...state.plan,spaces:[...(state.plan.spaces??[]),created],updatedAt:new Date().toISOString()}),
         selectedSpaceId:created.id,selectedStairId:null,selectedWallId:null,selectedOpeningId:null,selectedObjectId:null,selectedBuildingSurfaceV44:null,activeTool:"select"};
+    }),
+
+    updateSurfaceFinishV27: (finish) => set(state => {
+      if (!isSurfaceFinishV27(finish)) return state;
+
+      const selected = state.plan.spaces?.find(
+        space => space.id === state.selectedSpaceId
+      );
+
+      if (!selected ||
+          selected.floor.materialId === "pool-water")
+        return state;
+
+      if (
+        (selected.floor.surfaceFinishV27 ?? "original")
+        === finish
+      ) return state;
+
+      const spaces = (state.plan.spaces ?? []).map(space =>
+        space.id === selected.id
+          ? {
+              ...space,
+              floor: {
+                ...space.floor,
+                surfaceFinishV27: finish
+              }
+            }
+          : space
+      );
+
+      return {
+        past: [...state.past,state.plan].slice(-50),
+        future: [],
+        plan: synchronizeActiveLevel({
+          ...state.plan,
+          spaces,
+          updatedAt: new Date().toISOString()
+        })
+      };
     }),
 
     updateFloorMaterial: (materialId, all=false) => set(state => {

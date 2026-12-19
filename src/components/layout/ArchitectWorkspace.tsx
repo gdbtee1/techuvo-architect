@@ -1,3 +1,4 @@
+import "./TechuvoWorkspaceV8016B44A.css";
 import TechuvoMasterCatalog from "../generation/TechuvoMasterCatalog";
 import "./TechuvoIPadFoundation.css";
 import RoofDesigner from "../editor/RoofDesigner";
@@ -166,7 +167,10 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
   // TECHUVO_CONTEXTUAL_TOOLS_V3
   // TECHUVO_COORDINATED_EDITOR_V1
   const [activeEditorPanel, setActiveEditorPanel] =
-    useState<"tool" | "furnishings" | "roof" | null>(null);
+    useState<"tool" | "furnishings" | "roof" | "landscape" | null>(null);
+
+  const [landscapeSectionV44F,setLandscapeSectionV44F] =
+    useState<"landscape" | "porch">("landscape");
 
   const toolPanelOpen = activeEditorPanel === "tool";
 
@@ -462,6 +466,19 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
             aria-pressed={!userModeV80 && !exploreMode && activeEditorPanel === "roof"}
             title="Roof: modify roof geometry and material"
             onClick={() => { setGuideModeV802(false); setUserModeV80(false); if (exploreMode) toggleExplore(); setActiveEditorPanel("roof"); if (editorMode === "2d") setEditorMode("split"); }}>Roof</button>
+
+          <button type="button"
+            className={!userModeV80 && !exploreMode && activeEditorPanel === "landscape" ? "active" : ""}
+            aria-pressed={!userModeV80 && !exploreMode && activeEditorPanel === "landscape"}
+            title="Landscape: edit scenery, terrain and exterior features"
+            onClick={() => {
+              setGuideModeV802(false);
+              setUserModeV80(false);
+              if (exploreMode) toggleExplore();
+              setLandscapeSectionV44F("landscape");
+              setActiveEditorPanel("landscape");
+              setEditorMode("3d");
+            }}>Landscape</button>
           <button type="button" className={guideModeV802 ? "active" : ""}
             aria-pressed={guideModeV802}
             title="Guide: interactive design walkthroughs"
@@ -690,7 +707,7 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
               <span>
                 {activeEditorPanel === "furnishings"
                   ? "FURNISHINGS"
-                  : activeEditorPanel === "roof" ? "ROOF DESIGNER" : "DESIGN TOOL"}
+                  : activeEditorPanel === "roof" ? "ROOF DESIGNER" : activeEditorPanel === "landscape" ? "LANDSCAPE" : "DESIGN TOOL"}
               </span>
               <button
                 type="button"
@@ -701,7 +718,35 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
               </button>
             </div>
 
-            {activeEditorPanel === "roof" ? <RoofDesigner /> : activeEditorPanel === "furnishings" ? (
+            {activeEditorPanel === "roof" ? (
+      <div className="techuvo-roof-workspace-v44a">
+        <RoofDesigner />
+      </div>
+    ) : activeEditorPanel === "landscape" ? (
+      <div className="techuvo-landscape-workspace-v44f">
+
+        <div className="techuvo-landscape-tabs-v44f">
+          <button type="button"
+            aria-pressed={landscapeSectionV44F === "landscape"}
+            onClick={()=>setLandscapeSectionV44F("landscape")}>
+            Scene &amp; terrain
+          </button>
+
+          <button type="button"
+            aria-pressed={landscapeSectionV44F === "porch"}
+            onClick={()=>setLandscapeSectionV44F("porch")}>
+            Porches &amp; patios
+          </button>
+        </div>
+
+        {!userModeV80 && (
+          landscapeSectionV44F === "landscape"
+            ? <div id="techuvo-v8052-site-slot" />
+            : <div id="techuvo-v8052-porch-slot" />
+        )}
+
+      </div>
+    ) : activeEditorPanel === "furnishings" ? (
               <div className="techuvo-furnishings-content">
                 <FurnitureCatalog />
                 <DownloadedObjectsCatalog />
@@ -776,8 +821,10 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
               {userToolV80Active==='materials' && <div className="techuvo-v8052-tip">Select a wall, window or finish in the model. The object inspector contains the available materials.</div>}
               {['rooms','walls','door','window','stairs'].includes(userToolV80Active??'') &&
                 <div className="techuvo-v8052-tip">Use the floor plan to place and adjust elements. The 3D view updates from the same validated model.</div>}
-              <div id="techuvo-v8052-site-slot" className="techuvo-v8052-widget-slot" aria-label="Site settings" />
-              <div id="techuvo-v8052-porch-slot" className="techuvo-v8052-widget-slot" aria-label="Porch settings" />
+              {(activeEditorPanel !== "landscape" || userModeV80) && <>
+                <div id="techuvo-v8052-site-slot" className="techuvo-v8052-widget-slot" aria-label="Site settings" />
+                <div id="techuvo-v8052-porch-slot" className="techuvo-v8052-widget-slot" aria-label="Porch settings" />
+              </>}
             </aside>
           )}
         </div>
@@ -863,7 +910,11 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
                 editorMode === "split") && (
                   <div className="techuvo-viewport-pane techuvo-viewport-pane--model">
                     <Residential3D explore={exploreMode}
-                      userToolFocusV8052={userModeV80 ? userToolV80Active : null}
+                      userToolFocusV8052={
+                        userModeV80 ? userToolV80Active :
+                        !exploreMode && activeEditorPanel === "landscape"
+                          ? landscapeSectionV44F : null
+                      }
                       directWallEditV804={userModeV80 && userToolV80Active==='walls'} />
                   </div>
                 )}

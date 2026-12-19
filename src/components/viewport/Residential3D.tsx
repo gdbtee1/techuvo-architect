@@ -1,3 +1,13 @@
+import MobileWalkControlsV51 from "./MobileWalkControlsV51";
+import {Suspense} from "react";
+// TECHUVO_ROOF_LOADING_ISOLATION_V46B
+import {resolveLightingStudioV45}
+  from "../../engine/lighting/lightingStudioV8016B45";
+import WallJunctionsV8016B38 from "./WallJunctionsV8016B38";
+import {wallCoreFinishV34} from "../../engine/lighting/wallFinishContinuityV8016B34";
+import AdaptiveResolutionV8016B30 from "./AdaptiveResolutionV8016B30";
+import PerformanceProfilerV8016B29 from "./PerformanceProfilerV8016B29";
+import WindowDaylightV8016B24 from "./WindowDaylightV8016B24";
 import {floorColorAuditV8016B16,floorSelectionVisibleV8016B16} from "../../engine/lighting/floorColorAuditV8016B16";
 import {finishUsesWallFacesV8016B5} from '../../engine/geometry/floorFinishBoundsV8016B5';
 import {DEFAULT_RENDER_PRESET_V774,type RenderExportPresetV774} from '../../engine/render/renderQualityV774';
@@ -58,7 +68,7 @@ import {resolveVisualQualityV77, type VisualQualityV77} from '../../engine/light
 import ArchitecturalBaseboardsV45 from "./ArchitecturalBaseboardsV45";
 /* TECHUVO CAMERA FRAMING V2 */
 import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { detectPlanarRooms } from "../../engine/geometry/planarRooms";
 import {compileLevelSlabAssemblyV73P} from "../../engine/geometry/slabConstructionV73P";
@@ -170,9 +180,16 @@ function ArchitecturalWall({
         receiveShadow
       >
         <boxGeometry args={[width, height, wall.thickness]} />
-        <ArchitecturalSurfaceMaterial finish={wall.materialId ?? "plaster-white"}
+        <ArchitecturalSurfaceMaterial finish={wallCoreFinishV34(wall)}
           width={width} height={height} selected={selected} />
-        <WallSideFinishesV73O wall={wall} width={width} height={height} depth={wall.thickness}/>
+        <WallSideFinishesV73O
+          wall={wall}
+          width={width}
+          height={height}
+          depth={wall.thickness}
+          sectionX={x}
+          sectionY={bottom+height/2}
+        />
       </mesh>
     );
   }
@@ -203,6 +220,7 @@ function ArchitecturalWall({
             height={opening.height}
             disableInteraction={edit3D}
             finish={opening.doorFinish}
+            design={opening.doorDesignV48 ?? "classic"}
           />
         </group>
       );
@@ -377,7 +395,7 @@ function ArchitecturalWall({
                   args={[width + 0.002, height, wall.thickness]}
                 />
                 <ArchitecturalSurfaceMaterial
-                  finish={wall.materialId ?? "plaster-white"}
+                  finish={wallCoreFinishV34(wall)}
                   width={width}
                   height={height}
                   selected={selected}
@@ -464,6 +482,8 @@ function ArchitecturalFloor({
         color="#ffffff"
         map={colorMap}
         envMapIntensity={audit==="no-env"?0:1}
+        fog={audit!=="no-fog" && audit!=="no-fog-tone"}
+        toneMapped={audit!=="no-tone" && audit!=="no-fog-tone"}
         normalMap={audit==="no-normal"?null:normalMap}
         normalScale={new THREE.Vector2(0.65, 0.65)}
         roughnessMap={roughnessMap}
@@ -506,6 +526,9 @@ function WalkthroughController({
   >(null);
 
   const keys = useRef(new Set<string>());
+
+  // TECHUVO_TOUCH_WALK_V51
+  const touchMoveV51 = useRef({x:0,z:0});
   // Right-mouse drag is free-look while the edit panel remains selectable.
   // No second camera/controller/collider is ever created for this mode.
   const freeLookHeldV73M = useRef(false);
@@ -525,8 +548,16 @@ function WalkthroughController({
   // The previous split effects could permanently skip collider creation when
   // the first room was not yet available. Only reinitialize when switching
   // properties, NOT for active editing level changes or ordinary wall edits.
-  useEffect(() => {
+  // TECHUVO_CAMERA_INITIALIZATION_V8016B37
+  useLayoutEffect(() => {
     const heldKeys = keys.current;
+    // TECHUVO_PLAYER_LIFECYCLE_V42
+    console.warn("[V42 PLAYER INITIALIZED]", {
+      project: plan.id,
+      level: plan.activeLevelId,
+      previousCamera: camera.position.toArray()
+    });
+
     const spawn = pickWalkthroughSpawn(plan, walls);
     spawnRef.current = spawn;
     const cameraHeight = spawn.elevation + 1.7;
@@ -539,6 +570,7 @@ function WalkthroughController({
     velocityY.current = 0;
     camera.quaternion.setFromEuler(new THREE.Euler(0, spawn.yaw, 0, "YXZ"));
     camera.updateProjectionMatrix();
+    camera.updateMatrixWorld(true);
 
     const controller = world.createCharacterController(0.01);
     controller.enableAutostep(0.32, 0.18, true);
@@ -565,6 +597,11 @@ function WalkthroughController({
       colliderRef.current = null;
       spawnRef.current = null;
       heldKeys.clear();
+      console.warn("[V42 PLAYER DESTROYED]", {
+        project: plan.id,
+        camera: camera.position.toArray()
+      });
+
       world.removeCharacterController(controller);
       world.removeCollider(collider, true);
     };
@@ -589,6 +626,37 @@ function WalkthroughController({
         new THREE.Euler(pitch.current, yaw.current, 0, "YXZ"),
       );
     }
+
+    function onTouchWalkV51(event: Event) {
+      const detail = (event as CustomEvent<{
+        kind: "move" | "look";
+        x: number;
+        y: number;
+      }>).detail;
+
+      if (!detail || !editing ||
+          useSlabCutDrawV73Q3.getState().draft) {
+        touchMoveV51.current = {x:0,z:0};
+        return;
+      }
+
+      if (!Number.isFinite(detail.x) ||
+          !Number.isFinite(detail.y)) return;
+
+      if (detail.kind === "move") {
+        touchMoveV51.current = {
+          x: Math.max(-1, Math.min(1, detail.x)),
+          z: Math.max(-1, Math.min(1, detail.y))
+        };
+      } else if (detail.kind === "look") {
+        updateLook(detail.x, detail.y);
+      }
+    }
+
+    window.addEventListener(
+      "techuvo:touch-walk-v51",
+      onTouchWalkV51
+    );
 
     function onMouseMove(event: MouseEvent) {
       // V73Q5 drone controls the shared render camera during contextual cut review.
@@ -632,6 +700,40 @@ function WalkthroughController({
     }
 
     function onKeyDown(event: KeyboardEvent) {
+
+      // TECHUVO_WALK_INPUT_AUDIT_V46B
+      if (
+        new URLSearchParams(window.location.search)
+          .get("walkAudit") === "on" &&
+        ["KeyW","KeyA","KeyS","KeyD"].includes(event.code) &&
+        !event.repeat
+      ) {
+        const locked = document.pointerLockElement === element;
+
+        const typing = isFormFieldV73M(event.target) ||
+          isFormFieldV73M(document.activeElement);
+
+        const shortcut =
+          event.ctrlKey || event.metaKey || event.altKey;
+
+        console.info("[V46 WALK INPUT]", {
+          key:event.code,
+          editing,
+          pointerLocked:locked,
+          typing,
+          shortcut,
+          slabDraftActive:Boolean(
+            useSlabCutDrawV73Q3.getState().draft
+          ),
+          accepted:canCaptureNavigationKeyV73M(event.code,{
+            editing,
+            pointerLocked:locked,
+            typing,
+            shortcut
+          })
+        });
+      }
+
       // V73Q5: Slab Cut plan AND drone modes own WASD; never move the character.
       if (useSlabCutDrawV73Q3.getState().draft) {
         pressed.clear(); return;
@@ -654,6 +756,7 @@ function WalkthroughController({
     function clearNavigation() {
       pressed.clear();
       lookHeld.current = false;
+      touchMoveV51.current = {x:0,z:0};
     }
 
     function onUnlock() {
@@ -661,7 +764,7 @@ function WalkthroughController({
     }
 
     function onClick() {
-      if (editing) return;
+      if (editing || window.matchMedia("(pointer: coarse)").matches) return;
       if (document.pointerLockElement !== element) {
         void element.requestPointerLock().catch(() => {});
       }
@@ -683,6 +786,11 @@ function WalkthroughController({
     window.addEventListener("blur", clearNavigation);
     document.addEventListener("pointerlockchange", onUnlock);
     return () => {
+      window.removeEventListener(
+        "techuvo:touch-walk-v51",
+        onTouchWalkV51
+      );
+      touchMoveV51.current = {x:0,z:0};
       element.removeEventListener("click", onClick);
       element.removeEventListener("pointerdown", onViewportDown, true);
       element.removeEventListener("mousedown", onSecondaryDown, true);
@@ -702,7 +810,9 @@ function WalkthroughController({
   useFrame((_, delta) => {
     // V73Q5: Freeze the sole Rapier player while plan/drone editor owns the camera.
     if (useSlabCutDrawV73Q3.getState().draft) {
-      keys.current.clear(); velocityY.current=0; return;
+      keys.current.clear();
+      touchMoveV51.current = {x:0,z:0};
+      velocityY.current=0; return;
     }
     const controller = controllerRef.current;
     const collider = colliderRef.current;
@@ -715,7 +825,11 @@ function WalkthroughController({
 
     const navigationActiveV73M = editing || document.pointerLockElement === gl.domElement;
     const intentV73M = navigationIntentV73M(keys.current, navigationActiveV73M);
-    movement.set(intentV73M.x, 0, intentV73M.z);
+    movement.set(
+      intentV73M.x + (editing ? touchMoveV51.current.x : 0),
+      0,
+      intentV73M.z + (editing ? touchMoveV51.current.z : 0)
+    );
     // Keyboard look also works without pointer capture, e.g. on a trackpad.
     if (navigationActiveV73M && (
       keys.current.has("ArrowLeft") || keys.current.has("ArrowRight") ||
@@ -837,6 +951,12 @@ function WalkthroughController({
     let position = collider.translation();
     if (position.y < -3 || !Number.isFinite(position.y) ||
         !Number.isFinite(position.x) || !Number.isFinite(position.z)) {
+      console.warn("[V42 PHYSICS RECOVERY]", {
+        x: position.x,
+        y: position.y,
+        z: position.z
+      });
+
       const safe = spawnRef.current;
       if (safe) {
         const recovered = {
@@ -898,7 +1018,7 @@ function CameraController({
     return () => window.removeEventListener("techuvo:furniture-drag", onFurnitureDrag);
   }, []);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const d = Math.max(radius, 4);
 
     const target = new THREE.Vector3(
@@ -934,6 +1054,8 @@ function CameraController({
       controls.current.target.copy(target);
       controls.current.update();
     }
+
+    camera.updateMatrixWorld(true);
   }, [
     camera,
     view,
@@ -1060,7 +1182,8 @@ const geometry = useMemo(() =>
       </mesh>}
       <ArchitecturalSurfaceMaterial finish={space.floor.materialId}
         width={2 * (space.floor.scale || 1)} height={2 * (space.floor.scale || 1)}
-        side={THREE.DoubleSide} tint={space.floor.color} worldUV floorSurface />
+        side={THREE.DoubleSide} tint={space.floor.color}
+        surfaceFinishV27={space.floor.surfaceFinishV27} worldUV floorSurface />
     </mesh>
   );
 }
@@ -1323,12 +1446,23 @@ function ResidentialScene({
       <SkyAtmosphereV772 site={siteV772} realistic={qualityV77.realistic}
         reflections={qualityV77.reflections} />
       {qualityV77.interiorLights && <RoomLightingV45 plan={plan} enabled />}
+      <PerformanceProfilerV8016B29 />
+      <AdaptiveResolutionV8016B30 enabled={explore} />
+
+      <WindowDaylightV8016B24
+        plan={plan}
+        enabled={qualityV77.realistic && (
+          explore || Boolean(skyVisualsV772.lightingStudioV45)
+        )}
+      />
       {qualityV77.reflections && siteV772.preset==='studio' && <PbrReflectionProbeV45 enabled />}
 
 
       <group name="v72:roof-assembly">
+<Suspense fallback={null}>
       <ReactiveBuildingRoofV10 plan={plan} visible={!droneCutawayV73Q5 && (explore || view === "exterior")} fallback={isMultiRoofPlan(plan) ? <TemplateMultiRoof3D plan={plan} visible={!droneCutawayV73Q5 && (explore || view === "exterior")} /> : <ArchitecturalRoof plan={plan} visible={!droneCutawayV73Q5 && (explore || view === "exterior")} />} />
-      </group>
+      </Suspense>
+</group>
       {/* TECHUVO_TEMPLATE_EXTERIOR_FEATURES_V4 */}
       <TemplateExteriorFeatures3D plan={plan} showSelection={displayModeV75!=='render' && !explore}
         selectable={!explore||edit3D} directEditable={!explore&&displayModeV75!=='render'} />
@@ -1483,6 +1617,10 @@ function ResidentialScene({
         </group>)}
 
       <group position={[0, plan.levels?.find(level => level.id === plan.activeLevelId)?.elevation ?? 0, 0]}>
+      <WallJunctionsV8016B38
+        walls={walls}
+        openings={openings}
+      />
       {walls.map((wall) => (
         <group key={wall.id} name={`v72:active-wall:${plan.activeLevelId}:${wall.id}`}>
         <ArchitecturalWall
@@ -1730,7 +1868,21 @@ export default function Residential3D({
     return ()=>window.removeEventListener('techuvo:v804:wall-status',receive);
   },[]);
   const [lightingQuality,setLightingQuality] = useState<LightingQualityV45>('balanced');
-  const qualityV77 = resolveVisualQualityV77(explore,displayModeV75,lightingQuality);
+  const baseQualityV45 = resolveVisualQualityV77(
+    explore,displayModeV75,lightingQuality
+  );
+
+  const savedLightingV45 = useArchitectStore(
+    state => state.plan.siteV74?.visualsV75?.lightingStudioV45
+  );
+
+  const exposureScaleV45 =
+    resolveLightingStudioV45(savedLightingV45).exposureScale;
+
+  const qualityV77 = useMemo(()=>({
+    ...baseQualityV45,
+    exposure:baseQualityV45.exposure * exposureScaleV45
+  }),[baseQualityV45,exposureScaleV45]);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const [exportPresetV774,setExportPresetV774]=useState<RenderExportPresetV774>(DEFAULT_RENDER_PRESET_V774);
   const captureV74=useRef<null|(()=>Promise<Blob>)>(null);
@@ -1799,6 +1951,10 @@ export default function Residential3D({
     setEdit3D(true);
   }
   function startNavigation() {
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      enterEdit3D();
+      return;
+    }
     const canvas = canvasRef.current;
     if (canvas && document.pointerLockElement !== canvas) {
       void canvas.requestPointerLock().catch(() => {
@@ -1831,7 +1987,20 @@ export default function Residential3D({
       <Canvas
         shadows={{ type: THREE.PCFSoftShadowMap }}
         dpr={[1, 2]}
-        camera={{ fov: 55, near: 0.05, far: 500 }}
+        camera={{
+          fov: 55,
+          near: (() => {
+            const mode = new URLSearchParams(
+              window.location.search
+            ).get("depthAudit");
+
+            if (mode === "medium") return 0.15;
+            if (mode === "precision") return 0.30;
+
+            return 0.05;
+          })(),
+          far: 500
+        }}
         onCreated={({ gl }) => {
           gl.toneMapping = THREE.ACESFilmicToneMapping;
           gl.toneMappingExposure = qualityV77.exposure;
@@ -1902,16 +2071,21 @@ export default function Residential3D({
         <VisualQualityControllerV77 quality={qualityV77} />
         <RenderCaptureBridgeV74 callbackRef={captureV74} exportPresetV774={exportPresetV774} qualityV77={qualityV77} />
       </Canvas>
+      {explore && edit3D && !slabCut3DDraftV73Q3 &&
+        <MobileWalkControlsV51 />}
       {directWallEditV804&&!explore&&<div role="status" aria-live="polite" style={{position:'absolute',left:12,bottom:62,zIndex:95,
         background:'rgba(248,254,255,.94)',border:'1px solid #8ad4db',color:'#24545e',padding:'8px 12px',fontSize:12,
         maxWidth:360,pointerEvents:'none'}}>
         {wallFeedbackV804||'USER · WALL EDIT · Select a wall in 3D, then drag either cyan endpoint. Escape cancels.'}
       </div>}
-      {!walking && <ExteriorPlatformControlsV76 focusDockedV8052={userToolFocusV8052==='porch'}/>}
+      <div className="techuvo-site-overlays-v44a"
+        style={{display:"contents"}}>
+      {!walking && userToolFocusV8052==='porch' && <ExteriorPlatformControlsV76 focusDockedV8052={userToolFocusV8052==='porch'}/>}
       {!walking && <SiteControlsV74 focusDockedV8052={userToolFocusV8052==='landscape'} onCapture={capturePreviewV74}
         capturing={capturingV74} captureStatus={captureStatusV74}
         exportPresetV774={exportPresetV774} onExportPresetV774={setExportPresetV774}
         displayModeV75={displayModeV75} onDisplayModeV75={setDisplayModeV75} />}
+      </div>
       {stairGhostFlagV73F && (!explore || edit3D) && <div style={{position:'absolute',bottom:14,left:12,zIndex:85,
         width:305,maxHeight:'55%',overflowY:'auto',pointerEvents:'auto',background:'rgba(255,255,255,.97)',
         color:'#20464b',border:'1px solid #83bfc7',padding:'10px 12px',fontSize:12,

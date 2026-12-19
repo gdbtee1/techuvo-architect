@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import type {SurfaceFinishV27} from "../../types/architecture";
 import * as THREE from "three";
 import {floorColorAuditV8016B16} from "../../engine/lighting/floorColorAuditV8016B16";
 import type { FloorMaterialId, WallMaterialId } from "../../types/architecture";
@@ -16,9 +18,10 @@ type Props = {
   tint?: string;
   worldUV?: boolean;
   floorSurface?: boolean;
+  surfaceFinishV27?: SurfaceFinishV27;
 };
 
-export default function ArchitecturalSurfaceMaterial({
+function ArchitecturalSurfaceMaterialInnerV42B({
   finish,
   width = 2,
   height = 2,
@@ -27,6 +30,7 @@ export default function ArchitecturalSurfaceMaterial({
   tint,
   worldUV = false,
   floorSurface = false,
+  surfaceFinishV27,
 }: Props) {
   const audit=floorColorAuditV8016B16(floorSurface,typeof window!=="undefined"?window.location.search:"");
   const isInstalled = installedPbrMaterials.some(
@@ -44,6 +48,11 @@ export default function ArchitecturalSurfaceMaterial({
         tint={tint}
         worldUV={worldUV}
         floorAudit={audit}
+        surfaceFinishV27={
+          floorSurface && finish !== "pool-water"
+            ? surfaceFinishV27
+            : undefined
+        }
       />
     );
   }
@@ -63,6 +72,11 @@ export default function ArchitecturalSurfaceMaterial({
         tint={tint}
         worldUV={worldUV}
         floorAudit={audit}
+        surfaceFinishV27={
+          floorSurface && finish !== "pool-water"
+            ? surfaceFinishV27
+            : undefined
+        }
       />
     );
   }
@@ -77,6 +91,41 @@ export default function ArchitecturalSurfaceMaterial({
       tint={tint}
       worldUV={worldUV}
         floorAudit={audit}
+        surfaceFinishV27={
+          floorSurface && finish !== "pool-water"
+            ? surfaceFinishV27
+            : undefined
+        }
     />
+  );
+}
+
+
+ // TECHUVO_MATERIAL_ISOLATION_V8016B42B
+ // Texture loading must not suspend the entire
+ // architectural scene or its player controller.
+
+export default function ArchitecturalSurfaceMaterial(
+  props: Props
+) {
+  return (
+    <Suspense
+      fallback={
+        <meshStandardMaterial
+          color={
+            props.selected
+              ? "#e8c58a"
+              : props.tint || "#d6d2cb"
+          }
+          roughness={0.85}
+          metalness={0}
+          side={props.side ?? THREE.FrontSide}
+        />
+      }
+    >
+      <ArchitecturalSurfaceMaterialInnerV42B
+        {...props}
+      />
+    </Suspense>
   );
 }

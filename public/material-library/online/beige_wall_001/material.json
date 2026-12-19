@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:beige_wall_001",
+  "name": "Beige Wall 001",
+  "provider": "Poly Haven",
+  "color": "material-library/online/beige_wall_001/color.jpg",
+  "normal": "material-library/online/beige_wall_001/normal.jpg",
+  "roughness": "material-library/online/beige_wall_001/roughness.jpg",
+  "installedAt": "2026-12-19T17:23:44.074932"
+}

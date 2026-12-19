@@ -1,3 +1,8 @@
+import {Suspense} from "react";
+// TECHUVO_ROOF_LOADING_ISOLATION_V46B
+// TECHUVO_COLLAPSIBLE_ROOF_V44C
+// TECHUVO_ROOF_SURFACE_AUDIT_V44
+import RoofSurfaceAuditV8016B44, {roofSurfaceAuditV44} from "./RoofSurfaceAuditV8016B44";
 // TECHUVO V41 — one connected building envelope with independently controlled
 // wall-owned roof areas. The visual preview never silently saves Auto Fit changes.
 import {useMemo,useEffect} from 'react';
@@ -25,8 +30,12 @@ function PbrV41({assetId,scale,tint,metal}:{assetId:string;scale:number;tint:str
 }
 function FinishV41({plan}:{plan:FloorPlan}){
   const pbr=ROOF_PBR_FINISHES.find(p=>p.id===plan.roof?.pbrMaterialId);
-  return pbr?<PbrV41 assetId={pbr.assetId} scale={pbr.scale} tint={pbr.tint} metal={!!pbr.metal}/>
-    :<RoofFallbackFinishV18 finish={plan.roof?.finish??'shingle-charcoal'}/>;
+  return pbr?<Suspense fallback={<meshStandardMaterial color="#70695f" roughness={0.85} metalness={0} side={THREE.DoubleSide}/>}>
+<PbrV41 assetId={pbr.assetId} scale={pbr.scale} tint={pbr.tint} metal={!!pbr.metal}/>
+</Suspense>
+    :<Suspense fallback={<meshStandardMaterial color="#70695f" roughness={0.85} metalness={0} side={THREE.DoubleSide}/>}>
+<RoofFallbackFinishV18 finish={plan.roof?.finish??'shingle-charcoal'}/>
+</Suspense>;
 }
 export default function RoofEnvelopePreviewV41({plan}:{plan:FloorPlan}){
   const updateRoof=useArchitectStore(s=>s.updateRoof);
@@ -47,9 +56,9 @@ export default function RoofEnvelopePreviewV41({plan}:{plan:FloorPlan}){
     updateRoof({areaOverrides:overrides,wingOverridesV41:wingOverrides});
   };
   return <group name="techuvo-v41-independent-roof-areas">
-    {assembly.roof&&<mesh geometry={assembly.roof} name="techuvo-v41-connected-roof" castShadow receiveShadow><FinishV41 plan={plan}/></mesh>}
+    {assembly.roof&&(roofSurfaceAuditV44()?<RoofSurfaceAuditV8016B44 geometry={assembly.roof}/>:<mesh geometry={assembly.roof} name="techuvo-v41-connected-roof" castShadow receiveShadow><FinishV41 plan={plan}/></mesh>)}
     {assembly.materialWallInfill.map((v,i)=><mesh key={`${i}-${v.finish}`} geometry={v.geometry} castShadow receiveShadow name="techuvo-v41-fitted-wall">
-      <ArchitecturalSurfaceMaterial finish={v.finish} width={5} height={4} side={THREE.DoubleSide} worldUV/>
+      {roofSurfaceAuditV44()?<meshBasicMaterial color="#e6a443" side={THREE.DoubleSide} toneMapped={false}/>:<ArchitecturalSurfaceMaterial finish={v.finish} width={5} height={4} side={THREE.DoubleSide} worldUV/>}
     </mesh>)}
     {assembly.upperFlashing&&<mesh geometry={assembly.upperFlashing} castShadow receiveShadow name="techuvo-v41-upper-wall-junction">
       <meshStandardMaterial color="#afb4b9" metalness={.24} roughness={.66} side={THREE.DoubleSide}/>
@@ -58,9 +67,36 @@ export default function RoofEnvelopePreviewV41({plan}:{plan:FloorPlan}){
       <meshStandardMaterial color="#697985" metalness={.64} roughness={.48} side={THREE.DoubleSide} polygonOffset polygonOffsetFactor={-1}/>
     </mesh>}
     {(assembly.resolution.requiresApproval||!assembly.report.accepted||assembly.wingV41.status==='v40-fallback'||universal.state!=='candidate-pass')&&<Html fullscreen style={{pointerEvents:'none'}}>
-      <div style={{position:'absolute',top:16,left:16,maxWidth:390,padding:'12px 14px',color:'#f8fafc',
-        background:'rgba(27,31,33,.96)',border:'1px solid #a1adae',fontFamily:'system-ui',fontSize:12,lineHeight:1.5,
-        boxShadow:'0 4px 16px rgba(0,0,0,.3)',pointerEvents:'auto'}}>
+      
+      <details
+        style={{
+          position:'absolute',
+          right:16,
+          bottom:16,
+          width:'max-content',
+          maxWidth:'min(350px, calc(100% - 32px))',
+          maxHeight:'45%',
+          overflowY:'auto',
+          padding:'9px 12px',
+          color:'#e7e9eb',
+          background:'rgba(35,38,42,.97)',
+          border:'1px solid #626870',
+          borderRadius:5,
+          fontFamily:'system-ui',
+          fontSize:12,
+          lineHeight:1.5,
+          pointerEvents:'auto'
+        }}
+      >
+        <summary style={{
+          cursor:'pointer',
+          fontWeight:700,
+          color:'#f0c478'
+        }}>
+          Roof validation · Review
+        </summary>
+        <div style={{paddingTop:10}}>
+    
         <strong>Roof Designer · Universal assembly candidate (V80.10)</strong>
         <div style={{marginTop:5}}>Contract: <b>{universal.state}</b> · {universal.supportSpanCount} wall support spans ({universal.supportLengthMeters.toFixed(1)} m). Not construction-approved.</div>
         {universal.issues.filter(x=>x.severity==='error').slice(0,3).map((issue,i)=><div key={i} style={{color:'#fed7aa'}}>{issue.code}</div>)}
@@ -77,7 +113,6 @@ export default function RoofEnvelopePreviewV41({plan}:{plan:FloorPlan}){
         {!assembly.report.accepted&&assembly.report.issues.filter(i=>i.severity==='error').slice(0,4).map((e,i)=><div key={i} style={{color:'#fed7aa',marginTop:6}}>
           {e.code}: {e.message}
         </div>)}
-      </div>
-    </Html>}
+      </div></details></Html>}
   </group>;
 }

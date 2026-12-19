@@ -1,3 +1,4 @@
+import {wallCoreFinishV34} from "../../engine/lighting/wallFinishContinuityV8016B34";
 /** Identical wall cut mesh is used for visible surfaces and Rapier colliders.
  * A custom window cut is a real hole through wall thickness, not an overlay.
  * The legacy rectangularWallSections path is retained for unshaped openings.
@@ -19,7 +20,7 @@ export function ShapedWallFaceV43({wall,openings,selected=false}:{wall:Wall;open
   const width=Math.hypot(wall.end.x-wall.start.x,wall.end.y-wall.start.y);
   return <group>
     <mesh geometry={geometry} castShadow receiveShadow>
-      <ArchitecturalSurfaceMaterial finish={wall.materialId??'plaster-white'} width={width} height={wall.height} selected={selected}/>
+      <ArchitecturalSurfaceMaterial finish={wallCoreFinishV34(wall)} width={width} height={wall.height} selected={selected}/>
     </mesh>
     {coating&&(['positive','negative'] as const).map(side=>{
       const finish=wall.faceFinishesV73O?.[side];

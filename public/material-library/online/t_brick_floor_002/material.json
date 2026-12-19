@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:t_brick_floor_002",
+  "name": "T Brick Floor 002",
+  "provider": "Poly Haven",
+  "color": "material-library/online/t_brick_floor_002/color.jpg",
+  "normal": "material-library/online/t_brick_floor_002/normal.jpg",
+  "roughness": "material-library/online/t_brick_floor_002/roughness.jpg",
+  "installedAt": "2026-12-16T16:39:33.276790"
+}

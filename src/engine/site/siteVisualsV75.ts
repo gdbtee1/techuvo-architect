@@ -1,3 +1,7 @@
+import {
+  normalizeLightingStudioV45,
+  type LightingStudioV45
+} from "../lighting/lightingStudioV8016B45";
 /** V75 presentation settings live inside siteV74; older projects remain readable. */
 export type SiteDisplayModeV75 = 'drafting' | 'presentation' | 'render';
 export type SiteTreeCollectionV75 = 'mixed' | 'evergreen' | 'deciduous';
@@ -21,6 +25,7 @@ export type SiteVisualSettingsV75 = {
   skyPresetV772?: SkyPresetV772;
   skyAssetSourceV772?: SkyAssetSourceV772;
   skyHazeV772?: number;
+  lightingStudioV45?: LightingStudioV45;
 };
 export const DEFAULT_SITE_VISUALS_V75: Readonly<SiteVisualSettingsV75> = Object.freeze({
   treeCollection: 'mixed', treeDensity: 65, treeAssetSource: 'procedural',
@@ -31,6 +36,7 @@ export const DEFAULT_SITE_VISUALS_V75: Readonly<SiteVisualSettingsV75> = Object.
 export function resolvedSiteVisualsV75(input?: Partial<SiteVisualSettingsV75> | null): SiteVisualSettingsV75 {
   const value=input ?? {};
   return {
+    lightingStudioV45:normalizeLightingStudioV45(value.lightingStudioV45),
     treeCollection: value.treeCollection === 'evergreen' || value.treeCollection === 'deciduous' ? value.treeCollection : 'mixed',
     treeDensity: Number.isFinite(value.treeDensity) ? Math.round(Math.max(0,Math.min(100,value.treeDensity!))) : DEFAULT_SITE_VISUALS_V75.treeDensity,
     treeAssetSource: value.treeAssetSource === 'glb' ? 'glb' : 'procedural',

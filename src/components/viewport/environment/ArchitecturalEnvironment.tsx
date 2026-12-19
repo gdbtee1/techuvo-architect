@@ -1,3 +1,5 @@
+import {resolveLightingStudioV45}
+  from "../../../engine/lighting/lightingStudioV8016B45";
 import {skyLightingV772, type SkyPresetV772} from '../../../engine/lighting/skyPolicyV772';
 import type {SiteDisplayModeV75} from '../../../engine/site/siteVisualsV75';
 // TECHUVO_INTERIOR_REALISM_V45
@@ -32,6 +34,19 @@ export default function ArchitecturalEnvironment({
 
   const sunRig=useMemo(()=>sunShadowFrustumV46(plan),[plan]);
   const daylightV772=skyLightingV772(skyPresetV772);
+
+    // TECHUVO_LIGHTING_STUDIO_V8016B45
+    const lightingV45 = resolveLightingStudioV45(
+      plan.siteV74?.visualsV75?.lightingStudioV45
+    );
+
+    const diffuseFillV22 = lightingV45.diffuseFill;
+    const diffuseAuditV22 = diffuseFillV22 > 0;
+    const neutralLightingAudit = lightingV45.neutral;
+
+    const auditColor = (color: string): string =>
+      neutralLightingAudit ? "#ffffff" : color;
+
   const sunLightRef=useRef<THREE.DirectionalLight>(null);
   useEffect(()=>{
     if(!realistic || !sunLightRef.current)return;
@@ -50,16 +65,24 @@ export default function ArchitecturalEnvironment({
       {/* V74 site context owns the only ground, background and fog.
           Keep the established V45 lighting rig and drafting grid unchanged. */}
       <SoftShadows size={18} samples={12} focus={0} />
+
+      {diffuseAuditV22 && (
+        <ambientLight
+          color="#fffaf4"
+          intensity={diffuseFillV22}
+        />
+      )}
+
       {modeling && displayModeV75 === 'drafting' && <gridHelper args={[400, 200, "#695959", "#515151"]} position={[bounds.x, -0.071, bounds.z]} />}
 
       {/* V45: less uniform bounce so corners and PBR normals retain depth.
           Keep legacy fill in the Modeling workspace to avoid altering CAD selection. */}
-      <hemisphereLight args={realistic ? [daylightV772.hemisphereSky, daylightV772.hemisphereGround, daylightV772.hemisphereStrength] : ["#F2F6FF", "#B9B6AA", 1.9]} />
-      <ambientLight color={realistic ? daylightV772.hemisphereSky : "#EAF2FF"} intensity={realistic ? .055 : .23} />
+      <hemisphereLight args={realistic ? [auditColor(daylightV772.hemisphereSky), auditColor(daylightV772.hemisphereGround), daylightV772.hemisphereStrength] : [auditColor("#F2F6FF"), auditColor("#B9B6AA"), 1.9]} />
+      <ambientLight color={auditColor(realistic ? daylightV772.hemisphereSky : "#EAF2FF")} intensity={realistic ? .055 : .23} />
       <directionalLight
         position={[-22, 28, 36]}
         intensity={realistic ? .25 : .52}
-        color="#DCE9FF"
+        color={auditColor("#DCE9FF")}
       />
 
       {realistic && <primitive object={sunTarget} />}
@@ -67,8 +90,10 @@ export default function ArchitecturalEnvironment({
         ref={sunLightRef}
         target={realistic ? sunTarget : undefined}
         position={realistic ? [sunRig.centerX+daylightV772.sunX, sunRig.centerY+daylightV772.sunY, sunRig.centerZ+daylightV772.sunZ] : [35,55,-25]}
-        intensity={realistic ? daylightV772.sunIntensity : 2.1}
-        color={realistic ? daylightV772.sunColor : "#FFF4E6"}
+        intensity={realistic
+          ? daylightV772.sunIntensity * lightingV45.sunPower
+          : 2.1}
+        color={auditColor(realistic ? daylightV772.sunColor : "#FFF4E6")}
         castShadow
         shadow-mapSize-width={shadowMapSizeV77}
         shadow-radius={3}

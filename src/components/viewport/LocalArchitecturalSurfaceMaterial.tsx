@@ -1,3 +1,5 @@
+import type {SurfaceFinishV27} from "../../types/architecture";
+import {resolveSurfaceFinishV27} from "../../engine/lighting/surfaceFinishV8016B27";
 // TECHUVO_SCANNED_PBR_V1 — Poly Haven CC0 assets; see public/materials/scanned/provenance.json
 import type {FloorColorAuditV8016B16} from "../../engine/lighting/floorColorAuditV8016B16";
 import {useMemo, useEffect} from "react";
@@ -10,7 +12,8 @@ import type {FloorMaterialId, WallMaterialId} from "../../types/architecture";
 import {decorativeDetailRepeatV46,normalReliefFactorV46} from "../../engine/lighting/interiorFinishV46";
 
 type Finish = WallMaterialId | FloorMaterialId;
-type Props = {finish: Finish; width?: number; height?: number; selected?:boolean; side?: THREE.Side; tint?:string; worldUV?: boolean; floorAudit?:FloorColorAuditV8016B16};
+type Props = {finish: Finish; width?: number; height?: number; selected?:boolean; side?: THREE.Side; tint?:string; worldUV?: boolean; floorAudit?:FloorColorAuditV8016B16;
+    surfaceFinishV27?:SurfaceFinishV27};
 const base = import.meta.env.BASE_URL;
 const wood = "materials/wood-floor/WoodFloor051_1K-JPG_";
 const spec: Record<string, {albedo:string; normal:string; rough:string; tint:string; roughness:number; tile:number; bump:number; clearcoat?:number; clearcoatRoughness?:number}> = {
@@ -32,7 +35,7 @@ const spec: Record<string, {albedo:string; normal:string; rough:string; tint:str
   "pool-water": {albedo:"materials/architectural/water-color.png",normal:"materials/architectural/water-normal.png",rough:"materials/architectural/water-roughness.png",tint:"#ffffff",roughness:.16,tile:2.5,bump:.20,clearcoat:.45,clearcoatRoughness:.45},
   "custom": {albedo:wood+"Color.jpg",normal:wood+"NormalGL.jpg",rough:wood+"Roughness.jpg",tint:"#ded1bd",roughness:.8,tile:1.5,bump:.25}
 };
-export default function LocalArchitecturalSurfaceMaterial({finish,width=2,height=2,selected=false,side=THREE.FrontSide,tint,worldUV=false,floorAudit="normal"}:Props){
+export default function LocalArchitecturalSurfaceMaterial({finish,width=2,height=2,selected=false,side=THREE.FrontSide,tint,worldUV=false,floorAudit="normal",surfaceFinishV27}:Props){
   const libraryId=finish.startsWith("library:") ? finish.slice(8) : "";
   const entry=libraryId ? materialLibrary.find(item=>item.id===libraryId) : undefined;
   const dm=entry?.dimensions_mm;
@@ -48,6 +51,9 @@ export default function LocalArchitecturalSurfaceMaterial({finish,width=2,height
     : entry
       ? {albedo:`material-library/assets/${entry.id}/color.jpg`,normal:`material-library/assets/${entry.id}/normal.jpg`,rough:`material-library/assets/${entry.id}/roughness.jpg`,tint:"#ffffff",roughness:.85,tile:physicalScale,bump:.25}
       : spec[finish] ?? spec["plaster-white"];
+  const surfaceOverride =
+    resolveSurfaceFinishV27(surfaceFinishV27);
+
   const detailRepeat=decorativeDetailRepeatV46(finish);
   const paths=[s.albedo,s.normal,s.rough].map(p=>base+p) as [string,string,string];
   const source=useTexture(paths);
@@ -66,9 +72,60 @@ export default function LocalArchitecturalSurfaceMaterial({finish,width=2,height
     tex.needsUpdate=true; return tex;
   }),[source,width,height,s.tile,physicalHeight,worldUV,entry,detailRepeat]);
   useEffect(()=>()=>maps.forEach(t=>t.dispose()),[maps]);
+  
+  // TECHUVO_MINIMAL_PBR_AUDIT_V8016B19
+  const surfaceAudit = typeof window !== "undefined"
+    ? new URLSearchParams(window.location.search).get("surfaceAudit")
+    : null;
+
+  if (floorAudit === "albedo" && surfaceAudit === "minimal") {
+    return <meshStandardMaterial
+      color="#ffffff"
+      map={maps[0]}
+      roughness={1}
+      metalness={0}
+      envMapIntensity={0}
+      fog={false}
+      toneMapped={false}
+      side={side}
+    />;
+  }
+
+  if (floorAudit === "albedo" && surfaceAudit === "lambert") {
+    return <meshLambertMaterial
+      color="#ffffff"
+      map={maps[0]}
+      fog={false}
+      toneMapped={false}
+      side={side}
+    />;
+  }
+
+  if (floorAudit === "albedo" && surfaceAudit === "no-specular") {
+    return <meshPhysicalMaterial
+      color="#ffffff"
+      map={maps[0]}
+      roughness={1}
+      metalness={0}
+      specularIntensity={0}
+      clearcoat={0}
+      envMapIntensity={0}
+      fog={false}
+      toneMapped={false}
+      side={side}
+    />;
+  }
+
   if(floorAudit==="albedo")return <meshBasicMaterial color="#ffffff" map={maps[0]} side={side} toneMapped={false} fog={false}/>;
   return <meshPhysicalMaterial color={floorAudit==="neutral-tint"?"#ffffff":selected?"#e8c58a":(tint||s.tint)} map={maps[0]} normalMap={floorAudit==="no-normal"?null:maps[1]} envMapIntensity={floorAudit==="no-env"?0:1}
-    normalScale={new THREE.Vector2(s.bump*normalReliefFactorV46(finish),s.bump*normalReliefFactorV46(finish))} roughnessMap={maps[2]} roughness={s.roughness}
-    clearcoat={s.clearcoat??0} clearcoatRoughness={s.clearcoatRoughness??.5}
+        fog={floorAudit!=="no-fog" && floorAudit!=="no-fog-tone"}
+        toneMapped={floorAudit!=="no-tone" && floorAudit!=="no-fog-tone"}
+    normalScale={new THREE.Vector2(s.bump*normalReliefFactorV46(finish),s.bump*normalReliefFactorV46(finish))} roughnessMap={surfaceOverride ? null : maps[2]}
+    roughness={surfaceOverride?.roughness ?? s.roughness}
+    clearcoat={surfaceOverride?.clearcoat ?? s.clearcoat ?? 0}
+    clearcoatRoughness={
+      surfaceOverride?.clearcoatRoughness ??
+      s.clearcoatRoughness ?? .5
+    }
     metalness={0} side={side}/>;
 }

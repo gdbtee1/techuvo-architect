@@ -1,3 +1,5 @@
+import ParametricDoorV8016B48 from "./ParametricDoorV8016B48";
+import type {Opening} from "../../../types/architecture";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useFrame } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
@@ -15,7 +17,8 @@ interface InteractiveDoorProps {
   width?: number;
   height?: number;
   disableInteraction?: boolean;
-  finish?: "original" | "white" | "oak" | "charcoal" | "sage";
+  finish?: Opening["doorFinish"];
+  design?: Opening["doorDesignV48"];
 }
 
 const CONFIG = {
@@ -77,7 +80,7 @@ function createHingePivot(
   return pivot;
 }
 
-export function InteractiveDoor({
+function LegacyInteractiveDoor({
   modelUrl,
   kind,
   position = [0, 0, 0],
@@ -94,7 +97,7 @@ export function InteractiveDoor({
   const model = useMemo(() => {
     const clone = scene.clone(true);
     if (finish !== "original") {
-      const colors = { white: "#eeeae2", oak: "#b48658", charcoal: "#31383d", sage: "#859881" };
+      const colors = { white: "#eeeae2", oak: "#b48658", "oak-dark": "#745b47", charcoal: "#31383d", sage: "#859881" };
       const leaf = clone.getObjectByName(CONFIG[kind].movingNode);
       // Clone individual materials: never recolor the shared GLTF cache or hardware.
       leaf?.traverse(child => {
@@ -172,4 +175,32 @@ export function InteractiveDoor({
       <primitive object={model} />
     </group>
   );
+}
+
+
+export function InteractiveDoor(props:InteractiveDoorProps) {
+
+  const {width,height,design,kind} = props;
+
+  if(
+    kind === "hinged" &&
+    design && design !== "legacy" &&
+    width && height &&
+    Number.isFinite(width) && Number.isFinite(height) &&
+    width>.25 && height>.5
+  ) {
+    return <ParametricDoorV8016B48
+      design={design}
+      finish={props.finish ?? "white"}
+      width={width}
+      height={height}
+      position={props.position}
+      rotation={props.rotation}
+      scale={props.scale}
+      initiallyOpen={props.initiallyOpen}
+      disableInteraction={props.disableInteraction}
+    />;
+  }
+
+  return <LegacyInteractiveDoor {...props}/>;
 }

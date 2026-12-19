@@ -1,3 +1,5 @@
+import type {SurfaceFinishV27} from "../../types/architecture";
+import {SURFACE_FINISHES_V27} from "../../engine/lighting/surfaceFinishV8016B27";
 /** Explore-to-edit bridge: one pointer gesture is one validated plan transaction.
  * Rendered only when the pointer is unlocked and 3D Edit is explicitly enabled.
  * Geometry remains owned by the existing FloorPlan/Zustand store.
@@ -370,7 +372,24 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
             apply={value=>updateOpening(opening.id,{[key]:value})} />)}
         {choose("Casing profile",opening.trimProfile??"flat",[{value:"minimal",label:"Minimal"},{value:"flat",label:"Flat"},{value:"craftsman",label:"Craftsman · projecting header"}],value=>{updateOpening(opening.id,{trimProfile:value as Opening['trimProfile']});})}
         {choose("Casing finish",opening.trimFinish??"white",[{value:"white",label:"Painted white"},{value:"oak",label:"Oak"},{value:"charcoal",label:"Dark charcoal"},{value:"bronze",label:"Bronze"}],value=>{updateOpening(opening.id,{trimFinish:value as Opening['trimFinish']});})}
-        {opening.type==='door'?choose("Door leaf finish",opening.doorFinish??"original",[{value:"original",label:"Original door asset"},{value:"white",label:"White"},{value:"oak",label:"Natural oak"},{value:"charcoal",label:"Charcoal"},{value:"sage",label:"Sage"}],value=>{updateOpening(opening.id,{doorFinish:value as Opening['doorFinish']});}):choose("Window glass",opening.glazing??"clear",[{value:"clear",label:"Clear"},{value:"frosted",label:"Frosted"},{value:"smoked",label:"Smoked"}],value=>{updateOpening(opening.id,{glazing:value as Opening['glazing']});})}
+        {opening.type==='door'&&choose(
+          "Door design",
+          opening.doorDesignV48??"classic",
+          [
+            {value:"classic",label:"Classic four-panel"},
+            {value:"flush",label:"Modern flush"},
+            {value:"shaker",label:"Shaker panel"},
+            {value:"glazed",label:"Full glass panel"},
+            {value:"legacy",label:"Original door asset"}
+          ],
+          value=>{updateOpening(opening.id,{
+            doorDesignV48:value as Opening["doorDesignV48"]
+          });}
+        )}
+
+        {opening.type==='door'?choose("Door leaf finish",opening.doorFinish??"original",[{value:"original",label:"Original door asset"},{value:"white",label:"White"},{value:"oak",label:"Natural oak"},
+          {value:"oak-dark",label:"Dark stained oak"},
+          {value:"charcoal",label:"Charcoal"},{value:"sage",label:"Sage"}],value=>{updateOpening(opening.id,{doorFinish:value as Opening['doorFinish']});}):choose("Window glass",opening.glazing??"clear",[{value:"clear",label:"Clear"},{value:"frosted",label:"Frosted"},{value:"smoked",label:"Smoked"}],value=>{updateOpening(opening.id,{glazing:value as Opening['glazing']});})}
         {opening.type === "window" && choose("Window dividers",opening.windowDivisions??"single",[{value:"single",label:"Single glass pane"},{value:"two-lite",label:"Two-lite vertical"},{value:"six-lite",label:"Six-lite divided glass"}],value=>{updateOpening(opening.id,{windowDivisions:value as Opening['windowDivisions']});})}
         {opening.type === "window" && <div style={{display:"grid",gap:8,borderTop:"1px solid #c9d6dc",paddingTop:10}}>
           <strong>Custom window shape</strong>
@@ -411,6 +430,19 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
           .filter((f,i,list)=>list.findIndex(v=>v.id===f.id)===i)
           .map(f=>({value:f.id,label:f.name})),
         value=>updateFloorMaterial(value as FloorMaterialId))}
+
+      {selectedFloor.floor.materialId !== "pool-water" &&
+        choose(
+          "Surface appearance",
+          selectedFloor.floor.surfaceFinishV27 ?? "original",
+          SURFACE_FINISHES_V27.map(item => ({
+            value:item.value,
+            label:item.label
+          })),
+          value=>useArchitectStore.getState()
+            .updateSurfaceFinishV27(value as SurfaceFinishV27)
+        )
+      }
       <button style={smallBtn} type="button" onClick={()=>setShowLibrary(v=>!v)}>Browse scanned floor materials</button>
       {showLibrary&&<MaterialLibraryBrowser target="floor" onSelect={id=>{updateFloorMaterial(id as FloorMaterialId);setShowLibrary(false);}} onClose={()=>setShowLibrary(false)}/>}
       <button style={smallBtn} type="button" onClick={()=>selectSpace(null)}>Deselect floor</button>

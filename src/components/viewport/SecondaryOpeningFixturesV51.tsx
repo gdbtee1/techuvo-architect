@@ -21,7 +21,8 @@ export default function SecondaryOpeningFixturesV51({wall,openings}:{wall:Wall;o
         {opening.type==="door"&&<group position={[x,sill,0]}>
           <InteractiveDoor modelUrl={`${import.meta.env.BASE_URL}assets/doors/interior/hinged-door.glb`}
             kind="hinged" width={opening.width} height={opening.height}
-            disableInteraction finish={opening.doorFinish}/>
+            disableInteraction finish={opening.doorFinish}
+            design={opening.doorDesignV48 ?? "classic"}/>
         </group>}
         {[-1,1].map(side=><mesh key={`post-${side}`} position={[x+side*opening.width/2,sill+opening.height/2,0]} castShadow>
           <boxGeometry args={[frameWidth,opening.height,depth]}/><WindowFrameMaterialV773 finish={opening.trimFinish}/>

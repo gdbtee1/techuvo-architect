@@ -1,3 +1,5 @@
+import {Suspense} from "react";
+// TECHUVO_ROOF_LOADING_ISOLATION_V46B
 import RoofEnvelopePreviewV41 from './RoofEnvelopePreviewV41';
 import RoofEnvelopePreviewV40 from './RoofEnvelopePreviewV40';
 import RoofEnvelopePreviewV39 from './RoofEnvelopePreviewV39';
@@ -37,7 +39,9 @@ export function buildRoofGeometryV10(plan: FloorPlan): THREE.BufferGeometry | nu
 function ScannedRoofMaterial({ materialId }: { materialId: string }) {
   const finish = ROOF_PBR_FINISHES.find(x => x.id === materialId);
   if (!finish) return null;
-  return <ScannedFinish assetId={finish.assetId} scale={finish.scale} tint={finish.tint} metal={!!finish.metal} />;
+  return <Suspense fallback={<meshStandardMaterial color="#70695f" roughness={0.85} metalness={0} side={THREE.DoubleSide}/>}>
+<ScannedFinish assetId={finish.assetId} scale={finish.scale} tint={finish.tint} metal={!!finish.metal} />
+</Suspense>;
 }
 function ScannedFinish({assetId, scale, tint, metal}: {assetId: string; scale: number; tint: string; metal: boolean}) {
   const base = import.meta.env.BASE_URL;
@@ -156,7 +160,9 @@ export default function ReactiveBuildingRoofV10({plan, visible = true, fallback}
     {envelopeV37?.roof && <mesh name="techuvo-v37-joined-roof-planes" geometry={envelopeV37.roof} castShadow receiveShadow>
       {plan.roof?.pbrMaterialId && ROOF_PBR_FINISHES.some(p => p.id === plan.roof?.pbrMaterialId)
         ? <ScannedRoofMaterial materialId={plan.roof.pbrMaterialId}/>
-        : <RoofFallbackFinishV18 finish={plan.roof?.finish ?? "shingle-charcoal"}/>}
+        : <Suspense fallback={<meshStandardMaterial color="#70695f" roughness={0.85} metalness={0} side={THREE.DoubleSide}/>}>
+<RoofFallbackFinishV18 finish={plan.roof?.finish ?? "shingle-charcoal"}/>
+</Suspense>}
     </mesh>}
     {envelopeV37?.wallInfill && <mesh name="techuvo-v37-exact-roof-supported-walls" geometry={envelopeV37.wallInfill} castShadow receiveShadow>
       <meshStandardMaterial color="#d0cfc9" roughness={0.92} metalness={0} side={THREE.DoubleSide}/>
@@ -183,7 +189,9 @@ export default function ReactiveBuildingRoofV10({plan, visible = true, fallback}
     {envelopeV36?.roof && <mesh name="techuvo-v36-validated-roof" geometry={envelopeV36.roof} castShadow receiveShadow>
       {plan.roof?.pbrMaterialId && ROOF_PBR_FINISHES.some(p => p.id === plan.roof?.pbrMaterialId)
         ? <ScannedRoofMaterial materialId={plan.roof.pbrMaterialId}/>
-        : <RoofFallbackFinishV18 finish={plan.roof?.finish ?? "shingle-charcoal"}/>}
+        : <Suspense fallback={<meshStandardMaterial color="#70695f" roughness={0.85} metalness={0} side={THREE.DoubleSide}/>}>
+<RoofFallbackFinishV18 finish={plan.roof?.finish ?? "shingle-charcoal"}/>
+</Suspense>}
     </mesh>}
     {envelopeV36?.wallInfill && <mesh name="techuvo-v36-same-assembly-fitted-walls" geometry={envelopeV36.wallInfill} castShadow receiveShadow>
       <meshStandardMaterial color="#d0cfc9" roughness={0.92} metalness={0} side={THREE.DoubleSide}/>
@@ -209,7 +217,9 @@ export default function ReactiveBuildingRoofV10({plan, visible = true, fallback}
     <mesh name="techuvo-v10-live-footprint-roof" geometry={roof} castShadow receiveShadow>
     {plan.roof?.pbrMaterialId && ROOF_PBR_FINISHES.some(p => p.id === plan.roof?.pbrMaterialId)
       ? <ScannedRoofMaterial materialId={plan.roof.pbrMaterialId}/>
-      : <RoofFallbackFinishV18 finish={plan.roof?.finish ?? "shingle-charcoal"}/>}
+      : <Suspense fallback={<meshStandardMaterial color="#70695f" roughness={0.85} metalness={0} side={THREE.DoubleSide}/>}>
+<RoofFallbackFinishV18 finish={plan.roof?.finish ?? "shingle-charcoal"}/>
+</Suspense>}
     </mesh>
     {closure && (closure.geometry.getAttribute("position")?.count ?? 0) > 0 && (
       <mesh name="techuvo-v20-wall-roof-infill" geometry={closure.geometry} castShadow receiveShadow>

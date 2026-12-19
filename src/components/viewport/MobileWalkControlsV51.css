@@ -1,0 +1,62 @@
+
+.techuvo-touch-nav-v51 {
+  display:none;
+}
+
+@media (pointer:coarse) {
+  .techuvo-touch-nav-v51 {
+    display:flex;
+    position:absolute;
+    bottom: max(18px,env(safe-area-inset-bottom));
+    left:12px;
+    gap:14px;
+    z-index:120;
+    pointer-events:none;
+  }
+
+  .techuvo-touch-joystick-v51,
+  .techuvo-touch-look-v51 {
+    position:relative;
+    width:112px;
+    height:112px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border:1px solid #ffffff80;
+    background:#18263099;
+    border-radius:50%;
+    color:white;
+    touch-action:none;
+    user-select:none;
+    pointer-events:auto;
+  }
+
+  .techuvo-touch-nav-v51 span {
+    position:absolute;
+    bottom:10px;
+    font-size:10px;
+    font-weight:700;
+  }
+
+  .techuvo-touch-knob-v51 {
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#d3f4f2cc;
+    border:2px solid white;
+    pointer-events:none;
+  }
+
+  .techuvo-touch-look-v51 strong {
+    font-size:32px;
+    font-weight:400;
+  }
+}
+
+@media (max-width:360px) {
+  .techuvo-touch-joystick-v51,
+  .techuvo-touch-look-v51 {
+    width:90px;
+    height:90px;
+  }
+}

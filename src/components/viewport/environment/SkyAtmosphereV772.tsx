@@ -1,3 +1,6 @@
+import {resolveLightingStudioV45}
+  from "../../../engine/lighting/lightingStudioV8016B45";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import {useEffect} from 'react';
 import * as THREE from 'three';
 import {useThree} from '@react-three/fiber';
@@ -13,16 +16,60 @@ export default function SkyAtmosphereV772({site,realistic,reflections}: {
   site:SiteConfigV74;realistic:boolean;reflections:boolean;
 }) {
   const scene=useThree(state=>state.scene);
+  const gl=useThree(state=>state.gl);
+
+  // TECHUVO_NEUTRAL_ENVIRONMENT_V8016B21
+  const environmentParamsV21 =
+    new URLSearchParams(window.location.search);
+
+  const neutralEnvironmentV21 =
+    environmentParamsV21.get("environmentAudit") === "neutral";
+
+  const requestedIntensityV21 = Number(
+    environmentParamsV21.get("probeIntensity") ?? "0.65"
+  );
+
+  const probeIntensityV21 = Number.isFinite(requestedIntensityV21)
+    ? Math.max(0, Math.min(2, requestedIntensityV21))
+    : 0.65;
   const settings=resolvedSiteVisualsV75(site.visualsV75);
   const sky=settings.skyPresetV772 ?? 'partly-cloudy';
   const source=settings.skyAssetSourceV772 ?? 'bundled';
   const haze=settings.skyHazeV772 ?? 20;
   const biome=site.preset;
 
+  // TECHUVO_ENVIRONMENT_ISOLATION_V8016B20
+  const productionLightingV47 = resolveLightingStudioV45(
+    settings.lightingStudioV45
+  );
+
+  const environmentModeV47 =
+    environmentParamsV21.get("environmentAudit");
+
+  const disableEnvironmentAudit =
+    environmentModeV47 === "off" ||
+    (
+      environmentModeV47 === null &&
+      productionLightingV47.neutral
+    );
+
+
   // Color-background fallback is immediately visible even before the image finishes loading.
   useEffect(()=>{
     let live=true;
     let ownedTexture:THREE.Texture|null=null;
+
+    let neutralTarget:THREE.WebGLRenderTarget|null=null;
+
+    if(neutralEnvironmentV21){
+      const room=new RoomEnvironment();
+      const pmrem=new THREE.PMREMGenerator(gl);
+
+      neutralTarget=pmrem.fromScene(room,0.04);
+
+      pmrem.dispose();
+      room.dispose();
+    }
     const previousBackground=scene.background;
     const previousEnvironment=scene.environment;
     const previousIntensity=scene.environmentIntensity;
@@ -32,6 +79,7 @@ export default function SkyAtmosphereV772({site,realistic,reflections}: {
     if(biome!=='studio')scene.environment=null;
 
     if(!realistic||biome==='studio'){
+      neutralTarget?.dispose();
       return ()=>{
         live=false;
         if(scene.background===fallback)scene.background=previousBackground;
@@ -49,7 +97,13 @@ export default function SkyAtmosphereV772({site,realistic,reflections}: {
       texture.needsUpdate=true;
       ownedTexture=texture;
       scene.background=texture;
-      if(reflections){
+      if(neutralEnvironmentV21 && neutralTarget){
+        scene.environment=neutralTarget.texture;
+        scene.environmentIntensity=probeIntensityV21;
+      } else if(disableEnvironmentAudit){
+        scene.environment=null;
+        scene.environmentIntensity=0;
+      } else if(reflections){
         scene.environment=texture;
         scene.environmentIntensity=isHdr ? 0.46 : 0.68;
       }
@@ -71,11 +125,16 @@ export default function SkyAtmosphereV772({site,realistic,reflections}: {
     return ()=>{
       live=false;
       if(scene.background===ownedTexture||scene.background===fallback)scene.background=previousBackground;
-      if(scene.environment===ownedTexture)scene.environment=previousEnvironment;
+      if(
+        scene.environment===ownedTexture ||
+        (neutralTarget && scene.environment===neutralTarget.texture)
+      )scene.environment=previousEnvironment;
+
+      neutralTarget?.dispose();
       scene.environmentIntensity=previousIntensity;
       ownedTexture?.dispose();
     };
-  },[scene,biome,sky,source,realistic,reflections]);
+  },[scene,gl,biome,sky,source,realistic,reflections,disableEnvironmentAudit,neutralEnvironmentV21,probeIntensityV21]);
 
   // Fog can change at slider frequency without creating/discarding sky textures.
   useEffect(()=>{

@@ -1,0 +1,89 @@
+
+/* TECHUVO_WORKSPACE_LAYOUT_V8016B44A */
+
+.techuvo-roof-workspace-v44a {
+  min-width: 0;
+  min-height: 0;
+  max-height: min(72vh, 720px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #626970 #292c30;
+}
+
+body:has(.techuvo-roof-workspace-v44a)
+.techuvo-site-overlays-v44a,
+
+body:has(.techuvo-roof-workspace-v44a)
+[aria-label="Construction X-ray controls"],
+
+body:has(.techuvo-roof-workspace-v44a)
+.techuvo-profiler-v44a {
+  display: none !important;
+}
+
+.techuvo-tool-inspector-top {
+  position: relative;
+  flex-shrink: 0;
+}
+
+@media (max-height: 800px) {
+  .techuvo-roof-workspace-v44a {
+    max-height: 60vh;
+  }
+}
+
+
+/* TECHUVO_LANDSCAPE_WORKSPACE_V44F */
+
+.techuvo-landscape-workspace-v44f {
+  display: grid;
+  gap: 12px;
+  padding: 10px;
+  min-width: 0;
+  align-content: start;
+}
+
+.techuvo-landscape-tabs-v44f {
+  display: grid;
+  gap: 6px;
+}
+
+.techuvo-landscape-tabs-v44f button {
+  width: 100%;
+  padding: 10px 8px;
+  border: 1px solid #56615e;
+  border-radius: 5px;
+  background: #343b39;
+  color: #e5eeea;
+  cursor: pointer;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.techuvo-landscape-tabs-v44f button[aria-pressed="true"] {
+  background: #286458;
+  border-color: #438b7c;
+  color: #fff;
+}
+
+.techuvo-landscape-workspace-v44f .techuvo-v805-scene-panel {
+  position: static !important;
+  display: block !important;
+  inset: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+  box-shadow: none !important;
+  z-index: auto !important;
+}
+
+.techuvo-tool-inspector:has(.techuvo-landscape-workspace-v44f) {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+

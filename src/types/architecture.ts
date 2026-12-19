@@ -50,7 +50,10 @@ export type Opening = {
   trimProfile?: "minimal" | "flat" | "craftsman";
   trimFinish?: "white" | "oak" | "charcoal" | "bronze";
   /** Door leaf tint; keeps the existing hinged door asset and animation. */
-  doorFinish?: "original" | "white" | "oak" | "charcoal" | "sage";
+  doorFinish?: "original" | "white" | "oak" | "oak-dark" | "charcoal" | "sage";
+
+  /** Parametric door appearance, independent of wall opening geometry. */
+  doorDesignV48?: "classic" | "flush" | "shaker" | "glazed" | "legacy";
   glazing?: "clear" | "frosted" | "smoked";
   windowDivisions?: "single" | "two-lite" | "six-lite";
   /** Counter-clockwise normalized custom aperture vertices, x/y in [0..1].
@@ -84,7 +87,15 @@ export type FloorMaterialId =
   | "pool-water"
   | "custom";
 
+export type SurfaceFinishV27 =
+  | "original"
+  | "matte"
+  | "satin"
+  | "polished"
+  | "high-gloss";
+
 export type FloorFinish = {
+  surfaceFinishV27?: SurfaceFinishV27;
   materialId: FloorMaterialId;
   color?: string;
   rotation: number;

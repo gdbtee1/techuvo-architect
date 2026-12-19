@@ -321,5 +321,59 @@
     "normal": "material-library/online/ambientcg_Bricks058/normal.jpg",
     "roughness": "material-library/online/ambientcg_Bricks058/roughness.jpg",
     "installedAt": "2026-11-26T20:23:26.897079"
+  },
+  {
+    "id": "polyhaven:brick_villa_floor",
+    "name": "Brick Villa Floor",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_villa_floor/color.jpg",
+    "normal": "material-library/online/brick_villa_floor/normal.jpg",
+    "roughness": "material-library/online/brick_villa_floor/roughness.jpg",
+    "installedAt": "2026-12-16T16:38:04.328074"
+  },
+  {
+    "id": "polyhaven:t_brick_floor_002",
+    "name": "T Brick Floor 002",
+    "provider": "Poly Haven",
+    "color": "material-library/online/t_brick_floor_002/color.jpg",
+    "normal": "material-library/online/t_brick_floor_002/normal.jpg",
+    "roughness": "material-library/online/t_brick_floor_002/roughness.jpg",
+    "installedAt": "2026-12-16T16:39:33.276790"
+  },
+  {
+    "id": "polyhaven:beige_wall_001",
+    "name": "Beige Wall 001",
+    "provider": "Poly Haven",
+    "color": "material-library/online/beige_wall_001/color.jpg",
+    "normal": "material-library/online/beige_wall_001/normal.jpg",
+    "roughness": "material-library/online/beige_wall_001/roughness.jpg",
+    "installedAt": "2026-12-19T17:23:44.074932"
+  },
+  {
+    "id": "polyhaven:brick_wall_003",
+    "name": "Brick Wall 003",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_wall_003/color.jpg",
+    "normal": "material-library/online/brick_wall_003/normal.jpg",
+    "roughness": "material-library/online/brick_wall_003/roughness.jpg",
+    "installedAt": "2026-12-19T17:24:18.885777"
+  },
+  {
+    "id": "polyhaven:brick_wall_04",
+    "name": "Brick Wall 04",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_wall_04/color.jpg",
+    "normal": "material-library/online/brick_wall_04/normal.jpg",
+    "roughness": "material-library/online/brick_wall_04/roughness.jpg",
+    "installedAt": "2026-12-19T17:24:51.981702"
+  },
+  {
+    "id": "polyhaven:brick_wall_08",
+    "name": "Brick Wall 08",
+    "provider": "Poly Haven",
+    "color": "material-library/online/brick_wall_08/color.jpg",
+    "normal": "material-library/online/brick_wall_08/normal.jpg",
+    "roughness": "material-library/online/brick_wall_08/roughness.jpg",
+    "installedAt": "2026-12-19T17:24:57.441867"
   }
 ]
