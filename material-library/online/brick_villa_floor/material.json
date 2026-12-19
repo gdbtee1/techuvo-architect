@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:brick_villa_floor",
+  "name": "Brick Villa Floor",
+  "provider": "Poly Haven",
+  "color": "material-library/online/brick_villa_floor/color.jpg",
+  "normal": "material-library/online/brick_villa_floor/normal.jpg",
+  "roughness": "material-library/online/brick_villa_floor/roughness.jpg",
+  "installedAt": "2026-12-16T16:38:04.328074"
+}

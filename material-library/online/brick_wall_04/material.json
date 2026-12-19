@@ -1,0 +1,9 @@
+{
+  "id": "polyhaven:brick_wall_04",
+  "name": "Brick Wall 04",
+  "provider": "Poly Haven",
+  "color": "material-library/online/brick_wall_04/color.jpg",
+  "normal": "material-library/online/brick_wall_04/normal.jpg",
+  "roughness": "material-library/online/brick_wall_04/roughness.jpg",
+  "installedAt": "2026-12-19T17:24:51.981702"
+}
