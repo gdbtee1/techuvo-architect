@@ -1,3 +1,4 @@
+import "./MobileSurfaceEditorV52B.css";
 import type {SurfaceFinishV27} from "../../types/architecture";
 import {SURFACE_FINISHES_V27} from "../../engine/lighting/surfaceFinishV8016B27";
 /** Explore-to-edit bridge: one pointer gesture is one validated plan transaction.
@@ -307,10 +308,24 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
   const selectStyle:CSSProperties={padding:8,width:"100%",background:"white",color:"#163238",border:"1px solid #c9d6dc",borderRadius:0};
   const smallBtn:CSSProperties={border:"1px solid #bbcbd0",background:"white",color:"#163238",padding:"7px 10px",cursor:"pointer",borderRadius:0};
   const choose=(label:string,value:string,options:{value:string;label:string}[],apply:(value:string)=>void)=><label style={{display:"grid",gap:5,fontSize:11,color:"#516870"}}>{label}<select style={selectStyle} aria-label={label} value={value} onChange={e=>apply(e.target.value)}>{options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select></label>;
-  return <div style={panel} onPointerDown={event=>event.stopPropagation()} onClick={event=>event.stopPropagation()}>
+  return <div
+    className="techuvo-mobile-inspector-v52b"
+    data-selection={Boolean(
+      wall || opening || selectedFloor ||
+      selectedStair || selectedLevel ||
+      activeSlabCutV73Q3
+    )?"true":"false"}
+    style={panel} onPointerDown={event=>event.stopPropagation()} onClick={event=>event.stopPropagation()}>
     <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:8}}>
       <strong style={{fontSize:14}}>3D EDIT <span style={{color:"#4e8591",fontSize:10}}>LIVE PLAN</span></strong>
-      <button style={smallBtn} type="button" onClick={close}>Done</button>
+      <button style={smallBtn} type="button" onClick={()=>{
+      if(window.matchMedia("(pointer:coarse)").matches &&
+          !activeSlabCutV73Q3) {
+        useArchitectStore.getState().clearSelection();
+      } else {
+        close();
+      }
+    }}>Done</button>
     </div>
     <div style={{fontSize:11,color:"#516870"}}>WASD walks while you edit; hold the right mouse button over the 3D view to look around (or use arrow keys). Left-click selects and drags cyan handles. Immersive look is optional; Esc returns to the same uncommitted construction draft.</div>
     {activeLevel && <div style={{display:"flex",gap:7,flexWrap:"wrap"}}>

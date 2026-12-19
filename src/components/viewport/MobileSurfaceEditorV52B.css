@@ -1,0 +1,46 @@
+
+@media(max-width:900px) and (pointer:coarse) {
+
+  .techuvo-mobile-inspector-v52b[data-selection="false"] {
+    display:none !important;
+  }
+
+  .techuvo-mobile-inspector-v52b[data-selection="true"] {
+    position:absolute !important;
+    left:8px !important;
+    right:8px !important;
+    top:auto !important;
+    bottom:128px !important;
+    width:auto !important;
+    max-width:calc(100% - 16px) !important;
+    max-height:35dvh !important;
+    padding:12px !important;
+    overflow-y:auto !important;
+    overscroll-behavior:contain;
+    touch-action:pan-y;
+    border-radius:12px !important;
+    z-index:150 !important;
+  }
+
+  .techuvo-mobile-inspector-v52b button,
+  .techuvo-mobile-inspector-v52b select {
+    min-height:44px;
+  }
+
+  .techuvo-mobile-inspector-v52b select,
+  .techuvo-mobile-inspector-v52b input {
+    font-size:16px !important;
+  }
+}
+
+@media(max-width:900px) and
+(pointer:coarse) and (orientation:landscape) {
+
+  .techuvo-mobile-inspector-v52b[data-selection="true"] {
+    left:auto !important;
+    right:8px !important;
+    bottom:8px !important;
+    width:min(300px,40vw) !important;
+    max-height:80% !important;
+  }
+}

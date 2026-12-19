@@ -1842,6 +1842,14 @@ export default function Residential3D({
   const [xrayOpacityV73L,setXrayOpacityV73L]=useState(0.23);
   const xrayLevelsV73L=selectXRayLevelsV73L(stairGhostPlanV73F,xrayScopeV73L);
   const [edit3D, setEdit3D] = useState(false);
+
+  // TECHUVO_MOBILE_EDIT_V52B
+  useEffect(()=>{
+    if(explore && window.matchMedia("(pointer:coarse)").matches) {
+      setEdit3D(true);
+    }
+  },[explore]);
+
   const droneActiveV73Q5=Boolean(explore && edit3D && slabCut3DDraftV73Q3?.view==='3d');
   const droneContextV73Q6=useMemo(()=>droneActiveV73Q5&&slabCut3DDraftV73Q3?
     resolveDroneContextV73Q6(stairGhostPlanV73F.levels??[],

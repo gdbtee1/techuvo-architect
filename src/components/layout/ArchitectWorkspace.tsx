@@ -1,3 +1,4 @@
+import "./TechuvoMobileDemoV8016B52.css";
 import "./TechuvoWorkspaceV8016B44A.css";
 import TechuvoMasterCatalog from "../generation/TechuvoMasterCatalog";
 import "./TechuvoIPadFoundation.css";
@@ -107,6 +108,29 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
   const [guideModeV802,setGuideModeV802]=useState(false);
   const [userToolV80Active,setUserToolV80Active]=useState<UserToolV80|null>(null);
   const [userToolPanelHiddenV806,setUserToolPanelHiddenV806]=useState(false);
+  // TECHUVO_MOBILE_DEMO_V52
+  const [compactV52,setCompactV52] = useState(
+    ()=>window.matchMedia("(max-width:900px)").matches
+  );
+  const [mobileToolsV52,setMobileToolsV52] = useState(false);
+  const [mobileNoticeV52,setMobileNoticeV52] = useState(
+    ()=>!sessionStorage.getItem("techuvo-mobile-intro-v52")
+  );
+
+  useEffect(()=>{
+    const media=window.matchMedia("(max-width:900px)");
+    const update=()=>setCompactV52(media.matches);
+    media.addEventListener("change",update);
+    return ()=>media.removeEventListener("change",update);
+  },[]);
+
+  useEffect(()=>{
+    if(!compactV52 || !mobileNoticeV52)return;
+    sessionStorage.setItem("techuvo-mobile-intro-v52","1");
+    const timer=window.setTimeout(()=>setMobileNoticeV52(false),6500);
+    return ()=>window.clearTimeout(timer);
+  },[compactV52,mobileNoticeV52]);
+
   const [mobileMenuOpen, setMobileMenuOpen] =
     useState(false);
   // Blender-style application workspace, existing architectural store unchanged.
@@ -248,15 +272,13 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
     (s) => s.setEditorMode
   );
 
-  useEffect(() => {
-    const isMobile = window.matchMedia("(max-width: 700px)").matches;
+  useEffect(()=>{
+    if(compactV52)setEditorMode("3d");
+  },[compactV52,setEditorMode]);
 
-    if (isMobile) {
-      setEditorMode("2d");
-    }
-  }, [setEditorMode]);
-
-  const modes: EditorMode[] = ["2d", "3d", "split"];
+  const modes: EditorMode[] = compactV52
+    ? ["2d","3d"]
+    : ["2d","3d","split"];
   const [exploreMode, setExploreMode] = useState(false);
   useEffect(() => {
     if (inspectorFurnitureId && !exploreMode) setPropertyTab("selection");
@@ -374,7 +396,7 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
               }
 
   return (
-    <div data-user-tool-v8052={userToolV80Active ?? ""} data-v806-panel-hidden={userToolPanelHiddenV806 ? "true" : "false"} className={`architect-app techuvo-blender-layout ${exploreMode ? "explore-active" : ""} ${userModeV80 ? "user-mode-v80" : ""}`}>
+    <div data-mobile-tools-v52={mobileToolsV52?"true":"false"} data-user-tool-v8052={userToolV80Active ?? ""} data-v806-panel-hidden={userToolPanelHiddenV806 ? "true" : "false"} className={`architect-app techuvo-blender-layout ${exploreMode ? "explore-active" : ""} ${userModeV80 ? "user-mode-v80" : ""}`}>
       <div className="ta-blender-titlebar" aria-label="Techuvo Architect workspace">
         <div className="ta-blender-windowdots" aria-hidden="true"><i/><i/><i/></div>
         <span className="ta-blender-windowtitle">{plan.name} — Techuvo Architect</span>
@@ -491,6 +513,52 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
         <div className="header-actions">
           <TechuvoMasterCatalog />
           
+          
+          <details className="techuvo-mobile-menu-v52">
+            <summary>Menu ☰</summary>
+            <div className="techuvo-mobile-menu-content-v52">
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                onNewConcept();
+              }}>Projects / Browse buildings</button>
+
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                setMobileToolsV52(false);
+                closeEditorPanel();
+                if(!exploreMode)toggleExplore();
+              }}>Walk + Edit</button>
+
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                if(exploreMode)toggleExplore();
+                closeEditorPanel();
+                setEditorMode("3d");
+              }}>3D model</button>
+
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                if(exploreMode)toggleExplore();
+                closeEditorPanel();
+                setEditorMode("2d");
+              }}>Floor plan</button>
+
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                setMobileToolsV52(v=>!v);
+              }}>{mobileToolsV52?"Hide design tools":"Show design tools"}</button>
+
+              <button disabled={!canUndo} onClick={undo}>Undo</button>
+              <button disabled={!canRedo} onClick={redo}>Redo</button>
+
+              <button onClick={exportPlan}>Export project</button>
+
+              <button onClick={()=>setPrintPlanOpenV78(true)}>
+                Print plans
+              </button>
+            </div>
+          </details>
+
           <span className="save-status">
             Local prototype
           </span>
@@ -517,6 +585,16 @@ function ArchitectWorkspaceEditor({ category, onCategoryChange, onNewConcept }: 
           </button>
         </div>
       </header>
+
+      {compactV52 && mobileNoticeV52 &&
+        <div className="techuvo-mobile-notice-v52" role="status">
+          <button aria-label="Dismiss welcome"
+            onClick={()=>setMobileNoticeV52(false)}>×</button>
+          <strong>Explore Techuvo Architect</strong>
+          <span>Rotate your phone for a wider view.</span>
+          <small>Desktop recommended for advanced design.</small>
+        </div>
+      }
 
       <div
         className={

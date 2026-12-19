@@ -1,0 +1,204 @@
+
+.techuvo-mobile-menu-v52,
+.techuvo-mobile-notice-v52 {
+  display:none;
+}
+
+@media(max-width:900px) {
+
+  .architect-app.techuvo-blender-layout {
+    height:100dvh !important;
+    max-height:100dvh !important;
+    overflow:hidden !important;
+  }
+
+  .architect-app.techuvo-blender-layout .architect-header {
+    height:54px !important;
+    min-height:54px !important;
+    flex:0 0 auto !important;
+    display:flex !important;
+    flex-wrap:nowrap !important;
+    align-items:center !important;
+    padding:5px 9px !important;
+    gap:8px !important;
+    overflow:visible !important;
+    z-index:250 !important;
+  }
+
+  .architect-app .brand-area {
+    min-width:0 !important;
+    flex:1 1 0 !important;
+    overflow:hidden !important;
+  }
+
+  .architect-app .project-identity {
+    min-width:0 !important;
+    overflow:hidden !important;
+  }
+
+  .architect-app .project-identity span {
+    display:block !important;
+    overflow:hidden !important;
+    text-overflow:ellipsis !important;
+    white-space:nowrap !important;
+  }
+
+  .architect-app .header-actions {
+    flex:0 0 auto !important;
+  }
+
+  .architect-app .header-actions > button,
+  .architect-app .header-actions > .save-status,
+  .architect-app .header-actions > .techuvo-project-menu-v50,
+  .architect-app .header-center,
+  .architect-app .mobile-history {
+    display:none !important;
+  }
+
+  .architect-app.techuvo-blender-layout
+  .header-experience.ta-blender-workspaces {
+    display:none !important;
+  }
+
+  .architect-app[data-mobile-tools-v52="true"]
+  .header-experience.ta-blender-workspaces {
+    display:grid !important;
+    position:absolute !important;
+    top:54px !important;
+    left:8px !important;
+    right:8px !important;
+    width:auto !important;
+    transform:none !important;
+    padding:8px !important;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    background:#26343c;
+    z-index:400 !important;
+    overflow:auto !important;
+  }
+
+  .architect-app[data-mobile-tools-v52="true"]
+  .ta-blender-workspaces button {
+    min-height:44px !important;
+  }
+
+  .architect-app:not([data-mobile-tools-v52="true"])
+  .mobile-tool-nav {
+    display:none !important;
+  }
+
+  .architect-app:not([data-mobile-tools-v52="true"])
+  .workspace-topbar {
+    display:none !important;
+  }
+
+  .architect-app .architect-body,
+  .architect-app .design-main,
+  .architect-app .drawing-surface,
+  .architect-app .architect-view,
+  .architect-app .techuvo-viewport-layout,
+  .architect-app .techuvo-viewport-pane {
+    min-width:0 !important;
+    min-height:0 !important;
+  }
+
+  .architect-app .techuvo-mobile-menu-v52 {
+    display:block;
+    position:relative;
+    z-index:500;
+  }
+
+  .techuvo-mobile-menu-v52 summary {
+    list-style:none;
+    padding:10px 14px;
+    border-radius:5px;
+    background:#344c58;
+    color:white;
+    font-size:13px;
+    font-weight:700;
+    cursor:pointer;
+  }
+
+  .techuvo-mobile-menu-v52 summary::-webkit-details-marker {
+    display:none;
+  }
+
+  .techuvo-mobile-menu-content-v52 {
+    position:absolute;
+    right:0;
+    top:calc(100% + 7px);
+    width:min(260px,calc(100vw - 18px));
+    max-height:70dvh;
+    overflow:auto;
+    display:grid;
+    background:#25343c;
+    padding:6px;
+    border-radius:7px;
+    box-shadow:0 12px 40px #0007;
+  }
+
+  .techuvo-mobile-menu-content-v52 button {
+    min-height:44px;
+    text-align:left;
+    padding:10px;
+    color:white;
+    border:0;
+    background:transparent;
+  }
+
+  .techuvo-mobile-menu-content-v52 button:disabled {
+    opacity:.4;
+  }
+
+  .techuvo-mobile-notice-v52 {
+    display:grid;
+    gap:5px;
+    position:fixed;
+    top:65px;
+    left:50%;
+    transform:translateX(-50%);
+    width:min(340px,calc(100vw - 20px));
+    padding:15px 34px 15px 15px;
+    z-index:1000;
+    color:white;
+    background:#1e303be8;
+    border:1px solid #ffffff44;
+    border-radius:8px;
+    box-shadow:0 8px 24px #0004;
+  }
+
+  .techuvo-mobile-notice-v52 button {
+    position:absolute;
+    top:5px;
+    right:5px;
+    color:white;
+    background:transparent;
+    border:0;
+    font-size:24px;
+    cursor:pointer;
+  }
+
+  .techuvo-mobile-notice-v52 span,
+  .techuvo-mobile-notice-v52 small {
+    font-size:12px;
+  }
+
+  .architect-app .camera-controls {
+    max-width:calc(100% - 16px) !important;
+    overflow-x:auto !important;
+    white-space:nowrap !important;
+  }
+
+  .techuvo-prebuilt-grid {
+    grid-template-columns:minmax(0,1fr) !important;
+  }
+
+  .techuvo-prebuilt {
+    max-height:94dvh !important;
+  }
+}
+
+@media(max-width:900px) and (orientation:landscape) {
+  .techuvo-mobile-notice-v52 span {
+    display:none;
+  }
+}
