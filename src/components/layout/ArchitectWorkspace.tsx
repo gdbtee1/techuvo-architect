@@ -1,3 +1,9 @@
+import {
+  useSyncExternalStore as useSyncExternalStoreV65,
+  useLayoutEffect as useLayoutEffectV65,
+  useCallback as useCallbackV65
+} from "react";
+
 import "./TechuvoMobileDemoV8016B52.css";
 import "./TechuvoWorkspaceV8016B44A.css";
 import TechuvoMasterCatalog, {
@@ -102,6 +108,29 @@ const tools: {
   { id: "pan", label: "Move canvas", icon: Move },
   { id: "measure", label: "Measure", icon: Ruler },
 ];
+
+
+// TECHUVO_SINGLE_VIEWPORT_V8016B65
+const mobileViewportQueryV65 =
+  "(max-width: 900px), " +
+  "(pointer: coarse) and (max-width: 1100px), " +
+  "(pointer: coarse) and (max-height: 600px)";
+
+function isMobileViewportV65() {
+  return typeof window !== "undefined" &&
+    window.matchMedia(mobileViewportQueryV65).matches;
+}
+
+function subscribeMobileViewportV65(
+  notify: () => void
+) {
+  const query = window.matchMedia(mobileViewportQueryV65);
+  query.addEventListener("change", notify);
+
+  return () => {
+    query.removeEventListener("change", notify);
+  };
+}
 
 function ArchitectWorkspaceEditor({
   category,
@@ -317,10 +346,52 @@ function ArchitectWorkspaceEditor({
 
   const activeTool = useArchitectStore((s) => s.activeTool);
   const setTool = useArchitectStore((s) => s.setTool);
-  const editorMode = useArchitectStore((s) => s.editorMode);
-  const setEditorMode = useArchitectStore(
+  
+  const singleViewportV65 = useSyncExternalStoreV65(
+    subscribeMobileViewportV65,
+    isMobileViewportV65,
+    () => false
+  );
+
+  const storedEditorModeV65 = useArchitectStore((s) => s.editorMode);
+
+  const editorMode: EditorMode =
+    singleViewportV65 && storedEditorModeV65 === "split"
+      ? "3d"
+      : storedEditorModeV65;
+
+  // Give mobile users a full-size 3D view on entry.
+  useLayoutEffectV65(() => {
+    if (isMobileViewportV65()) {
+      useArchitectStore.getState().setEditorMode("3d");
+    }
+  }, []);
+
+  // Catch legacy or external requests for Split mode.
+  useLayoutEffectV65(() => {
+    if (
+      singleViewportV65 &&
+      storedEditorModeV65 === "split"
+    ) {
+      useArchitectStore.getState().setEditorMode("3d");
+    }
+  }, [singleViewportV65, storedEditorModeV65]);
+
+  const setStoredEditorModeV65 = useArchitectStore(
     (s) => s.setEditorMode
   );
+
+  const setEditorMode = useCallbackV65(
+    (mode: EditorMode) => {
+      setStoredEditorModeV65(
+        isMobileViewportV65() && mode === "split"
+          ? "3d"
+          : mode
+      );
+    },
+    [setStoredEditorModeV65]
+  );
+
 
   useEffect(()=>{
     if(compactV52)setEditorMode("3d");
@@ -499,7 +570,7 @@ function ArchitectWorkspaceEditor({
           </details>
           <details className="ta-blender-menu"><summary>View</summary>
             <div className="ta-blender-menu-items">
-              {modes.map(mode => <button key={mode} type="button" onClick={() => {
+              {modes.filter(mode => !singleViewportV65 || mode !== "split").map(mode => <button key={mode} type="button" onClick={() => {
                 if (exploreMode) toggleExplore();
                 setEditorMode(mode);
               }}>{mode === "2d" ? "Floor plan" : mode === "3d" ? "3D viewport" : "Split view"}</button>)}
@@ -539,7 +610,7 @@ function ArchitectWorkspaceEditor({
           <button type="button" className={!userModeV80 && !exploreMode && editorMode !== "3d" && !activeEditorPanel ? "active" : ""}
             aria-pressed={!userModeV80 && !exploreMode && editorMode !== "3d" && !activeEditorPanel}
             title="Layout: edit your 2D and 3D architecture"
-            onClick={() => { setGuideModeV802(false); setUserModeV80(false); if (exploreMode) toggleExplore(); closeEditorPanel(); setEditorMode("split"); }}>Layout</button>
+            onClick={() => { setGuideModeV802(false); setUserModeV80(false); if (exploreMode) toggleExplore(); closeEditorPanel(); setEditorMode(singleViewportV65 ? "2d" : "split"); }}>Layout</button>
           <button type="button" className={!userModeV80 && !exploreMode && editorMode === "3d" && !activeEditorPanel ? "active" : ""}
             aria-pressed={!userModeV80 && !exploreMode && editorMode === "3d" && !activeEditorPanel}
             title="Modeling: inspect and edit the 3D design"
@@ -778,7 +849,11 @@ function ArchitectWorkspaceEditor({
                   type="button"
                   className="floorplan-toggle"
                   onClick={() =>
-                    setEditorMode(editorMode === "3d" ? "split" : "3d")
+                    setEditorMode(
+      editorMode === "3d"
+        ? (singleViewportV65 ? "2d" : "split")
+        : "3d"
+    )
                   }
                   aria-pressed={editorMode !== "3d"}
                 >
@@ -790,7 +865,7 @@ function ArchitectWorkspaceEditor({
               )}
               {!exploreMode && (
                 <div className="view-switcher">
-              {modes.map((mode) => (
+              {modes.filter(mode => !singleViewportV65 || mode !== "split").map((mode) => (
                 <button
                   key={mode}
                   className={
@@ -1037,7 +1112,7 @@ function ArchitectWorkspaceEditor({
               </div>
               <div className="techuvo-v8052-focus-intro">{userToolV80Active ? userToolV80(userToolV80Active).instruction : "Select a tool to edit your home."}</div>
               <div className="techuvo-v8052-view-controls" role="group" aria-label="Working view">
-                {(['2d','split','3d'] as const).map(view=>(
+                {(['2d','split','3d'] as const).filter(view => !singleViewportV65 || view !== 'split').map(view=>(
                   <button key={view} type="button" aria-pressed={editorMode===view} onClick={()=>setEditorMode(view)}>
                     {view==='2d'?'2D':view==='3d'?'3D':'Split'}
                   </button>
