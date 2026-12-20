@@ -44,3 +44,32 @@
     max-height:80% !important;
   }
 }
+
+
+/* TECHUVO COMPACT MOBILE DRAWER V55 */
+@media(pointer:coarse){
+  .techuvo-mobile-inspector-v52b[data-selection="true"]{
+    position:absolute !important;
+    left:auto !important;
+    right:6px !important;
+    top:54px !important;
+    bottom:auto !important;
+    width:min(240px,65vw) !important;
+    max-height:60dvh !important;
+    overflow-y:auto !important;
+    padding:10px !important;
+    border-radius:8px 0 0 8px !important;
+  }
+
+  .techuvo-desktop-walk-hint-v55{
+    display:none!important;
+  }
+}
+
+@media(pointer:coarse) and (orientation:landscape){
+  .techuvo-mobile-inspector-v52b[data-selection="true"]{
+    top:8px!important;
+    width:min(260px,38vw)!important;
+    max-height:85%!important;
+  }
+}

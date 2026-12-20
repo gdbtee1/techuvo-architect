@@ -569,6 +569,30 @@ function ArchitectWorkspaceEditor({
           <TechuvoMasterCatalog />
           
           
+          
+          <details className="techuvo-mobile-menu-v52 techuvo-mobile-projects-v55">
+            <summary>Projects</summary>
+
+            <div className="techuvo-mobile-menu-content-v52">
+
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                onNewConcept();
+              }}>Browse prebuilt designs</button>
+
+              {(["residential","agricultural","luxury"] as const).map(id=>
+                <button key={id} onClick={event=>{
+                  event.currentTarget.closest("details")?.removeAttribute("open");
+                  onCategoryChange(id);
+                  setEditorMode("3d");
+                }}>
+                  {id.charAt(0).toUpperCase()+id.slice(1)} workspace
+                </button>
+              )}
+
+            </div>
+          </details>
+
           <details className="techuvo-mobile-menu-v52">
             <summary>Menu ☰</summary>
             <div className="techuvo-mobile-menu-content-v52">

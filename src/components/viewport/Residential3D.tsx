@@ -658,6 +658,84 @@ function WalkthroughController({
       onTouchWalkV51
     );
 
+
+    // TECHUVO_SWIPE_LOOK_V55
+    let swipeV55: {
+      id:number;
+      startX:number;
+      startY:number;
+      x:number;
+      y:number;
+      moved:boolean;
+    } | null = null;
+
+    let suppressClickV55=false;
+
+    function touchStartV55(event:PointerEvent) {
+      if(event.pointerType!=="touch" || !editing)return;
+      if(useSlabCutDrawV73Q3.getState().draft)return;
+
+      const state=useArchitectStore.getState();
+
+      // Preserve native editing gestures while a surface is selected.
+      if(state.selectedWallId || state.selectedOpeningId ||
+         state.selectedSpaceId || state.selectedBuildingSurfaceV44 ||
+         state.selectedStairId || state.selectedObjectId)return;
+
+      suppressClickV55=false;
+
+      swipeV55={
+        id:event.pointerId,
+        startX:event.clientX,
+        startY:event.clientY,
+        x:event.clientX,
+        y:event.clientY,
+        moved:false
+      };
+    }
+
+    function touchMoveV55(event:PointerEvent) {
+      const swipe=swipeV55;
+      if(!swipe || swipe.id!==event.pointerId)return;
+
+      if(Math.hypot(
+        event.clientX-swipe.startX,
+        event.clientY-swipe.startY
+      )>9)swipe.moved=true;
+
+      if(swipe.moved) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+
+        updateLook(
+          (event.clientX-swipe.x)*1.5,
+          (event.clientY-swipe.y)*1.5
+        );
+
+        suppressClickV55=true;
+      }
+
+      swipe.x=event.clientX;
+      swipe.y=event.clientY;
+    }
+
+    function touchEndV55(event:PointerEvent) {
+      if(swipeV55?.id===event.pointerId)swipeV55=null;
+    }
+
+    function preventSwipeClickV55(event:MouseEvent) {
+      if(!suppressClickV55)return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      suppressClickV55=false;
+    }
+
+    element.addEventListener("pointerdown",touchStartV55,true);
+    element.addEventListener("pointermove",touchMoveV55,true);
+    window.addEventListener("pointerup",touchEndV55,true);
+    window.addEventListener("pointercancel",touchEndV55,true);
+    element.addEventListener("click",preventSwipeClickV55,true);
+
     function onMouseMove(event: MouseEvent) {
       // V73Q5 drone controls the shared render camera during contextual cut review.
       if (useSlabCutDrawV73Q3.getState().draft?.view === '3d') return;
@@ -791,6 +869,13 @@ function WalkthroughController({
         onTouchWalkV51
       );
       touchMoveV51.current = {x:0,z:0};
+
+      element.removeEventListener("pointerdown",touchStartV55,true);
+      element.removeEventListener("pointermove",touchMoveV55,true);
+      window.removeEventListener("pointerup",touchEndV55,true);
+      window.removeEventListener("pointercancel",touchEndV55,true);
+      element.removeEventListener("click",preventSwipeClickV55,true);
+
       element.removeEventListener("click", onClick);
       element.removeEventListener("pointerdown", onViewportDown, true);
       element.removeEventListener("mousedown", onSecondaryDown, true);

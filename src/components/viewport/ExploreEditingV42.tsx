@@ -293,9 +293,23 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
   const finishPreviewV73O=wall?previewWallPaintV73O(plan.walls,wall.id,selectedWallFaceV73O,wallFinishScopeV73O):null;
   const positiveFaceInfoV73O=wall?previewWallPaintV73O(plan.walls,wall.id,'positive'):null;
   const negativeFaceInfoV73O=wall?previewWallPaintV73O(plan.walls,wall.id,'negative'):null;
+
+  function closeMobileMaterialV55(){
+    if(window.matchMedia("(pointer:coarse)").matches){
+      setShowLibrary(false);
+      useArchitectStore.getState().clearSelection();
+    }
+  }
+
+  function applyFloorFinishV55(id:FloorMaterialId){
+    updateFloorMaterial(id);
+    closeMobileMaterialV55();
+  }
+
   function applyFinishV73O(id:WallMaterialId){
     if(!wall)return;
     const count=applyWallMaterialV73O(wall.id,selectedWallFaceV73O,id,wallFinishScopeV73O);
+    if(count>0)closeMobileMaterialV55();
     setWallFinishMessageV73O(count ? `Applied to ${count} wall${count===1?'':'s'} · Undo available` : 'No wall faces updated');
   }
   const opening=plan.openings.find(o=>o.id===selectedOpeningId);
@@ -327,7 +341,7 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
       }
     }}>Done</button>
     </div>
-    <div style={{fontSize:11,color:"#516870"}}>WASD walks while you edit; hold the right mouse button over the 3D view to look around (or use arrow keys). Left-click selects and drags cyan handles. Immersive look is optional; Esc returns to the same uncommitted construction draft.</div>
+    <div className="techuvo-desktop-walk-hint-v55" style={{fontSize:11,color:"#516870"}}>WASD walks while you edit; hold the right mouse button over the 3D view to look around (or use arrow keys). Left-click selects and drags cyan handles. Immersive look is optional; Esc returns to the same uncommitted construction draft.</div>
     {activeLevel && <div style={{display:"flex",gap:7,flexWrap:"wrap"}}>
       <button type="button" style={smallBtn} onClick={()=>selectSurface({kind:"ceiling",levelId:activeLevel.id})}>Select ceiling</button>
       {exposedSlabLevel && <button type="button" style={smallBtn} onClick={()=>selectSurface({kind:"slab",levelId:exposedSlabLevel.id})}>Select slab · {exposedSlabLevel.name}</button>}
@@ -444,7 +458,7 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
         [...FLOOR_FINISHES, {id:selectedFloor.floor.materialId, name:"Current material"}]
           .filter((f,i,list)=>list.findIndex(v=>v.id===f.id)===i)
           .map(f=>({value:f.id,label:f.name})),
-        value=>updateFloorMaterial(value as FloorMaterialId))}
+        value=>applyFloorFinishV55(value as FloorMaterialId))}
 
       {selectedFloor.floor.materialId !== "pool-water" &&
         choose(
@@ -459,7 +473,7 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
         )
       }
       <button style={smallBtn} type="button" onClick={()=>setShowLibrary(v=>!v)}>Browse scanned floor materials</button>
-      {showLibrary&&<MaterialLibraryBrowser target="floor" onSelect={id=>{updateFloorMaterial(id as FloorMaterialId);setShowLibrary(false);}} onClose={()=>setShowLibrary(false)}/>}
+      {showLibrary&&<MaterialLibraryBrowser target="floor" onSelect={id=>{applyFloorFinishV55(id as FloorMaterialId);setShowLibrary(false);}} onClose={()=>setShowLibrary(false)}/>}
       <button style={smallBtn} type="button" onClick={()=>selectSpace(null)}>Deselect floor</button>
     </div>:<div style={{padding:"12px 0",color:"#77878c"}}>No selection · click a wall, door, window, floor, ceiling or staircase</div>}
     {feedback&&<p role="status" style={{margin:0,fontSize:11,color:feedback.includes('rejected')?'#ae3f36':'#31735f'}}>{feedback}</p>}

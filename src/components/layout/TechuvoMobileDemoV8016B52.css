@@ -242,3 +242,27 @@ html:fullscreen #root {
   height:100%;
   overflow:hidden;
 }
+
+
+@media(max-width:900px),
+(pointer:coarse) and (max-height:600px){
+
+  .architect-app .header-actions{
+    display:flex!important;
+    align-items:center;
+    gap:5px!important;
+  }
+
+  .techuvo-mobile-projects-v55 summary{
+    background:#23717b;
+    padding:10px 9px!important;
+  }
+
+  .techuvo-mobile-menu-v52 summary{
+    font-size:12px!important;
+  }
+
+  .architect-app .project-identity strong{
+    font-size:10px!important;
+  }
+}

@@ -60,3 +60,21 @@
     height:90px;
   }
 }
+
+
+@media(pointer:coarse){
+  .techuvo-touch-nav-v51{
+    bottom:max(14px,env(safe-area-inset-bottom))!important;
+    left:max(12px,env(safe-area-inset-left))!important;
+  }
+
+  .techuvo-touch-nav-v51 .techuvo-touch-joystick-v51{
+    width:84px!important;
+    height:84px!important;
+  }
+
+  .techuvo-touch-knob-v51{
+    width:32px!important;
+    height:32px!important;
+  }
+}
