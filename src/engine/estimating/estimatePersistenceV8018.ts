@@ -1,3 +1,4 @@
+import {normalizeTierV19,type FinishTierV19} from "./tierPricingV8019";
 // TECHUVO_ESTIMATE_PERSISTENCE_V8018
 
 import type {
@@ -8,6 +9,8 @@ import type {
 
 export type SavedEstimateV18 = {
   version: 1;
+  tier?: FinishTierV19;
+  wasteOverride?: string;
   prices: Record<string, PriceInputV17>;
   manualLines: EstimateLineV17[];
   tax: string;
@@ -18,6 +21,8 @@ export type SavedEstimateV18 = {
 export function emptyEstimateV18(): SavedEstimateV18 {
   return {
     version: 1,
+    tier: "standard",
+    wasteOverride: "",
     prices: {},
     manualLines: [],
     tax: "0",
@@ -78,7 +83,9 @@ export function normalizeEstimateV18(
           installed: validTextNumber(item.installed),
           material: validTextNumber(item.material),
           labor: validTextNumber(item.labor),
-          waste: validTextNumber(item.waste,"0")
+          waste: validTextNumber(item.waste,"0"),
+          ...(item.automaticRateV19===true?{automaticRateV19:true}:{}),
+          ...(item.automaticWasteV19===true?{automaticWasteV19:true}:{})
         };
 
         return [key,price];
@@ -126,6 +133,8 @@ export function normalizeEstimateV18(
 
   return {
     version: 1,
+    tier: normalizeTierV19(raw.tier),
+    wasteOverride: Number(raw.wasteOverride)<=1000 ? validTextNumber(raw.wasteOverride) : "",
     prices,
     manualLines,
     tax: validTextNumber(raw.tax,"0"),
@@ -167,6 +176,7 @@ export function writeEstimateV18(
       JSON.stringify(estimate)
     );
 
+    window.dispatchEvent(new CustomEvent("techuvo:estimate-saved-v8019",{detail:{planId}}));
     return true;
 
   } catch {

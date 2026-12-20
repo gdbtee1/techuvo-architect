@@ -1,3 +1,4 @@
+import {useEffect as useEstimateEffectV19} from "react";
 // TECHUVO_PRICE_ESTIMATOR_V66
 import PriceEstimatorV66 from "../estimating/PriceEstimatorV66";
 
@@ -155,6 +156,11 @@ function ArchitectWorkspaceEditor({
   const [printPlanOpenV78, setPrintPlanOpenV78] = useState(false);
   const [priceEstimatorOpenV66,setPriceEstimatorOpenV66] =
     useState(false);
+  useEstimateEffectV19(()=>{
+    const open=()=>setPriceEstimatorOpenV66(true);
+    window.addEventListener("techuvo:open-estimate-v8019",open);
+    return ()=>window.removeEventListener("techuvo:open-estimate-v8019",open);
+  },[]);
 
   const [userModeV80,setUserModeV80]=useState(false);
   const [guideModeV802,setGuideModeV802]=useState(false);
@@ -1053,7 +1059,7 @@ function ArchitectWorkspaceEditor({
           <button type="button"
             aria-pressed={landscapeSectionV44F === "porch"}
             onClick={()=>setLandscapeSectionV44F("porch")}>
-            Porches &amp; patios
+            Exterior surfaces
           </button>
         </div>
 

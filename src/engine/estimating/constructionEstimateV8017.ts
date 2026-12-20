@@ -74,6 +74,9 @@ export type EstimateLineV17 = {
   rate: number | null;
   source?: string;
   note?: string;
+  materialIdV19?: string;
+  rateOriginV19?: "benchmark"|"family"|"surface"|"allowance";
+  defaultWasteV19?: string;
 };
 
 export type PriceInputV17 = {
@@ -82,6 +85,8 @@ export type PriceInputV17 = {
   material: string;
   labor: string;
   waste: string;
+  automaticRateV19?: boolean;
+  automaticWasteV19?: boolean;
 };
 
 export function validNumberV17(value: string | number) {
@@ -102,7 +107,7 @@ export function defaultPriceV17(
     installed: line.rate?.toString() ?? "",
     material: "",
     labor: "",
-    waste: "0"
+    waste: line.defaultWasteV19 ?? "0"
   };
 }
 
@@ -110,6 +115,11 @@ export function calculateLineV17(
   line: EstimateLineV17,
   input: PriceInputV17
 ) {
+  if(input.automaticRateV19||input.automaticWasteV19){
+    const defaults=defaultPriceV17(line);
+    input={...input,installed:input.automaticRateV19?defaults.installed:input.installed,
+      waste:input.automaticWasteV19?defaults.waste:input.waste};
+  }
   const quantity = validNumberV17(line.quantity);
 
   if (quantity === null) return null;
@@ -317,6 +327,7 @@ export function constructionTakeoffV17(plan: FloorPlan) {
       key: row.key,
       category: row.surface,
       name: materialNameV66(row.materialId),
+      materialIdV19: row.materialId,
       quantity: row.sqft,
       unit: "ft²",
       rate: benchmark?.rate ?? null,

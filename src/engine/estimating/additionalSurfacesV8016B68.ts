@@ -240,7 +240,9 @@ export function addExteriorQuantitiesV68(
 
     const id = customStructure
       ? `exterior:custom-${material}`
-      : `exterior:${material}`;
+      : slab.kind==="driveway"||slab.kind==="walkway"
+        ? `exterior:${slab.kind}-${slab.material}`
+        : `exterior:${slab.authoredV76&&(slab.material==="brick-pavers"||slab.material==="asphalt")?slab.material:material}`;
 
     add("exterior", id, width * depth);
 

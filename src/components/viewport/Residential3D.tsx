@@ -1,3 +1,4 @@
+import LiveEstimateV8019 from "../estimating/LiveEstimateV8019";
 import MobileWalkControlsV51 from "./MobileWalkControlsV51";
 import {Suspense} from "react";
 // TECHUVO_ROOF_LOADING_ISOLATION_V46B
@@ -2247,6 +2248,7 @@ export default function Residential3D({
         <VisualQualityControllerV77 quality={qualityV77} />
         <RenderCaptureBridgeV74 callbackRef={captureV74} exportPresetV774={exportPresetV774} qualityV77={qualityV77} />
       </Canvas>
+      {explore&&edit3D&&<LiveEstimateV8019 hidden={Boolean(walking||contextualSelectionV62||overlayV62||slabCut3DDraftV73Q3)}/>}
       {explore && edit3D && !slabCut3DDraftV73Q3 &&
         <MobileWalkControlsV51 />}
       {directWallEditV804&&!explore&&<div role="status" aria-live="polite" style={{position:'absolute',left:12,bottom:62,zIndex:95,

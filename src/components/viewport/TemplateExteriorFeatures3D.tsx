@@ -23,7 +23,7 @@ export default function TemplateExteriorFeatures3D({plan,showSelection,selectabl
       const thickness=slab.thickness??0.11;
       const stone=slab.material.includes('stone')||slab.material.includes('pavers');
       // Maintain old template colors so no existing authored exterior finish is silently changed.
-      const color=slab.material.includes('gravel')?'#9c9990':stone?'#b9afa2':
+      const color=slab.material==='asphalt'?'#45484a':slab.material==='brick-pavers'?'#9d6050':slab.material.includes('gravel')?'#9c9990':stone?'#b9afa2':
         slab.material.includes('concrete')?'#96999b':'#9c8064';
       const posts=slab.covered&&slab.columns;
       const xPosts=posts?[x0+0.18,x1-0.18]:[];

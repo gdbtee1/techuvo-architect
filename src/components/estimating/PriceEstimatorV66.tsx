@@ -1,3 +1,4 @@
+import {benchmarkV19,normalizeTierV19,tierLinesV19,orderQuantityV19,ESTIMATE_DISCLAIMER_V19,type FinishTierV19} from "../../engine/estimating/tierPricingV8019";
 // TECHUVO_ESTIMATE_AUTOSAVE_V8018
 
 import {
@@ -13,7 +14,6 @@ import type { FloorPlan } from "../../types/architecture";
 
 import {
   materialCatalogV66,
-  materialRateV66,
   type SurfaceV66
 } from "../../engine/estimating/materialPricingV8016B66";
 
@@ -115,6 +115,8 @@ function EstimatorSessionV18({
   const [manualLines,setManualLines] =
     useState<EstimateLineV17[]>(savedEstimate.manualLines);
 
+  const [tier,setTier]=useState<FinishTierV19>(normalizeTierV19(savedEstimate.tier));
+  const [wasteOverride,setWasteOverride]=useState(savedEstimate.wasteOverride??"");
   const [filter,setFilter] = useState("all");
   const [tax,setTax] = useState(savedEstimate.tax);
   const [markup,setMarkup] = useState(savedEstimate.markup);
@@ -144,6 +146,7 @@ function EstimatorSessionV18({
 
     const saved = writeEstimateV18(plan.id,{
       version:1,
+      tier,wasteOverride,
       prices,
       manualLines,
       tax,
@@ -159,6 +162,7 @@ function EstimatorSessionV18({
 
   },[
     plan.id,
+    tier,wasteOverride,
     prices,
     manualLines,
     tax,
@@ -173,6 +177,8 @@ function EstimatorSessionV18({
 
     const empty = emptyEstimateV18();
 
+    setTier(normalizeTierV19(empty.tier));
+    setWasteOverride(empty.wasteOverride??"");
     setPrices(empty.prices);
     setManualLines(empty.manualLines);
     setTax(empty.tax);
@@ -186,6 +192,7 @@ function EstimatorSessionV18({
       version:1,
       projectId:plan.id,
       projectName:plan.name,
+      tier,wasteOverride,
       prices,
       manualLines,
       tax,
@@ -239,6 +246,8 @@ function EstimatorSessionV18({
         "Replace the current estimate settings with this backup?"
       )) return;
 
+      setTier(normalizeTierV19(restored.tier));
+      setWasteOverride(restored.wasteOverride??"");
       setPrices(restored.prices);
       setManualLines(restored.manualLines);
       setTax(restored.tax);
@@ -260,8 +269,12 @@ function EstimatorSessionV18({
     [plan]
   );
 
-  const lines = [...takeoff.lines, ...manualLines];
+  const lines = useMemo(()=>tierLinesV19([...takeoff.lines,...manualLines],tier,wasteOverride),[takeoff,manualLines,tier,wasteOverride]);
 
+  const effectivePrice=(line:EstimateLineV17):PriceInputV17=>{
+    const stored=prices[line.key],base=defaultPriceV17(line);
+    return stored?{...stored,installed:stored.automaticRateV19?base.installed:stored.installed,waste:stored.automaticWasteV19?base.waste:stored.waste}:base;
+  };
   const totals = calculateTotalV17(
     lines,
     prices,
@@ -280,7 +293,7 @@ function EstimatorSessionV18({
     (
       filter === "unpriced" &&
       !calculateLineV17(
-        line, prices[line.key] ?? defaultPriceV17(line)
+        line, effectivePrice(line)
       )
     )
   );
@@ -292,8 +305,10 @@ function EstimatorSessionV18({
     setPrices(previous => ({
       ...previous,
       [line.key]: {
-        ...(previous[line.key] ?? defaultPriceV17(line)),
-        ...changes
+        ...effectivePrice(line),
+        ...changes,
+        automaticRateV19: changes.installed!==undefined||changes.mode!==undefined||changes.material!==undefined||changes.labor!==undefined ? false : previous[line.key]?.automaticRateV19??!previous[line.key],
+        automaticWasteV19: changes.waste!==undefined?false:previous[line.key]?.automaticWasteV19??!previous[line.key]
       }
     }));
   }
@@ -324,7 +339,7 @@ function EstimatorSessionV18({
 
   function exportRows() {
     return lines.map(line => {
-      const price = prices[line.key] ?? defaultPriceV17(line);
+      const price = effectivePrice(line);
       const cost = calculateLineV17(line,price);
 
       return [
@@ -332,11 +347,13 @@ function EstimatorSessionV18({
         line.name,
         line.quantity.toFixed(3),
         line.unit,
+        line.unit==="ft²"?orderQuantityV19(line.quantity,price.waste).toFixed(3):"",
+        prices[line.key]&&!prices[line.key].automaticRateV19?"Custom":line.rateOriginV19??"Manual",
         price.mode,
         price.mode === "installed" ? price.installed : "",
         price.mode === "separate" ? price.material : "",
         price.mode === "separate" ? price.labor : "",
-        price.mode === "separate" ? price.waste : "",
+        line.unit==="ft²"||price.mode==="separate" ? price.waste : "",
         cost?.material.toFixed(2) ?? "",
         cost?.labor.toFixed(2) ?? "",
         cost?.combined.toFixed(2) ?? "",
@@ -350,10 +367,12 @@ function EstimatorSessionV18({
   function exportCsv() {
     downloadCsv("techuvo-construction-estimate.csv",[
       ["Project",plan.name],
+      ["Finish tier",tier],
+      ["Disclaimer",ESTIMATE_DISCLAIMER_V19],
       ["Scope","Preliminary estimate; not a construction quote"],
       [],
       [
-        "Category","Item","Quantity","Unit","Price mode",
+        "Category","Item","Net quantity","Unit","Order quantity","Rate origin","Price mode",
         "Installed unit price","Material unit price",
         "Labor unit price","Waste percent",
         "Material cost","Labor cost","Combined cost",
@@ -383,7 +402,7 @@ function EstimatorSessionV18({
 
     const rows = lines.map(line => {
       const cost = calculateLineV17(
-        line, prices[line.key] ?? defaultPriceV17(line)
+        line, effectivePrice(line)
       );
 
       return `<tr>
@@ -412,7 +431,7 @@ function EstimatorSessionV18({
       <strong>TECHUVO ARCHITECT</strong>
       <h1>Construction Cost Estimate</h1>
       <h2>${escapeHtml(plan.name)}</h2>
-      <p>Preliminary priced scope; not a binding construction quote.</p>
+      <p>Finish tier: ${escapeHtml(tier)}. ${escapeHtml(ESTIMATE_DISCLAIMER_V19)}</p>
       <p>${totals.unpriced} line items require pricing.</p>
 
       <table>
@@ -449,11 +468,11 @@ function EstimatorSessionV18({
 
   const comparisonA = rateA.trim()
     ? validNumberV17(rateA)
-    : materialRateV66(materialA,surface)?.rate ?? null;
+    : benchmarkV19(materialA,surface,tier,materialCatalogV66.find(m=>m.id===materialA)?.name)?.rate ?? null;
 
   const comparisonB = rateB.trim()
     ? validNumberV17(rateB)
-    : materialRateV66(materialB,surface)?.rate ?? null;
+    : benchmarkV19(materialB,surface,tier,materialCatalogV66.find(m=>m.id===materialB)?.name)?.rate ?? null;
 
   const comparisonArea = validNumberV17(area) ?? 0;
 
@@ -486,6 +505,14 @@ function EstimatorSessionV18({
       </button>
     </nav>
 
+    <div className="ta-estimate-actions-v17">
+      <label>Finish tier <select value={tier} onChange={e=>setTier(normalizeTierV19(e.target.value))}>
+        <option value="standard">Standard</option><option value="premium">Premium</option><option value="luxury">Luxury</option>
+      </select></label>
+      <label>Default order waste <select value={wasteOverride} onChange={e=>setWasteOverride(e.target.value)}>
+        <option value="">Automatic (10% / stone 15%)</option><option value="10">10%</option><option value="15">15%</option><option value="20">20%</option><option value="0">0%</option>
+      </select></label>
+    </div>
     {tab === "project" ? <>
 
       <section className="ta-cost-summary-v17">
@@ -516,9 +543,7 @@ function EstimatorSessionV18({
       </div>
 
       <p className="ta-estimate-note-v17">
-        This is a partial construction estimate.
-        Unpriced and excluded items are not included in the subtotal.
-        Combined rates are not artificially divided into material and labor.
+        {ESTIMATE_DISCLAIMER_V19} Unpriced and excluded items are not included.
       </p>
 
       <div className="ta-estimate-actions-v17">
@@ -560,7 +585,7 @@ function EstimatorSessionV18({
 
       <div className="ta-cost-lines-v17">
         {visibleLines.map(line => {
-          const price = prices[line.key] ?? defaultPriceV17(line);
+          const price = effectivePrice(line);
           const cost = calculateLineV17(line,price);
 
           return <article key={line.key}>
@@ -568,12 +593,21 @@ function EstimatorSessionV18({
               <div>
                 <small>{line.category.toUpperCase()}</small>
                 <strong>{line.name}</strong>
-                <span>{number(line.quantity)} {line.unit}</span>
+                <span>{line.unit==="ft²"?"Net area: ":""}{number(line.quantity)} {line.unit}</span>
+                {line.unit==="ft²"&&<span>Order: {number(orderQuantityV19(line.quantity,price.waste))} ft²</span>}
+                <small>{prices[line.key]&&!prices[line.key].automaticRateV19?"Custom":line.rateOriginV19==="surface"?"Surface estimate":line.rateOriginV19==="family"?"Family estimate":line.rateOriginV19==="allowance"?"Planning allowance":line.rateOriginV19==="benchmark"?"Tier benchmark":"Manual pricing"}</small>
               </div>
 
               <b>{cost ? money(cost.total) : "Pricing required"}</b>
             </div>
 
+            {prices[line.key]&&<button type="button" onClick={()=>setPrices(previous=>{
+              const next={...previous};delete next[line.key];return next;
+            })}>Reset to tier benchmark</button>}
+            {price.mode==="installed"&&line.unit==="ft²"&&<label>Order waste (%; not added to installed labor)
+              <input type="number" min="0" max="1000" value={price.waste}
+                onChange={e=>updatePrice(line,{waste:e.target.value})}/>
+            </label>}
             <label>Calculation method
               <select value={price.mode}
                 onChange={e=>updatePrice(line,{

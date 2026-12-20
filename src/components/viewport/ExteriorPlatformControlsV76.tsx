@@ -64,14 +64,15 @@ export default function ExteriorPlatformControlsV76({focusDockedV8052=false}:{fo
     maxWidth:'min(310px,calc(100% - 244px))',maxHeight:'calc(100% - 72px)',overflowY:'auto'}}>
     <button type="button" onClick={()=>{if(!open)window.dispatchEvent(new Event('techuvo:v805:platform-open'));setOpen(!open);}} aria-expanded={open}
       style={{...btn,width:'100%',textAlign:'left',border:0,background:'transparent',padding:'11px 13px',display:'flex',justifyContent:'space-between'}}>
-      <span>Porches &amp; patios · {platforms.length}</span><span>{open?'−':'+'}</span>
+      <span>Exterior surfaces · {platforms.length}</span><span>{open?'−':'+'}</span>
     </button>
     {open&&<div style={{padding:'0 12px 12px',display:'grid',gap:10}}>
       <strong>New exterior platform</strong>
       <label style={label}>Type
         <select aria-label="Exterior type" style={input} value={draft.kind} onChange={e=>changeDraft({kind:e.target.value as ExteriorKindV76,
-          material:e.target.value==='deck'?'wood':e.target.value==='patio'?'stone-pavers':'concrete',covered:false,columns:false})}>
-          <option value="porch">Porch</option><option value="patio">Patio</option><option value="deck">Elevated deck</option>
+          material:e.target.value==='deck'?'wood':e.target.value==='patio'?'stone-pavers':e.target.value==='driveway'?'asphalt':'concrete',
+          ...(e.target.value==='driveway'?{width:3.5,depth:8,elevation:-0.08}:e.target.value==='walkway'?{width:1.3,depth:5,elevation:-0.08}:{}),covered:false,columns:false})}>
+          <option value="porch">Porch</option><option value="patio">Patio</option><option value="deck">Elevated deck</option><option value="driveway">Driveway</option><option value="walkway">Walkway</option>
         </select>
       </label>
       <label style={label}>Place along building envelope
@@ -89,7 +90,7 @@ export default function ExteriorPlatformControlsV76({focusDockedV8052=false}:{fo
       <label style={label}>Material
         <select style={input} value={draft.material} onChange={e=>changeDraft({material:e.target.value as ExteriorMaterialV76})}>
           <option value="concrete">Concrete</option><option value="stone-pavers">Stone pavers</option>
-          <option value="wood">Timber</option><option value="gravel">Gravel</option>
+          {draft.kind!=="driveway"&&draft.kind!=="walkway"&&<option value="wood">Timber</option>}<option value="gravel">Gravel</option><option value="asphalt">Asphalt</option><option value="brick-pavers">Brick pavers</option>
         </select>
       </label>
       {draft.kind==='porch'&&<>
@@ -120,12 +121,12 @@ export default function ExteriorPlatformControlsV76({focusDockedV8052=false}:{fo
         </div>
         <label style={label}>Finish
           <select value={edit.material} style={input} onChange={e=>setEdit({...edit,material:e.target.value})}>
-            {!['wood','stone-pavers','concrete','gravel'].includes(edit.material)&&<option value={edit.material}>Original · {edit.material}</option>}
-            <option value="wood">Timber</option><option value="stone-pavers">Stone pavers</option>
-            <option value="concrete">Concrete</option><option value="gravel">Gravel</option>
+            {!['wood','stone-pavers','concrete','gravel','asphalt','brick-pavers'].includes(edit.material)&&<option value={edit.material}>Original · {edit.material}</option>}
+            {selected.kind!=="driveway"&&selected.kind!=="walkway"&&<option value="wood">Timber</option>}<option value="stone-pavers">Stone pavers</option>
+            <option value="concrete">Concrete</option><option value="gravel">Gravel</option><option value="asphalt">Asphalt</option><option value="brick-pavers">Brick pavers</option>
           </select>
         </label>
-        <label style={{display:'flex',gap:7,alignItems:'center'}}><input type="checkbox" checked={edit.covered} onChange={e=>setEdit({...edit,covered:e.target.checked,columns:e.target.checked&&edit.columns})}/> Covered</label>
+        <label style={{display:'flex',gap:7,alignItems:'center'}}><input type="checkbox" disabled={selected.kind==="driveway"||selected.kind==="walkway"} checked={edit.covered} onChange={e=>setEdit({...edit,covered:e.target.checked,columns:e.target.checked&&edit.columns})}/> Covered</label>
         {edit.covered&&<label style={{display:'flex',gap:7,alignItems:'center'}}><input type="checkbox" checked={edit.columns} onChange={e=>setEdit({...edit,columns:e.target.checked})}/> Posts</label>}
         <button type="button" onClick={saveEdit} style={btn}>Save selected changes</button>
         <button type="button" onClick={deleteSelected} style={{...btn,background:'#fff3f1',borderColor:'#d6ada5',color:'#854237'}}>Remove selected (confirm)</button>

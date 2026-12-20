@@ -169,7 +169,9 @@ export const materialCatalogV66 = Array.from(
         ["wood", "Exterior timber decking"],
         ["concrete", "Concrete patio"],
         ["stone-pavers", "Natural stone pavers"],
-        ["gravel", "Gravel surface"]
+        ["gravel", "Gravel surface"],
+        ["asphalt","Asphalt surface"],["brick-pavers","Brick pavers"],
+        ...["driveway","walkway"].flatMap(kind=>["concrete","asphalt","gravel","brick-pavers","stone-pavers"].map(finish=>[kind+"-"+finish,kind[0].toUpperCase()+kind.slice(1)+" · "+finish.replaceAll("-"," ")]))
       ].map(([id,name]) => ({
         id: `exterior:${id}`,
         name

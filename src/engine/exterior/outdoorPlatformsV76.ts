@@ -1,7 +1,7 @@
 /** V76.1 exterior platforms are independent from all interior/structural floor slabs. */
 import type { Wall } from '../../types/architecture';
-export type ExteriorKindV76='porch'|'patio'|'deck';
-export type ExteriorMaterialV76='wood'|'stone-pavers'|'concrete'|'gravel';
+export type ExteriorKindV76='porch'|'patio'|'deck'|'driveway'|'walkway';
+export type ExteriorMaterialV76='wood'|'stone-pavers'|'concrete'|'gravel'|'asphalt'|'brick-pavers';
 export type ExteriorSideV76='north'|'south'|'east'|'west';
 export interface OutdoorPlatformV76 {
   id:string;
@@ -19,8 +19,8 @@ export interface OutdoorPlatformV76 {
   placedOnSideV76?:ExteriorSideV76;
 }
 export type NewPlatformDraftV76={kind:ExteriorKindV76;side:ExteriorSideV76;width:number;depth:number;offset:number;elevation:number;material:ExteriorMaterialV76;covered:boolean;columns:boolean};
-export const EXTERIOR_KINDS_V76:readonly ExteriorKindV76[]=['porch','patio','deck'];
-export const EXTERIOR_MATERIALS_V76:readonly ExteriorMaterialV76[]=['wood','stone-pavers','concrete','gravel'];
+export const EXTERIOR_KINDS_V76:readonly ExteriorKindV76[]=['porch','patio','deck','driveway','walkway'];
+export const EXTERIOR_MATERIALS_V76:readonly ExteriorMaterialV76[]=['wood','stone-pavers','concrete','gravel','asphalt','brick-pavers'];
 const near=(x:number,a:number,b:number)=>Number.isFinite(x)&&x>=a&&x<=b;
 export function validPlatformV76(value:OutdoorPlatformV76):string[] {
   const issues:string[]=[];
@@ -36,6 +36,11 @@ export function validPlatformV76(value:OutdoorPlatformV76):string[] {
   if(!near(value.thickness??0.11,0.08,1))issues.push('Thickness must be 0.08–1 metres');
   if(typeof value.material!=='string'||value.material.length>90)issues.push('Invalid material');
   if(value.kind&&!EXTERIOR_KINDS_V76.includes(value.kind))issues.push('Invalid exterior platform type');
+  if(value.kind==='driveway'||value.kind==='walkway'){
+    if(value.covered||value.columns)issues.push('Driveways and walkways cannot have canopy posts');
+    if(!['concrete','gravel','stone-pavers','brick-pavers','asphalt'].includes(value.material))issues.push('Invalid hardscape finish');
+    if(Math.abs(value.elevation)>0.25)issues.push('Ground hardscape requires near-grade elevation');
+  }
   return issues;
 }
 export function getPlatformSizeV76(platform:OutdoorPlatformV76){
@@ -70,11 +75,11 @@ export function proposePlatformV76(walls:readonly Wall[],draft:NewPlatformDraftV
   if(draft.side==='south')z=maxZ+outward+d/2;
   if(draft.side==='west'){x=minX-outward-draft.depth/2;w=draft.depth;d=draft.width;}
   if(draft.side==='east'){x=maxX+outward+draft.depth/2;w=draft.depth;d=draft.width;}
-  const platform:OutdoorPlatformV76={id,name:draft.kind==='porch'?'New Porch':draft.kind==='deck'?'New Deck':'New Patio',
+  const platform:OutdoorPlatformV76={id,name:draft.kind==='porch'?'New Porch':draft.kind==='deck'?'New Deck':draft.kind==='driveway'?'New Driveway':draft.kind==='walkway'?'New Walkway':'New Patio',
     bounds:[[x-w/2,z-d/2],[x+w/2,z+d/2]],elevation:draft.elevation,
     material:draft.material,covered:draft.kind==='porch'&&draft.covered,
     columns:draft.kind==='porch'&&draft.covered&&draft.columns,
-    thickness:draft.kind==='deck'?0.14:0.11,
+    thickness:draft.kind==='deck'?0.14:draft.kind==='driveway'?0.15:0.11,
     kind:draft.kind,authoredV76:true,placedOnSideV76:draft.side};
   return validPlatformV76(platform).length?null:platform;
 }

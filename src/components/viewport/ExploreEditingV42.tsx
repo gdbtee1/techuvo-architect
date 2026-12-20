@@ -261,7 +261,7 @@ function NumericEdit({label,value,apply,min=0.1,max=1000}: {label:string;value:n
   </label>;
 }
 
-function AdvancedExploreEditPanelV59({feedback,close}: {feedback:string;close:()=>void}) {
+function AdvancedExploreEditPanelV59({feedback,close,initialWallScopeV19="auto"}: {feedback:string;close:()=>void;initialWallScopeV19?:WallPaintScopeV73O}) {
   const plan=useArchitectStore(s=>s.plan);
   const selectedWallId=useArchitectStore(s=>s.selectedWallId);
   const selectedOpeningId=useArchitectStore(s=>s.selectedOpeningId);
@@ -284,7 +284,7 @@ function AdvancedExploreEditPanelV59({feedback,close}: {feedback:string;close:()
   const undo=useArchitectStore(s=>s.undo);
   const redo=useArchitectStore(s=>s.redo);
   const [showLibrary,setShowLibrary]=useState(false);
-  const [wallFinishScopeV73O,setWallFinishScopeV73O]=useState<WallPaintScopeV73O>('auto');
+  const [wallFinishScopeV73O,setWallFinishScopeV73O]=useState<WallPaintScopeV73O>(initialWallScopeV19);
   const [wallFinishMessageV73O,setWallFinishMessageV73O]=useState('');
   const selectedStair=plan.levels?.flatMap(l=>l.staircases??[]).find(stair=>stair.id===selectedStairId);
   const stairChoices=(plan.levels??[]).flatMap(level=>(level.staircases??[])
@@ -541,6 +541,12 @@ function QuickSurfaceEditorV59({
     "actions"|"materials"|"advanced"
   >("actions");
 
+  const walls=useArchitectStore(s=>s.plan.walls);
+  const face=useArchitectStore(s=>s.selectedWallFaceV73O);
+  const [chosenScope,setChosenScope]=useState<WallPaintScopeV73O|null>(null);
+  const automatic=kind==="wall"?previewWallPaintV73O(walls,id,face):null;
+  const scope=chosenScope==="face"||chosenScope===automatic?.scope?chosenScope??"face":(automatic?.scope==="room"?"room":"face");
+  const preview=kind==="wall"?previewWallPaintV73O(walls,id,face,scope):null;
   const dismiss=()=>{
     useArchitectStore.getState().clearSelection();
   };
@@ -549,6 +555,7 @@ function QuickSurfaceEditorV59({
     return <AdvancedExploreEditPanelV59
       feedback={feedback}
       close={close}
+      initialWallScopeV19={scope}
     />;
   }
 
@@ -567,7 +574,7 @@ function QuickSurfaceEditorV59({
         id,
         state.selectedWallFaceV73O,
         material as WallMaterialId,
-        "face"
+        preview?.scope??"face"
       );
 
       if(count>0)dismiss();
@@ -637,6 +644,15 @@ function QuickSurfaceEditorV59({
 
     {mode==="materials" && <>
 
+      {kind==="wall"&&<label style={{display:"grid",gap:4,fontSize:12}}>
+        Apply to
+        <select value={scope} onChange={e=>setChosenScope(e.target.value as WallPaintScopeV73O)}>
+          {automatic?.scope==="room"&&<option value="room">Entire room</option>}
+          <option value="face">Selected wall only</option>
+          {automatic?.scope==="exterior"&&<option value="exterior">Exterior faces</option>}
+        </select>
+        <small>{preview?.targetIds.length??0} wall(s) · {preview?.reason}</small>
+      </label>}
       <div className="techuvo-swatches-v59">
 
         {materials.map(item=>{
