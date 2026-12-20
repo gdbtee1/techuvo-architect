@@ -11,6 +11,7 @@ export type SavedEstimateV18 = {
   version: 1;
   tier?: FinishTierV19;
   wasteOverride?: string;
+  budget?: string;
   prices: Record<string, PriceInputV17>;
   manualLines: EstimateLineV17[];
   tax: string;
@@ -23,6 +24,7 @@ export function emptyEstimateV18(): SavedEstimateV18 {
     version: 1,
     tier: "standard",
     wasteOverride: "",
+    budget: "",
     prices: {},
     manualLines: [],
     tax: "0",
@@ -135,6 +137,7 @@ export function normalizeEstimateV18(
     version: 1,
     tier: normalizeTierV19(raw.tier),
     wasteOverride: Number(raw.wasteOverride)<=1000 ? validTextNumber(raw.wasteOverride) : "",
+    budget: validTextNumber(raw.budget),
     prices,
     manualLines,
     tax: validTextNumber(raw.tax,"0"),

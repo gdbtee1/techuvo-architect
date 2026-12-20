@@ -1,3 +1,4 @@
+import {budgetSummaryV20} from "../../engine/estimating/budgetScenariosV8020";
 import {useEffect,useState} from "react";
 import {useArchitectStore} from "../../store/useArchitectStore";
 import {constructionTakeoffV17,calculateTotalV17} from "../../engine/estimating/constructionEstimateV8017";
@@ -8,7 +9,7 @@ const usd=(n:number)=>n.toLocaleString("en-US",{style:"currency",currency:"USD",
 export default function LiveEstimateV8019({hidden=false}:{hidden?:boolean}){
   const plan=useArchitectStore(s=>s.plan);
   const [revision,setRevision]=useState(0);
-  const [result,setResult]=useState<{id:string;total:number;unpriced:number;delta:number;tier:string;warnings:number}|null>(null);
+  const [result,setResult]=useState<{id:string;total:number;unpriced:number;delta:number;tier:string;warnings:number;budget:ReturnType<typeof budgetSummaryV20>}|null>(null);
   useEffect(()=>{
     const refresh=()=>setRevision(r=>r+1);
     window.addEventListener("techuvo:estimate-saved-v8019",refresh);
@@ -24,7 +25,7 @@ export default function LiveEstimateV8019({hidden=false}:{hidden?:boolean}){
         const lines=tierLinesV19([...takeoff.lines,...saved.manualLines],tier,saved.wasteOverride);
         const totals=calculateTotalV17(lines,saved.prices,Number(saved.tax),Number(saved.markup),Number(saved.contingency));
         setResult(previous=>({id:plan.id,total:totals.total,unpriced:totals.unpriced,
-          delta:previous?.id===plan.id?totals.total-previous.total:0,tier,warnings:takeoff.warnings.length}));
+          delta:previous?.id===plan.id?totals.total-previous.total:0,tier,warnings:takeoff.warnings.length,budget:budgetSummaryV20(saved.budget??"",totals.total)}));
       }catch{setResult(null);}
     },400);
     return ()=>window.clearTimeout(timer);
@@ -35,5 +36,6 @@ export default function LiveEstimateV8019({hidden=false}:{hidden?:boolean}){
     <small>Priced scope · {result?.id===plan.id?result.tier:"Estimate"}</small>
     <strong>{result?.id===plan.id?usd(result.total):"Estimate…"}</strong>
     {result?.id===plan.id&&<small>{result.unpriced} unpriced{Math.abs(result.delta)>=1?" · "+(result.delta>0?"+":"−")+usd(Math.abs(result.delta)):""} ›</small>}
+    {result?.id===plan.id&&result.budget&&<small>{result.budget.over?"Over ":"Left "}{usd(Math.abs(result.budget.remaining))}</small>}
   </button>;
 }

@@ -1,0 +1,6 @@
+.ta-budget-v20{display:grid;gap:8px;padding:12px;border:1px solid #b8c9cd;border-radius:8px;background:#f1f6f5;color:#253e42;margin:8px 0}
+.ta-budget-v20 label{display:grid;gap:5px;font-size:13px}.ta-budget-v20 input{width:100%;box-sizing:border-box;min-height:40px;font-size:16px}
+.ta-budget-meter-v20{height:7px;border-radius:8px;overflow:hidden;background:#cddbdc}.ta-budget-meter-v20 span{display:block;height:100%;border-radius:8px}
+.ta-budget-v20 small{display:block;color:#52676b;font-size:11px}.ta-budget-category-v20{display:flex!important;justify-content:space-between;text-align:left;width:100%;margin:4px 0;gap:8px;text-transform:capitalize}
+.ta-finish-quote-v20{border:1px solid #aac4c9;border-radius:7px;padding:8px;display:grid;gap:5px;font-size:12px;background:#eff8f7;color:#24454a}
+.ta-finish-quote-v20 strong{font-size:15px}.ta-finish-quote-v20 button{min-height:36px}

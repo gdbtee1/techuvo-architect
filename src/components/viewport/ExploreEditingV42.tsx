@@ -1,3 +1,7 @@
+import {useEffect as useEstimateEffectV20} from "react";
+import {compareFinishV20} from "../../engine/estimating/budgetScenariosV8020";
+import {readEstimateV18} from "../../engine/estimating/estimatePersistenceV8018";
+import "../estimating/BudgetEstimateV8020.css";
 import "./MobileSurfaceEditorV52B.css";
 import type {SurfaceFinishV27} from "../../types/architecture";
 import {SURFACE_FINISHES_V27} from "../../engine/lighting/surfaceFinishV8016B27";
@@ -541,12 +545,28 @@ function QuickSurfaceEditorV59({
     "actions"|"materials"|"advanced"
   >("actions");
 
-  const walls=useArchitectStore(s=>s.plan.walls);
+  const planV20=useArchitectStore(s=>s.plan);
+  const walls=planV20.walls;
   const face=useArchitectStore(s=>s.selectedWallFaceV73O);
   const [chosenScope,setChosenScope]=useState<WallPaintScopeV73O|null>(null);
   const automatic=kind==="wall"?previewWallPaintV73O(walls,id,face):null;
   const scope=chosenScope==="face"||chosenScope===automatic?.scope?chosenScope??"face":(automatic?.scope==="room"?"room":"face");
   const preview=kind==="wall"?previewWallPaintV73O(walls,id,face,scope):null;
+  const [compareV20,setCompareV20]=useState(false);
+  const [candidateV20,setCandidateV20]=useState<string|null>(null);
+  const [quoteV20,setQuoteV20]=useState<{plan:typeof planV20;material:string;side:typeof face;scope:typeof scope;result:ReturnType<typeof compareFinishV20>}|null>(null);
+  useEstimateEffectV20(()=>{
+    if(!compareV20||!candidateV20||mode!=="materials"||(kind!=="wall"&&kind!=="floor"))return;
+    const timer=window.setTimeout(()=>{
+      let result:ReturnType<typeof compareFinishV20>=null;
+      try{result=compareFinishV20(planV20,readEstimateV18(planV20.id),{kind,id,material:candidateV20,side:face,scope});}
+      catch(error){console.warn("Finish estimate preview unavailable",error);}
+      setQuoteV20({plan:planV20,material:candidateV20,side:face,scope,result});
+    },80);
+    return ()=>window.clearTimeout(timer);
+  },[compareV20,candidateV20,mode,kind,id,planV20,face,scope]);
+  const validQuoteV20=quoteV20?.plan===planV20&&quoteV20.material===candidateV20&&quoteV20.side===face&&quoteV20.scope===scope?quoteV20:null;
+  const usdV20=(value:number)=>value.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2});
   const dismiss=()=>{
     useArchitectStore.getState().clearSelection();
   };
@@ -653,6 +673,20 @@ function QuickSurfaceEditorV59({
         </select>
         <small>{preview?.targetIds.length??0} wall(s) · {preview?.reason}</small>
       </label>}
+      <button type="button" aria-pressed={compareV20} onClick={()=>{setCompareV20(v=>!v);setCandidateV20(null);setQuoteV20(null);}}>
+        {compareV20?"Price preview on · tap to disable":"Compare prices"}
+      </button>
+      {compareV20&&candidateV20&&<div className="ta-finish-quote-v20" role="status">
+        <strong>{materials.find(m=>m.id===candidateV20)?.name??candidateV20}</strong>
+        {!validQuoteV20?"Calculating priced scope…":validQuoteV20.result?<>
+          <span>{validQuoteV20.result.tier} tier · priced scope only</span>
+          <strong>{validQuoteV20.result.unresolved?"Partial change: ":"Estimate change: "}{validQuoteV20.result.delta>0?"+":validQuoteV20.result.delta<0?"−":""}{usdV20(Math.abs(validQuoteV20.result.delta))}</strong>
+          <span>After change: {usdV20(validQuoteV20.result.after)}</span>
+          <small>{validQuoteV20.result.unpriced} unpriced items. {validQuoteV20.result.unresolved?"Affected finish pricing is incomplete.":""}</small>
+          {validQuoteV20.result.budget&&<small>{validQuoteV20.result.budget.over?"Over target: ":"Remaining against priced scope: "}{usdV20(Math.abs(validQuoteV20.result.budget.remaining))}</small>}
+        </>:"Estimate unavailable for this selection."}
+        <button type="button" disabled={!validQuoteV20} onClick={()=>applyMaterial(candidateV20)}>Apply material</button>
+      </div>}
       <div className="techuvo-swatches-v59">
 
         {materials.map(item=>{
@@ -662,7 +696,8 @@ function QuickSurfaceEditorV59({
           return <button
             type="button"
             key={item.id}
-            onClick={()=>applyMaterial(item.id)}
+            aria-pressed={compareV20?candidateV20===item.id:undefined}
+            onClick={()=>{if(compareV20){if(candidateV20!==item.id){setCandidateV20(item.id);setQuoteV20(null);}}else applyMaterial(item.id);}}
           >
 
             {asset && <img

@@ -1,3 +1,5 @@
+import {budgetSummaryV20,categoryTotalsV20} from "../../engine/estimating/budgetScenariosV8020";
+import "./BudgetEstimateV8020.css";
 import {benchmarkV19,normalizeTierV19,tierLinesV19,orderQuantityV19,ESTIMATE_DISCLAIMER_V19,type FinishTierV19} from "../../engine/estimating/tierPricingV8019";
 // TECHUVO_ESTIMATE_AUTOSAVE_V8018
 
@@ -117,6 +119,7 @@ function EstimatorSessionV18({
 
   const [tier,setTier]=useState<FinishTierV19>(normalizeTierV19(savedEstimate.tier));
   const [wasteOverride,setWasteOverride]=useState(savedEstimate.wasteOverride??"");
+  const [budget,setBudget]=useState(savedEstimate.budget??"");
   const [filter,setFilter] = useState("all");
   const [tax,setTax] = useState(savedEstimate.tax);
   const [markup,setMarkup] = useState(savedEstimate.markup);
@@ -146,7 +149,7 @@ function EstimatorSessionV18({
 
     const saved = writeEstimateV18(plan.id,{
       version:1,
-      tier,wasteOverride,
+      tier,wasteOverride,budget,
       prices,
       manualLines,
       tax,
@@ -162,7 +165,7 @@ function EstimatorSessionV18({
 
   },[
     plan.id,
-    tier,wasteOverride,
+    tier,wasteOverride,budget,
     prices,
     manualLines,
     tax,
@@ -179,6 +182,7 @@ function EstimatorSessionV18({
 
     setTier(normalizeTierV19(empty.tier));
     setWasteOverride(empty.wasteOverride??"");
+    setBudget(empty.budget??"");
     setPrices(empty.prices);
     setManualLines(empty.manualLines);
     setTax(empty.tax);
@@ -192,7 +196,7 @@ function EstimatorSessionV18({
       version:1,
       projectId:plan.id,
       projectName:plan.name,
-      tier,wasteOverride,
+      tier,wasteOverride,budget,
       prices,
       manualLines,
       tax,
@@ -248,6 +252,7 @@ function EstimatorSessionV18({
 
       setTier(normalizeTierV19(restored.tier));
       setWasteOverride(restored.wasteOverride??"");
+      setBudget(restored.budget??"");
       setPrices(restored.prices);
       setManualLines(restored.manualLines);
       setTax(restored.tax);
@@ -283,6 +288,8 @@ function EstimatorSessionV18({
     Number(contingency)
   );
 
+  const budgetSummary=budgetSummaryV20(budget,totals.total);
+  const breakdown=categoryTotalsV20(lines,prices);
   const categories = [
     ...new Set(lines.map(line => line.category))
   ];
@@ -368,6 +375,8 @@ function EstimatorSessionV18({
     downloadCsv("techuvo-construction-estimate.csv",[
       ["Project",plan.name],
       ["Finish tier",tier],
+      ["Target budget USD",budgetSummary?.target??""],
+      ["Remaining against priced scope USD",budgetSummary?.remaining??""],
       ["Disclaimer",ESTIMATE_DISCLAIMER_V19],
       ["Scope","Preliminary estimate; not a construction quote"],
       [],
@@ -386,6 +395,9 @@ function EstimatorSessionV18({
       ["Contingency",totals.contingency.toFixed(2)],
       ["Estimated priced scope",totals.total.toFixed(2)],
       ["Unpriced lines",totals.unpriced],
+      [],
+      ["Category","Priced subtotal before project adjustments","Unpriced lines"],
+      ...breakdown.map(row=>[row.category,row.subtotal.toFixed(2),row.unpriced]),
       ...takeoff.warnings.map(note => ["Review note",note])
     ]);
   }
@@ -446,6 +458,9 @@ function EstimatorSessionV18({
       <p>Markup: ${money(totals.markup)}</p>
       <p>Contingency: ${money(totals.contingency)}</p>
       <p class="total">Estimated priced scope: ${money(totals.total)}</p>
+      ${budgetSummary?`<p>Budget target: ${money(budgetSummary.target)} · ${budgetSummary.over?"Over by":"Remaining against priced scope"}: ${money(Math.abs(budgetSummary.remaining))}</p>`:""}
+      <h3>Category subtotals (before project adjustments)</h3>
+      <table><tbody>${breakdown.map(row=>`<tr><td>${escapeHtml(row.category)}</td><td>${money(row.subtotal)}</td><td>${row.unpriced} unpriced</td></tr>`).join("")}</tbody></table>
       <h3>Quantity review and exclusions</h3>
       <ul>${takeoff.warnings.map(
         note => `<li>${escapeHtml(note)}</li>`
@@ -528,6 +543,25 @@ function EstimatorSessionV18({
         </span>
       </section>
 
+      <section className="ta-budget-v20">
+        <label>Target project budget (USD)
+          <input type="number" min="0" max="1000000000" step="100" inputMode="decimal" placeholder="Set a budget" value={budget} onChange={e=>setBudget(e.target.value)}/>
+        </label>
+        {budgetSummary&&<>
+          <div className="ta-budget-meter-v20" role="progressbar" aria-label="Priced share of budget" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.min(100,Math.round(budgetSummary.percent))}>
+            <span style={{width:Math.min(100,budgetSummary.percent)+"%",background:budgetSummary.over?"#a44a35":"#458b7c"}}/>
+          </div>
+          <strong>{budgetSummary.over?"Over budget by ":"Remaining against priced scope: "}{money(Math.abs(budgetSummary.remaining))}</strong>
+          <small>{budgetSummary.percent.toFixed(1)}% of target · excludes unpriced and unmeasured work</small>
+        </>}
+        <details>
+          <summary>Category cost breakdown</summary>
+          <small>Priced subtotals before project adjustments. Select a category to filter items.</small>
+          {breakdown.map(row=><button type="button" key={row.category} className="ta-budget-category-v20" onClick={()=>setFilter(row.category)}>
+            <span>{row.category}<small>{row.unpriced} unpriced</small></span><b>{money(row.subtotal)}</b>
+          </button>)}
+        </details>
+      </section>
       <div className="ta-cost-grid-v17">
         {[
           ["Materials",totals.material],
