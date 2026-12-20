@@ -1,3 +1,12 @@
+// TECHUVO_ESTIMATE_AUTOSAVE_V8018
+
+import {
+  readEstimateV18,
+  writeEstimateV18,
+  emptyEstimateV18,
+  normalizeEstimateV18
+} from "../../engine/estimating/estimatePersistenceV8018";
+
 import { useMemo, useState, useEffect, useRef } from "react";
 
 import type { FloorPlan } from "../../types/architecture";
@@ -72,7 +81,14 @@ function downloadCsv(filename: string, rows: unknown[][]) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-export default function PriceEstimatorV66({
+export default function PriceEstimatorV66(props: {
+  plan: FloorPlan;
+  onClose: () => void;
+}) {
+  return <EstimatorSessionV18 key={props.plan.id} {...props}/>;
+}
+
+function EstimatorSessionV18({
   plan,
   onClose
 }: {
@@ -80,20 +96,29 @@ export default function PriceEstimatorV66({
   onClose: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
+  const restoreInputV18 = useRef<HTMLInputElement>(null);
+
+  const [savedEstimate] = useState(
+    () => readEstimateV18(plan.id)
+  );
+
+  const [saveStatus,setSaveStatus] = useState(
+    "Saving locally..."
+  );
 
   const [tab,setTab] =
     useState<"project"|"calculator">("project");
 
   const [prices,setPrices] =
-    useState<Record<string,PriceInputV17>>({});
+    useState<Record<string,PriceInputV17>>(savedEstimate.prices);
 
   const [manualLines,setManualLines] =
-    useState<EstimateLineV17[]>([]);
+    useState<EstimateLineV17[]>(savedEstimate.manualLines);
 
   const [filter,setFilter] = useState("all");
-  const [tax,setTax] = useState("0");
-  const [markup,setMarkup] = useState("0");
-  const [contingency,setContingency] = useState("0");
+  const [tax,setTax] = useState(savedEstimate.tax);
+  const [markup,setMarkup] = useState(savedEstimate.markup);
+  const [contingency,setContingency] = useState(savedEstimate.contingency);
 
   const [manualName,setManualName] = useState("");
   const [manualQuantity,setManualQuantity] = useState("1");
@@ -114,6 +139,121 @@ export default function PriceEstimatorV66({
 
     dialog.current?.showModal();
   }, []);
+
+  useEffect(() => {
+
+    const saved = writeEstimateV18(plan.id,{
+      version:1,
+      prices,
+      manualLines,
+      tax,
+      markup,
+      contingency
+    });
+
+    setSaveStatus(
+      saved
+        ? "Estimate saved on this device"
+        : "Local storage unavailable · export a backup"
+    );
+
+  },[
+    plan.id,
+    prices,
+    manualLines,
+    tax,
+    markup,
+    contingency
+  ]);
+
+  function resetEstimateV18() {
+    if (!window.confirm(
+      "Reset saved pricing, custom items and adjustments for this property?"
+    )) return;
+
+    const empty = emptyEstimateV18();
+
+    setPrices(empty.prices);
+    setManualLines(empty.manualLines);
+    setTax(empty.tax);
+    setMarkup(empty.markup);
+    setContingency(empty.contingency);
+    setFilter("all");
+  }
+
+  function backupEstimateV18() {
+    const content = {
+      version:1,
+      projectId:plan.id,
+      projectName:plan.name,
+      prices,
+      manualLines,
+      tax,
+      markup,
+      contingency
+    };
+
+    const url = URL.createObjectURL(
+      new Blob(
+        [JSON.stringify(content,null,2)],
+        {type:"application/json"}
+      )
+    );
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "techuvo-estimate-settings.json";
+    link.click();
+
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+
+  // TECHUVO_ESTIMATE_RESTORE_V8018
+
+  async function restoreEstimateV18(file: File) {
+
+    try {
+      if (file.size > 2_000_000) {
+        throw new Error("Estimate backup is too large.");
+      }
+
+      const raw = JSON.parse(await file.text());
+
+      if (
+        !raw ||
+        typeof raw !== "object" ||
+        raw.version !== 1
+      ) {
+        throw new Error("Unsupported estimate backup.");
+      }
+
+      if (raw.projectId !== plan.id) {
+        throw new Error(
+          "This backup belongs to a different project."
+        );
+      }
+
+      const restored = normalizeEstimateV18(raw);
+
+      if (!window.confirm(
+        "Replace the current estimate settings with this backup?"
+      )) return;
+
+      setPrices(restored.prices);
+      setManualLines(restored.manualLines);
+      setTax(restored.tax);
+      setMarkup(restored.markup);
+      setContingency(restored.contingency);
+      setFilter("all");
+
+    } catch (error) {
+      window.alert(
+        error instanceof Error
+          ? error.message
+          : "Unable to restore estimate settings."
+      );
+    }
+  }
 
   const takeoff = useMemo(
     () => constructionTakeoffV17(plan),
@@ -383,6 +523,26 @@ export default function PriceEstimatorV66({
 
       <div className="ta-estimate-actions-v17">
         <button onClick={exportCsv}>Export CSV</button>
+        <button onClick={backupEstimateV18}>Backup settings</button>
+
+        <button onClick={()=>restoreInputV18.current?.click()}>
+          Restore settings
+        </button>
+
+        <input
+          ref={restoreInputV18}
+          type="file"
+          accept=".json,application/json"
+          hidden
+          style={{display:"none"}}
+          onChange={event=>{
+            const file = event.target.files?.[0];
+
+            if (file) void restoreEstimateV18(file);
+
+            event.target.value = "";
+          }}
+        />
         <button onClick={printEstimate}>Print / PDF</button>
 
         <select value={filter}
@@ -659,9 +819,14 @@ export default function PriceEstimatorV66({
     </section>}
 
     <footer>
-      Preliminary USD planning estimates.
-      Confirm supplier prices and measured quantities.
-      Export estimates before closing.
+      <div>{saveStatus}</div>
+      <div>
+        Preliminary USD planning estimates.
+        Confirm supplier prices and measured quantities.
+      </div>
+      <button onClick={resetEstimateV18}>
+        Reset estimate
+      </button>
     </footer>
   </dialog>;
 }
