@@ -2042,6 +2042,28 @@ export default function Residential3D({
     };
   }, []);
 
+  // TECHUVO_DEMO_WALK_EDIT_V58
+  useEffect(()=>{
+    if(!explore)return;
+
+    const requested =
+      new URLSearchParams(window.location.search)
+        .get("demo")==="1";
+
+    const startup =
+      sessionStorage.getItem(
+        "techuvo:demo-walk-edit-v58"
+      )==="1";
+
+    if(requested || startup){
+      sessionStorage.removeItem(
+        "techuvo:demo-walk-edit-v58"
+      );
+
+      setEdit3D(true);
+    }
+  },[explore]);
+
   function enterEdit3D() {
     if (document.pointerLockElement) document.exitPointerLock();
     setEditFeedback("");

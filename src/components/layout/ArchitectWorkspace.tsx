@@ -1598,65 +1598,115 @@ export default function ArchitectWorkspace() {
         level.staircases?.length
       ));
 
+    // TECHUVO_ORIGINAL_DEMO_V58
     if(
       !incomingId &&
       !existingProjectV54 &&
       emptyPlanV54 &&
       !localStorage.getItem("techuvo-demo-started-v54")
     ) {
-      try {
-        const demo=createConstructedTemplate("agricultural");
-        const issues=validateConstructedPlan(demo);
+      const controller = new AbortController();
 
-        if(issues.length)throw new Error(issues.join("; "));
+      async function loadOriginalDemoV58(){
 
-        // Preserve the original empty workspace.
-        projects[designCategory]=currentPlan;
-        projects.agricultural=demo;
+        try{
+          let demo:ReturnType<typeof createConstructedTemplate>;
 
-        localStorage.setItem(
-          TECHUVO_PROJECT_KEY,
-          JSON.stringify(projects)
-        );
-        localStorage.setItem(
-          TECHUVO_ACTIVE_KEY,
-          "agricultural"
-        );
-        localStorage.setItem(
-          "techuvo-demo-started-v54",
-          "1"
-        );
+          try{
+            const response=await fetch(
+              import.meta.env.BASE_URL +
+              "templates/farm_barndominium_deluxe.json",
+              {signal:controller.signal}
+            );
 
-        useArchitectStore.setState({
-          plan:demo,
-          past:[],
-          future:[],
-          selectedWallId:null,
-          selectedOpeningId:null,
-          selectedObjectId:null,
-          selectedSpaceId:null,
-          activeTool:"select",
-          editorMode:"3d"
-        });
+            if(!response.ok){
+              throw new Error("Template HTTP "+response.status);
+            }
 
-        setDesignCategory("agricultural");
+            const candidate:unknown=await response.json();
 
-        // Phones enter the immersive experience automatically.
-        // Desktop retains its professional workspace.
-        if(
-          window.matchMedia("(pointer:coarse)").matches ||
-          new URLSearchParams(window.location.search).get("demo")==="1"
-        ) {
+            if(!isWorkspacePlan(candidate) ||
+               !candidate.levels?.length ||
+               !candidate.levels.some(
+                 level=>level.id===candidate.activeLevelId
+               )){
+              throw new Error("Invalid original demo plan");
+            }
+
+            demo=candidate;
+
+          }catch(error){
+
+            if(controller.signal.aborted)return;
+
+            console.warn(
+              "[Techuvo V58] Using constructed demo fallback",
+              error
+            );
+
+            demo=createConstructedTemplate("agricultural");
+
+            const issues=validateConstructedPlan(demo);
+
+            if(issues.length)
+              throw new Error(issues.join("; "));
+          }
+
+          // Never overwrite a project edited while loading.
+          if(controller.signal.aborted ||
+             useArchitectStore.getState().plan!==currentPlan){
+            return;
+          }
+
+          const nextProjects=readStoredProjects();
+
+          nextProjects[designCategory]=currentPlan;
+          nextProjects.agricultural=demo;
+
+          localStorage.setItem(
+            TECHUVO_PROJECT_KEY,
+            JSON.stringify(nextProjects)
+          );
+
+          localStorage.setItem(
+            TECHUVO_ACTIVE_KEY,
+            "agricultural"
+          );
+
+          sessionStorage.setItem(
+            "techuvo:demo-walk-edit-v58","1"
+          );
+
+          useArchitectStore.setState({
+            plan:demo,
+            past:[],
+            future:[],
+            selectedWallId:null,
+            selectedOpeningId:null,
+            selectedSpaceId:null,
+            selectedObjectId:null,
+            activeTool:"select",
+            editorMode:"3d"
+          });
+
+          localStorage.setItem(
+            "techuvo-demo-started-v54","1"
+          );
+
+          setDesignCategory("agricultural");
           setLaunchDemoV54(true);
+
+        }catch(error){
+          console.error(
+            "[Techuvo V58] Demo startup failed",
+            error
+          );
         }
-
-        console.info("[TECHUVO V54 DEMO]",demo.name);
-
-        return;
-
-      } catch(error) {
-        console.warn("Demo startup skipped:",error);
       }
+
+      void loadOriginalDemoV58();
+
+      return ()=>controller.abort();
     }
 
 
