@@ -162,9 +162,9 @@ export default function TechuvoMasterCatalog({
     setError("");
 
     try{
-      const path = entry.planFile.replace(/^\\/+/, "");
+      const path = entry.planFile.replace(/^\/+/, "");
 
-      if(!/^templates\\/[a-z0-9_-]+\\.json$/.test(path)){
+      if(!/^templates\/[a-z0-9_-]+\.json$/.test(path)){
         throw new Error("Invalid template path");
       }
 
@@ -362,7 +362,7 @@ export default function TechuvoMasterCatalog({
               }}
             >
               {entry.previewImage && <img
-                src={BASE+entry.previewImage.replace(/^\\/+/, "")}
+                src={BASE+entry.previewImage.replace(/^\/+/, "")}
                 alt=""
                 loading="lazy"
                 style={{
