@@ -509,6 +509,7 @@ type QuickKindV59 = "wall" | "floor" | "door" | "window";
 type QuickPropsV59 = {
   feedback:string;
   close:()=>void;
+  showUnselectedV62?:boolean;
 };
 
 const previewMapsV59:Record<string,string> = {
@@ -744,5 +745,7 @@ export function ExploreEditPanelV42(
     />;
   }
 
-  return <AdvancedExploreEditPanelV59 {...props}/>;
+  return props.showUnselectedV62
+    ? <AdvancedExploreEditPanelV59 {...props}/>
+    : null;
 }

@@ -196,3 +196,70 @@
     grid-template-columns:repeat(3,minmax(0,1fr));
   }
 }
+
+/* TECHUVO_OVERLAY_POLICY_V62 */
+
+.techuvo-walk-tools-v62 {
+  position:relative;
+}
+
+.techuvo-walk-tools-v62 summary {
+  cursor:pointer;
+  font-weight:600;
+}
+
+.techuvo-walk-tools-v62 > div {
+  position:absolute;
+  top:calc(100% + 8px);
+  right:0;
+  width:180px;
+  padding:5px;
+  display:grid;
+  gap:5px;
+  background:#263c45;
+  color:white;
+  border-radius:6px;
+}
+
+.techuvo-walk-tools-v62 button {
+  min-height:38px;
+  text-align:left;
+  border:0;
+  background:#354e58;
+  color:white;
+  cursor:pointer;
+  padding:8px;
+}
+
+@media (max-width:900px), (pointer:coarse) {
+  .techuvo-walk-tools-v62 {
+    display:none!important;
+  }
+}
+
+/* Scene and lighting settings temporarily own the panel space. */
+body:has(.techuvo-scene-menu-v60)
+.techuvo-quick-edit-v59,
+
+body:has(.techuvo-scene-menu-v60)
+.techuvo-mobile-inspector-v52b,
+
+body:has(.techuvo-scene-menu-v60)
+[aria-label="Construction X-ray controls"],
+
+body:has(.techuvo-scene-menu-v60)
+.techuvo-graphics-panel-v62 {
+  display:none!important;
+}
+
+/* Do not compete with the quick surface editor. */
+body:has(.techuvo-quick-edit-v59)
+.techuvo-slab-boundary-panel-v62[data-draft="false"] {
+  display:none!important;
+}
+
+/* Active construction drafts retain priority. */
+body:has(.techuvo-slab-boundary-panel-v62[data-draft="true"])
+.techuvo-quick-edit-v59 {
+  display:none!important;
+}

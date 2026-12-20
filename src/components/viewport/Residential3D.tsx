@@ -1926,6 +1926,63 @@ export default function Residential3D({
   const [xrayScopeV73L,setXrayScopeV73L]=useState<XRayScopeV73L>('below');
   const [xrayDisplayV73N,setXrayDisplayV73N]=useState<'natural'|'upper'|'outlines'>('natural');
   const [xrayOpacityV73L,setXrayOpacityV73L]=useState(0.23);
+
+  // TECHUVO_OVERLAY_POLICY_V62
+  const [overlayV62,setOverlayV62]=useState<
+    "xray"|"graphics"|"advanced"|null
+  >(null);
+
+  const contextualSelectionV62=useArchitectStore(
+    state=>Boolean(
+      state.selectedWallId ||
+      state.selectedOpeningId ||
+      state.selectedSpaceId ||
+      state.selectedStairId ||
+      state.selectedBuildingSurfaceV44 ||
+      state.selectedOutdoorPlatformIdV76
+    )
+  );
+
+  useEffect(()=>{
+    const handler=(event:Event)=>{
+      if(!explore)return;
+
+      if(slabCut3DDraftV73Q3 || slabDraftV73Q2){
+        return;
+      }
+
+      const mode=(event as CustomEvent<{
+        mode:"xray"|"graphics"|"advanced"
+      }>).detail?.mode;
+
+      if(!mode)return;
+
+      useArchitectStore.getState().clearSelection();
+
+      setOverlayV62(mode);
+
+      if(mode!=="xray"){
+        setXrayEnabledV73L(false);
+      }
+    };
+
+    window.addEventListener(
+      "techuvo:open-overlay-v62",handler
+    );
+
+    return ()=>window.removeEventListener(
+      "techuvo:open-overlay-v62",handler
+    );
+
+  },[explore,slabCut3DDraftV73Q3,slabDraftV73Q2]);
+
+  useEffect(()=>{
+    if(explore && contextualSelectionV62){
+      setOverlayV62(null);
+      setXrayEnabledV73L(false);
+    }
+  },[explore,contextualSelectionV62]);
+
   const xrayLevelsV73L=selectXRayLevelsV73L(stairGhostPlanV73F,xrayScopeV73L);
   const [edit3D, setEdit3D] = useState(false);
 
@@ -2363,7 +2420,11 @@ export default function Residential3D({
         </div>}
       </div>}
 
-      {(!explore || (edit3D&&!walking)) && stairGhostPlanV73F.levels && stairGhostPlanV73F.levels.length>1 && (
+      {(!explore || (
+        edit3D && !walking &&
+        overlayV62==="xray" &&
+        !contextualSelectionV62
+      )) && stairGhostPlanV73F.levels && stairGhostPlanV73F.levels.length>1 && (
         <div aria-label="Construction X-ray controls" style={{position:'absolute',right:explore?undefined:12,left:explore?16:undefined,bottom:explore?20:88,zIndex:89,
           width:230,maxWidth:'calc(100% - 24px)',padding:10,border:'1px solid #9bbec9',borderRadius:0,
           color:'#1a404a',fontSize:12,background:'rgba(249,253,255,.97)',pointerEvents:'auto',
@@ -2371,6 +2432,16 @@ export default function Residential3D({
           <label style={{display:'flex',gap:7,alignItems:'center',fontWeight:700}}>
             <input type="checkbox" checked={xrayEnabledV73L} onChange={e=>setXrayEnabledV73L(e.target.checked)}/>
             Construction X-ray
+
+            {explore && <button
+              type="button"
+              aria-label="Close X-ray"
+              style={{marginLeft:"auto",cursor:"pointer"}}
+              onClick={()=>{
+                setOverlayV62(null);
+                setXrayEnabledV73L(false);
+              }}
+            >×</button>}
           </label>
           {xrayEnabledV73L && <>
             <label style={{display:'grid',gap:4,marginTop:8}}>Show
@@ -2414,11 +2485,17 @@ export default function Residential3D({
           </>}
         </div>)}
 
-      {explore && (
-        <div style={{position:'absolute',top:8,right:14,zIndex:58,pointerEvents:'auto',
+      {explore && !walking &&
+        overlayV62==="graphics" &&
+        !contextualSelectionV62 && (
+        <div className="techuvo-graphics-panel-v62"
+          style={{position:'absolute',top:8,right:14,zIndex:58,pointerEvents:'auto',
           background:'rgba(251,253,253,.94)',border:'1px solid #c1d2d5',padding:'6px 10px',
           color:'#284248',fontSize:12,display:'flex',gap:8,alignItems:'center'}}>
-          <span>Lighting</span>
+          <span>Graphics quality</span>
+          <button type="button"
+            aria-label="Close graphics settings"
+            onClick={()=>setOverlayV62(null)}>×</button>
           <button type="button" onClick={()=>setLightingQuality('balanced')}
             aria-pressed={lightingQuality==='balanced'}
             style={{cursor:'pointer',border:0,padding:'5px 8px',background:lightingQuality==='balanced'?'#d9f3f1':'transparent'}}>Balanced</button>
@@ -2433,6 +2510,33 @@ export default function Residential3D({
             <div style={{position:"absolute",top:12,left:16,zIndex:55,pointerEvents:"auto",background:"#eefbff",border:"1px solid #00c4d4",padding:"10px 14px",fontSize:12,color:"#1d4954",display:"flex",gap:10,alignItems:"center",maxWidth:"calc(100% - 32px)"}}>
               <strong>WALK + EDIT</strong>
               <span style={{maxWidth:330}}>{walking ? "WASD move · Mouse look · Esc returns to editing without losing your draft" : "WASD + Shift to walk · Hold right mouse to look · Left mouse to select / drag · Arrows look"}</span>
+              {!walking && <details
+                className="techuvo-walk-tools-v62">
+                <summary>Tools</summary>
+
+                <div>
+                  {([
+                    ["advanced","Advanced editing"],
+                    ["xray","Construction X-ray"],
+                    ["graphics","Graphics quality"]
+                  ] as const).map(([mode,label])=>
+                    <button key={mode} type="button"
+                      onClick={event=>{
+                        event.currentTarget.closest("details")
+                          ?.removeAttribute("open");
+
+                        window.dispatchEvent(
+                          new CustomEvent(
+                            "techuvo:open-overlay-v62",
+                            {detail:{mode}}
+                          )
+                        );
+                      }}
+                    >{label}</button>
+                  )}
+                </div>
+              </details>}
+
               {!walking && <button type="button" onClick={startNavigation} title="Optional immersive mouse capture; your current construction draft remains open" style={{background:"#11637a",border:0,color:"white",padding:"7px 11px",cursor:"pointer"}}>Immersive look</button>}
               {!walking && <button type="button" onClick={exitEdit3D} style={{background:"white",border:"1px solid #9dbec6",color:"#16404c",padding:"7px 11px",cursor:"pointer"}}>Walk only</button>}
             </div>
@@ -2513,7 +2617,9 @@ export default function Residential3D({
       {/* V73Q2 — compact 3D slab-outline editor, mounted across immersive walking.
           2D and 3D share updateManualFloorBoundaryV73Q and the V73P slab owner. */}
       {(!explore || edit3D) && (selectedManualSlabV73Q2 || slabDraftV73Q2) &&
-        <div style={{display:walking?'none':'block',position:'absolute',right:16,bottom:18,
+        <div className="techuvo-slab-boundary-panel-v62"
+          data-draft={Boolean(slabDraftV73Q2)}
+          style={{display:walking?'none':'block',position:'absolute',right:16,bottom:18,
           zIndex:96,width:292,maxWidth:'calc(100% - 32px)',maxHeight:'47%',overflowY:'auto',
           background:'rgba(250,253,254,.97)',color:'#173e49',border:'1px solid #90b7c1',
           padding:'11px 12px',fontSize:12,pointerEvents:'auto',boxShadow:'0 8px 26px rgba(16,50,60,.19)'}}>
@@ -2613,7 +2719,19 @@ export default function Residential3D({
         <span style={{color:'#57727a'}}>Real materials · temporary level cutaway · no collision changes · WASD pan · Right-drag orbit · Scroll zoom</span>
       </div>}
       {explore && edit3D && <div style={{display: walking ? "none" : "contents"}} aria-hidden={walking}>
-        <ExploreEditPanelV42 feedback={editFeedback} close={exitEdit3D}/>
+        <ExploreEditPanelV42
+          feedback={editFeedback}
+          showUnselectedV62={overlayV62==="advanced"}
+          close={()=>{
+            if(slabCut3DDraftV73Q3){
+              exitEdit3D();
+              return;
+            }
+
+            setOverlayV62(null);
+            useArchitectStore.getState().clearSelection();
+          }}
+        />
       </div>}
 
       {!explore && <div className="room-debug">

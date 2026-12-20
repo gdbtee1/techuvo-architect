@@ -641,6 +641,28 @@ function ArchitectWorkspaceEditor({
                 setSceneMenuV60("lighting");
               }}>Lighting</button>
 
+              {exploreMode && <>
+                {([
+                  ["advanced","Advanced editing"],
+                  ["xray","Construction X-ray"],
+                  ["graphics","Graphics quality"]
+                ] as const).map(([mode,label])=>
+                  <button type="button" key={mode}
+                    onClick={event=>{
+                      event.currentTarget.closest("details")
+                        ?.removeAttribute("open");
+
+                      window.dispatchEvent(
+                        new CustomEvent(
+                          "techuvo:open-overlay-v62",
+                          {detail:{mode}}
+                        )
+                      );
+                    }}
+                  >{label}</button>
+                )}
+              </>}
+
               <button onClick={event=>{
                 event.currentTarget.closest("details")?.removeAttribute("open");
                 setMobileToolsV52(false);
