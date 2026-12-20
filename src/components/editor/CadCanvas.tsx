@@ -1,3 +1,5 @@
+import {rectangleRoomV8021} from "../../engine/geometry/rectangleRoomV8021";
+import "./HomePlanV8021.css";
 import { getPlanCameraPose, subscribePlanCameraPose } from "../../engine/viewport/planCameraSync";
 import { generateCurvedStaircase2D } from "../../engine/geometry/staircase2DGeometry";
 import { lRoofFromSpaces } from "../../engine/roof/detectLRoof";
@@ -404,11 +406,50 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
       setStartPoint(null);
       setCursor(null);
       setWallMessage(null);
+      useArchitectStore.getState().setTool("select");
     };
     window.addEventListener("keydown", cancelDrawing);
     return () => window.removeEventListener("keydown", cancelDrawing);
   }, [activeTool, editingRoom]);
   const addWall = useArchitectStore((s) => s.addWall);
+  const addRoomV8021 = useArchitectStore(s=>s.addRectangularRoomV8021);
+  const [roomInputV8021,setRoomInputV8021]=useState(false);
+  const [roomSizeV8021,setRoomSizeV8021]=useState({area:"150",width:"10"});
+  const [roomDraftV8021,setRoomDraftV8021]=useState<{planId:string;levelId:typeof plan.activeLevelId;origin:Point2D|null;area:number;width:number}|null>(null);
+  const [roomFeedbackV8021,setRoomFeedbackV8021]=useState("");
+  const roomPlacementV8021=activeTool==="select"&&!roofDrawMode&&!roofVertexEditMode&&
+    roomDraftV8021?.planId===plan.id&&roomDraftV8021?.levelId===plan.activeLevelId?roomDraftV8021:null;
+  const roomPreviewV8021=roomPlacementV8021?.origin?
+    rectangleRoomV8021(roomPlacementV8021.origin,roomPlacementV8021.area,roomPlacementV8021.width):null;
+  function cancelRoomV8021(){
+    setRoomInputV8021(false);setRoomDraftV8021(null);setRoomFeedbackV8021("");
+  }
+  useEffect(()=>useArchitectStore.subscribe((next,previous)=>{
+    if(next.activeTool!==previous.activeTool||next.plan.id!==previous.plan.id||
+      next.plan.activeLevelId!==previous.plan.activeLevelId||
+      next.roofDrawMode!==previous.roofDrawMode||next.roofVertexEditMode!==previous.roofVertexEditMode){
+      setRoomInputV8021(false);setRoomDraftV8021(null);setRoomFeedbackV8021("");
+    }
+  }),[]);
+  function placeRoomV8021(stage:Konva.Stage){
+    const origin=getWorldPointer(stage);
+    if(origin)setRoomDraftV8021(d=>d?{...d,origin}:null);
+  }
+  function finishRoomV8021(){
+    if(!roomPlacementV8021?.origin)return;
+    const r=addRoomV8021(roomPlacementV8021.origin,roomPlacementV8021.area,roomPlacementV8021.width);
+    setRoomFeedbackV8021(r.message);
+    if(r.ok)setRoomDraftV8021(null);
+  }
+  const deleteWallV8021=()=>{
+    const store=useArchitectStore.getState();
+    if(!store.selectedWallId)return;
+    if(window.confirm("Delete this wall? Attached openings may also be removed. You can undo the edit.")){
+      store.deleteSelectedWall();
+      const feedback=useArchitectStore.getState().lastWallEditFeedbackV793;
+      setRoomFeedbackV8021(feedback?.message??"Wall edit submitted. Undo is available for accepted changes.");
+    }
+  };
   const updateWall = useArchitectStore((s) => s.updateWall);
   const addOpening = useArchitectStore((s) => s.addOpening);
   const selectWall = useArchitectStore((s) => s.selectWall);
@@ -933,6 +974,7 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
       setStartPoint(null);
       setCursor(null);
       setWallMessage(null);
+      useArchitectStore.getState().setTool("select");
       return;
     }
     if (wallLength(startPoint, point) < 0.1) {
@@ -1218,6 +1260,41 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
       }}
     >
 
+      {!roofDrawMode&&!roofVertexEditMode&&
+        <div className="homeplan-v8021-tools" aria-label="Quick floor plan tools">
+          <div className="homeplan-v8021-row">
+            <button type="button" aria-pressed={activeTool==="select"&&!roomPlacementV8021} onClick={()=>{
+              cancelRoomV8021();useArchitectStore.getState().setTool("select");
+            }}>Select</button>
+            <button type="button" aria-pressed={activeTool==="wall"} onClick={()=>{
+              cancelRoomV8021();useArchitectStore.getState().setTool("wall");
+            }}>Draw wall</button>
+            <button type="button" aria-pressed={roomInputV8021||!!roomPlacementV8021} onClick={()=>{
+              useArchitectStore.getState().setTool("select");setRoomDraftV8021(null);
+              setRoomFeedbackV8021("");setRoomInputV8021(v=>!v);
+            }}>+ Room</button>
+            {activeTool==="select"&&selectedWallId&&<button type="button" onClick={deleteWallV8021}>Delete wall</button>}
+          </div>
+          {roomInputV8021&&activeTool==="select"&&<form className="homeplan-v8021-panel" onSubmit={e=>{
+            e.preventDefault();
+            const area=Number(roomSizeV8021.area),width=Number(roomSizeV8021.width);
+            if(!rectangleRoomV8021({x:0,y:0},area,width)){setRoomFeedbackV8021("Enter valid dimensions; each side must be 3–300 ft.");return;}
+            setRoomDraftV8021({planId:plan.id,levelId:plan.activeLevelId,origin:null,area,width});
+            setRoomInputV8021(false);setRoomFeedbackV8021("");
+          }}>
+            <strong>Rectangular room</strong>
+            <label>Target area (ft²)<input type="number" min="9" step="any" required value={roomSizeV8021.area} onChange={e=>setRoomSizeV8021(v=>({...v,area:e.target.value}))}/></label>
+            <label>Width (ft)<input type="number" min="3" max="300" step="any" required value={roomSizeV8021.width} onChange={e=>setRoomSizeV8021(v=>({...v,width:e.target.value}))}/></label>
+            <span>Length: {Number(roomSizeV8021.width)>0?(Number(roomSizeV8021.area)/Number(roomSizeV8021.width)).toFixed(1):"—"} ft</span>
+            <small>Wall centerline area; usable interior is smaller. Place in clear space.</small>
+            <div className="homeplan-v8021-row"><button type="submit">Place room</button><button type="button" onClick={cancelRoomV8021}>Cancel</button></div>
+          </form>}
+          {roomPlacementV8021&&<div className="homeplan-v8021-panel">
+            <span>{roomPlacementV8021.origin?"Preview ready. Tap empty space to reposition.":"Tap empty plan space to set the room corner."}</span>
+            <div className="homeplan-v8021-row"><button type="button" disabled={!roomPreviewV8021} onClick={finishRoomV8021}>Create room</button><button type="button" onClick={cancelRoomV8021}>Cancel</button></div>
+          </div>}
+          {roomFeedbackV8021&&<div className="homeplan-v8021-feedback" role="status">{roomFeedbackV8021} <button type="button" aria-label="Dismiss" onClick={()=>setRoomFeedbackV8021("")}>×</button></div>}
+        </div>}
       {selectedStaircase && (
         <StaircaseDesignPanel
           stair={selectedStaircase}
@@ -1380,6 +1457,7 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
             setStartPoint(null);
             setCursor(null);
             setWallMessage(null);
+            useArchitectStore.getState().setTool("select");
           }
         }}
         onDblTap={() => {
@@ -1387,11 +1465,13 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
             setStartPoint(null);
             setCursor(null);
             setWallMessage(null);
+            useArchitectStore.getState().setTool("select");
           }
         }}
         onClick={(event) => {
           if (roofVertexEditMode) { /* roof vertices handle interaction */ } else if (roofDrawMode) { handleCanvasTap(event.target.getStage()!); } else if (activeTool === "select") {
             if (event.target === event.target.getStage()) {
+              if(roomPlacementV8021){placeRoomV8021(event.target.getStage()!);return;}
               useArchitectStore.getState().clearSelection();
             }
           } else {
@@ -1402,6 +1482,7 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
           if (suppressTouchTapRef.current) return;
           if (roofVertexEditMode) { /* roof vertices handle interaction */ } else if (roofDrawMode) { handleCanvasTap(event.target.getStage()!); } else if (activeTool === "select") {
             if (event.target === event.target.getStage()) {
+              if(roomPlacementV8021){placeRoomV8021(event.target.getStage()!);return;}
               useArchitectStore.getState().clearSelection();
             }
           } else {
@@ -1576,6 +1657,7 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
         </Layer>
 
 
+        {roomPreviewV8021&&<Layer listening={false}><Line closed points={roomPreviewV8021.flatMap(p=>{const q=toScreen(p);return [q.x,q.y];})} stroke="#73e4f0" strokeWidth={3} fill="rgba(48,200,220,.14)" dash={[8,4]}/></Layer>}
         {activeTool==="floor" && <Layer listening={false}>
           <Line points={[...floorDraftV63, ...(cursor?[cursor]:[])].flatMap(q=>{
               const v=toScreen(q);return [v.x,v.y];})}
@@ -2535,7 +2617,7 @@ export default function CadCanvas({showBelow=true,snapBelow=true}:{showBelow?:bo
       )}
       {activeTool === "wall" && startPoint && (
         <div className="techuvo-calm-drawing-cancel">
-          <button type="button" onClick={() => { setStartPoint(null); setCursor(null); }}>Cancel drawing</button>
+          <button type="button" onClick={() => { setStartPoint(null); setCursor(null); useArchitectStore.getState().setTool("select"); }}>Finish / cancel drawing</button>
         </div>
       )}
     </div>

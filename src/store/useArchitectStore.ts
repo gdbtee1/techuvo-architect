@@ -1,3 +1,5 @@
+import {rectangleRoomV8021} from "../engine/geometry/rectangleRoomV8021";
+import {detectPlanarRooms as detectRoomsV8021} from "../engine/geometry/planarRooms";
 import {isSurfaceFinishV27} from "../engine/lighting/surfaceFinishV8016B27";
 import {approximateOverlapAreaV67B,polygonAreaV67B} from '../engine/geometry/floorRegionsV67B';
 import {triangulateFloorRegionV54} from '../engine/geometry/stairConstructionV54';
@@ -175,6 +177,7 @@ interface ArchitectState {
   selectWall: (id: string | null,side?:WallFaceSideV73O) => void;
   applyWallMaterialV73O: (id:string,side:WallFaceSideV73O,finish:WallMaterialId,scope?:WallPaintScopeV73O)=>number;
 
+  addRectangularRoomV8021: (origin: Point2D, areaFt2: number, widthFt: number) => {ok:boolean;message:string};
   addWall: (
     start: Point2D,
     end: Point2D
@@ -1028,6 +1031,87 @@ deleteManualFloorV63: (id) => set(state=>{
       });
       return created;
     },
+
+    // V80.21: one transaction, one undo; reuse V79.3 reconciliation.
+    addRectangularRoomV8021: (origin, areaFt2, widthFt) => {
+      let result: {ok:boolean; message:string} = {ok:false,message:"Room not created."};
+      set(state => {
+        const points=rectangleRoomV8021(origin,areaFt2,widthFt);
+        if(!points){result={ok:false,message:"Enter valid room dimensions (each side at least 3 ft)."};return state;}
+        const lo=points[0], hi=points[2];
+        const near=(xs: number[],ys: number[],margin=0.25)=>
+          xs.length>0 && Math.max(...xs)+margin>=lo.x && Math.min(...xs)-margin<=hi.x &&
+          Math.max(...ys)+margin>=lo.y && Math.min(...ys)-margin<=hi.y;
+        // Deliberately conservative: detached rectangular rooms only in this tool.
+        if(state.plan.walls.some(w=>{
+          const ps=[w.start,w.end,...(w.curveControl?[w.curveControl]:[])];
+          return near(ps.map(q=>q.x),ps.map(q=>q.y),Math.max(.25,w.thickness));
+        }) || (state.plan.spaces??[]).some(r=>near(r.boundary.map(q=>q.x),r.boundary.map(q=>q.y))) ||
+          (state.plan.levels?.find(l=>l.id===state.plan.activeLevelId)?.staircases??[]).some(st=>{
+            const radius=Math.hypot(st.width,st.length)/2;
+            return near([st.position.x-radius,st.position.x+radius],[st.position.y-radius,st.position.y+radius]);
+          })){
+          result={ok:false,message:"Choose clear space away from existing walls, rooms, slabs and stairs. Use Draw wall for connected additions."};
+          return state;
+        }
+        let staged=state;
+        const stageSet=(patch:Partial<typeof state>|((value:typeof state)=>Partial<typeof state>))=>{
+          staged={...staged,...(typeof patch==="function"?patch(staged):patch)};
+        };
+        const stageWall=(start:Point2D,end:Point2D):boolean=>{
+        const validation = validateWallInput(start, end);
+        if (!validation.valid) {
+          stageSet({lastWallEditFeedbackV793:{kind:'add',code:'INVALID_WALL_INPUT',message:validation.reason,at:new Date().toISOString()}});
+          return false;
+        }
+        let created = false;
+        stageSet((state) => {
+          const wall: Wall = {
+            id: crypto.randomUUID(),
+            start: { ...start },
+            end: { ...end },
+            thickness: 0.15,
+            height: 2.7,
+          };
+          const candidate=synchronizeActiveLevel(reconcileManualFloorRegions({
+            ...state.plan,
+            walls:[...state.plan.walls,wall],
+            updatedAt:new Date().toISOString(),
+          }));
+          const review=reviewWallTransactionV793(state.plan,candidate,'add',[wall.id]);
+          if(!review.accepted)return {
+            lastWallEditFeedbackV793:{kind:'add',code:review.code,message:review.message,at:new Date().toISOString()},
+          };
+          created = true;
+          return {
+            past:[...state.past,state.plan].slice(-50),
+            future:[],
+            lastWallEditFeedbackV793:null,
+            plan:candidate,
+          };
+        });
+        return created;
+        };
+        for(let i=0;i<4;i++){
+          if(!stageWall(points[i],points[(i+1)%4])){
+            result={ok:false,message:staged.lastWallEditFeedbackV793?.message??"A wall failed validation. No room was added."};
+            return state;
+          }
+        }
+        const center={x:(lo.x+hi.x)/2,y:(lo.y+hi.y)/2};
+        const detected=detectRoomsV8021(staged.plan.walls).some(room=>
+          room.points.length>=4 && room.area>0 &&
+          Math.min(...room.points.map(q=>q.x))<center.x &&
+          Math.max(...room.points.map(q=>q.x))>center.x &&
+          Math.min(...room.points.map(q=>q.y))<center.y &&
+          Math.max(...room.points.map(q=>q.y))>center.y);
+        if(!detected){result={ok:false,message:"The four walls did not resolve to a closed room. Nothing changed."};return state;}
+        result={ok:true,message:"Room added. Select its label to rename or floor to change material."};
+        return {...staged,past:[...state.past,state.plan].slice(-50),future:[],activeTool:"select" as const};
+      });
+      return result;
+    },
+
 
     selectOpening: (selectedOpeningId) => set({ selectedOpeningId, selectedStairId:null, selectedWallId: null, selectedObjectId: null, selectedSpaceId: null, selectedBuildingSurfaceV44:null }),
 

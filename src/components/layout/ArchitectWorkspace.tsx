@@ -1,3 +1,5 @@
+import HomeWelcomeV8021 from "./HomeWelcomeV8021";
+import "./HomeWelcomeV8021.css";
 import {useEffect as useEstimateEffectV19} from "react";
 // TECHUVO_PRICE_ESTIMATOR_V66
 import PriceEstimatorV66 from "../estimating/PriceEstimatorV66";
@@ -141,13 +143,14 @@ function ArchitectWorkspaceEditor({
   onCategoryChange,
   onNewConcept,
   launchDemoV54,
-  onDemoEnteredV54
+  onDemoEnteredV54, demoLoadingV8021
 }: {
   category: TechuvoDesignCategory;
   onCategoryChange: (category: TechuvoDesignCategory) => void;
   onNewConcept: () => void;
   launchDemoV54: boolean;
   onDemoEnteredV54: () => void;
+  demoLoadingV8021: boolean;
 }) {
   // TECHUVO_SCENE_MENU_V60
   const [sceneMenuV60,setSceneMenuV60]=
@@ -204,6 +207,13 @@ function ArchitectWorkspaceEditor({
     ()=>window.matchMedia("(max-width:900px), (pointer:coarse) and (max-height:600px)").matches
   );
   const [mobileToolsV52,setMobileToolsV52] = useState(false);
+  const [welcomeV8021,setWelcomeV8021]=useState(()=>{
+    try{return !localStorage.getItem("techuvo-home-welcome-v8021");}catch{return true;}
+  });
+  function dismissWelcomeV8021(){
+    try{localStorage.setItem("techuvo-home-welcome-v8021","1");}catch{/* storage is optional */}
+    setWelcomeV8021(false);
+  }
   const [mobileNoticeV52,setMobileNoticeV52] = useState(
     ()=>!sessionStorage.getItem("techuvo-mobile-intro-v52")
   );
@@ -395,19 +405,23 @@ function ArchitectWorkspaceEditor({
 
   const setEditorMode = useCallbackV65(
     (mode: EditorMode) => {
-      setStoredEditorModeV65(
-        isMobileViewportV65() && mode === "split"
-          ? "3d"
-          : mode
-      );
+      const store=useArchitectStore.getState();
+      const next=isMobileViewportV65() && mode==="split"?"3d":mode;
+      if(store.editorMode!==next)store.setTool("select");
+      setStoredEditorModeV65(next);
     },
     [setStoredEditorModeV65]
   );
 
 
+  // V80.21: rotation must not override a deliberately selected 2D plan.
   useEffect(()=>{
-    if(compactV52)setEditorMode("3d");
-  },[compactV52,setEditorMode]);
+    useArchitectStore.getState().setTool("select");
+    return useArchitectStore.subscribe((next,previous)=>{
+      if(next.plan.id!==previous.plan.id||next.plan.activeLevelId!==previous.plan.activeLevelId)
+        next.setTool("select");
+    });
+  },[]);
 
   const modes: EditorMode[] = compactV52
     ? ["2d","3d"]
@@ -422,7 +436,7 @@ function ArchitectWorkspaceEditor({
     if (selectedArchitecture && !exploreMode) {
       setPropertiesOpen(false);
       setPropertyTab("selection");
-      if (editorMode === "3d" && !userModeV80) setEditorMode("split");
+      if (editorMode === "3d" && !userModeV80 && !singleViewportV65) setEditorMode("split");
     }
   }, [inspectorWallId, inspectorOpeningId, inspectorFloorId, exploreMode, userModeV80]);
   const [previousMode, setPreviousMode] =
@@ -492,7 +506,7 @@ function ArchitectWorkspaceEditor({
       return;
     }
     // V80.5.2: Roof/Furniture use a full 3D scene; 2D-dependent tools retain split mode.
-    setEditorMode(route.action==='roof' || route.action==='furnish' ? '3d' : route.view);
+    setEditorMode(route.action==='roof' || route.action==='furnish' ? '3d' : singleViewportV65 && route.view==='split' ? '2d' : route.view);
     if (route.tool) setTool(route.tool);
     if (route.action==='roof') {
       setActiveEditorPanel('roof');
@@ -609,6 +623,7 @@ function ArchitectWorkspaceEditor({
           </details>
           <details className="ta-blender-menu"><summary>Help</summary>
             <div className="ta-blender-menu-items">
+              <button type="button" onClick={event=>{event.currentTarget.closest("details")?.removeAttribute("open");setWelcomeV8021(true);}}>Getting started</button>
               <button type="button" onClick={enterUserModeV80}>Open User Mode</button>
               <button type="button" onClick={enterGuideModeV802}>Open guided walkthroughs</button>
             </div>
@@ -719,6 +734,7 @@ function ArchitectWorkspaceEditor({
                   new Event("techuvo:master-projects-v57")
                 );
               }}>Projects / Browse buildings</button>
+              <button type="button" onClick={event=>{event.currentTarget.closest("details")?.removeAttribute("open");setWelcomeV8021(true);}}>Getting started</button>
               <button type="button" onClick={event=>{
                 event.currentTarget.closest("details")
                   ?.removeAttribute("open");
@@ -776,7 +792,7 @@ function ArchitectWorkspaceEditor({
                 event.currentTarget.closest("details")?.removeAttribute("open");
                 if(exploreMode)toggleExplore();
                 closeEditorPanel();
-                setEditorMode("2d");
+                setTool("select");setEditorMode("2d");
               }}>Floor plan</button>
 
               <button onClick={event=>{
@@ -828,7 +844,7 @@ function ArchitectWorkspaceEditor({
         onClose={()=>setSceneMenuV60(null)}
       />}
 
-      {compactV52 && mobileNoticeV52 &&
+      {compactV52 && mobileNoticeV52 && !welcomeV8021 && !demoLoadingV8021 &&
         <div className="techuvo-mobile-notice-v52" role="status">
           <button aria-label="Dismiss welcome"
             onClick={()=>setMobileNoticeV52(false)}>×</button>
@@ -1692,6 +1708,11 @@ function ArchitectWorkspaceEditor({
           </button>
         </div>
       )}
+      {demoLoadingV8021&&<div className="homewelcome-v8021-loading" role="status"><strong>Techuvo Architect</strong><span>Preparing your demo building…</span></div>}
+      {welcomeV8021&&!demoLoadingV8021&&<HomeWelcomeV8021 onClose={dismissWelcomeV8021}
+        onPlan={()=>{dismissWelcomeV8021();if(exploreMode)toggleExplore();setGuideModeV802(false);setUserModeV80(false);closeEditorPanel();setTool("select");setEditorMode("2d");}}
+        onBrowse={()=>{dismissWelcomeV8021();window.dispatchEvent(new Event("techuvo:master-projects-v57"));}}
+        onWalk={()=>{dismissWelcomeV8021();if(!exploreMode)toggleExplore();}}/>}
       {priceEstimatorOpenV66 && <PriceEstimatorV66
         key={plan.id}
         plan={plan}
@@ -1712,6 +1733,7 @@ type TechuvoDesignCategory =
 export default function ArchitectWorkspace() {
   const [showPrebuilts, setShowPrebuilts] = useState(false);
   const [launchDemoV54,setLaunchDemoV54] = useState(false);
+  const [demoLoadingV8021,setDemoLoadingV8021]=useState(false);
   const [designCategory, setDesignCategory] =
     useState<TechuvoDesignCategory>(() => {
       const value = localStorage.getItem("techuvo-architect-active-category-v1");
@@ -1859,7 +1881,8 @@ export default function ArchitectWorkspace() {
         }
       }
 
-      void loadOriginalDemoV58();
+      setDemoLoadingV8021(true);
+      void loadOriginalDemoV58().finally(()=>{if(!controller.signal.aborted)setDemoLoadingV8021(false);});
 
       return ()=>controller.abort();
     }
@@ -1888,6 +1911,7 @@ export default function ArchitectWorkspace() {
           if (id !== designCategory && switchCategoryTemplate(id)) setDesignCategory(id);
         }}
         onNewConcept={() => setShowPrebuilts(true)}
+        demoLoadingV8021={demoLoadingV8021}
         launchDemoV54={launchDemoV54}
         onDemoEnteredV54={()=>setLaunchDemoV54(false)}
       />

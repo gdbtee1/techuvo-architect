@@ -1,0 +1,16 @@
+.homewelcome-v8021{box-sizing:border-box;width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #536d79;border-radius:14px;padding:24px;background:#17252e;color:#eef5f7;font:15px system-ui;box-shadow:0 20px 70px #0007}
+.homewelcome-v8021::backdrop{background:#0008}
+.homewelcome-v8021 h2{font-size:clamp(22px,4vw,32px);line-height:1.15;margin:12px 0;color:#fff}
+.homewelcome-v8021 p{line-height:1.5;margin:8px 0 16px;color:#d1dee4}
+.homewelcome-v8021-brand{font-size:11px;letter-spacing:.12em;color:#8ddddb;font-weight:700}
+.homewelcome-v8021-close{position:absolute;right:12px;top:12px;border:0;background:transparent;color:white;font-size:24px;min-width:36px;min-height:36px;cursor:pointer}
+.homewelcome-v8021-actions{display:grid;gap:8px}
+.homewelcome-v8021-actions button{display:grid;gap:4px;text-align:left;padding:12px;background:#253b46;border:1px solid #4e6672;border-radius:8px;color:#fff;cursor:pointer;font:inherit}
+.homewelcome-v8021-actions button:first-child{background:#146b78}
+.homewelcome-v8021-actions span,.homewelcome-v8021 small{font-size:13px;color:#c5d8e0}
+.homewelcome-v8021 details{margin:15px 0;line-height:1.45}
+.homewelcome-v8021 summary{cursor:pointer}
+.homewelcome-v8021-skip{display:block;width:100%;margin-top:16px;padding:10px;background:transparent;color:#d5e9ee;border:1px solid #657d88;border-radius:7px;cursor:pointer;font:inherit}
+.homewelcome-v8021-loading{position:fixed;inset:0;z-index:100000;background:#17252e;color:#eff8fa;display:grid;place-content:center;gap:12px;text-align:center;font:16px system-ui}
+.homewelcome-v8021-loading strong{font-size:28px}
+@media(max-height:500px){.homewelcome-v8021{padding:16px}.homewelcome-v8021-actions{grid-template-columns:repeat(3,minmax(0,1fr))}.homewelcome-v8021 h2{font-size:22px}}
