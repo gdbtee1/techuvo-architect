@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/techuvo-architect/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>techuvo-architect</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#202a31" />
+  
+    <script>
+      // TECHUVO_DIRECT_DEMO_V56
+      const base = "/techuvo-architect/";
+
+      if (
+        location.pathname === base ||
+        location.pathname === base.slice(0,-1)
+      ) {
+        const params = new URLSearchParams(location.search);
+        params.set("demo","1");
+
+        location.replace(
+          base+"studio?"+params.toString()+location.hash
+        );
+      }
+    </script>
+      <script type="module" crossorigin src="/techuvo-architect/assets/index-CgPGXgJ5.js"></script>
+      <link rel="stylesheet" crossorigin href="/techuvo-architect/assets/index-DyfwSqLq.css">
+    </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
