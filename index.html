@@ -8,7 +8,24 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="theme-color" content="#202a31" />
-  </head>
+  
+    <script>
+      // TECHUVO_DIRECT_DEMO_V56
+      const base = "/techuvo-architect/";
+
+      if (
+        location.pathname === base ||
+        location.pathname === base.slice(0,-1)
+      ) {
+        const params = new URLSearchParams(location.search);
+        params.set("demo","1");
+
+        location.replace(
+          base+"studio?"+params.toString()+location.hash
+        );
+      }
+    </script>
+    </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

@@ -566,7 +566,12 @@ function ArchitectWorkspaceEditor({
             onClick={() => { setGuideModeV802(false); setUserModeV80(false); if (!exploreMode) toggleExplore(); }}>Explore</button>
         </nav>
         <div className="header-actions">
-          <TechuvoMasterCatalog />
+          <TechuvoMasterCatalog onDemoLoaded={()=>{
+            setGuideModeV802(false);
+            setUserModeV80(false);
+            setEditorMode("3d");
+            if(!exploreMode)toggleExplore();
+          }} />
           
           
           
@@ -577,8 +582,15 @@ function ArchitectWorkspaceEditor({
 
               <button onClick={event=>{
                 event.currentTarget.closest("details")?.removeAttribute("open");
+                window.dispatchEvent(
+                  new Event("techuvo:master-projects-v57")
+                );
+              }}>Browse original buildings</button>
+
+              <button onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
                 onNewConcept();
-              }}>Browse prebuilt designs</button>
+              }}>Generate a new design</button>
 
               {(["residential","agricultural","luxury"] as const).map(id=>
                 <button key={id} onClick={event=>{
@@ -1631,7 +1643,10 @@ export default function ArchitectWorkspace() {
 
         // Phones enter the immersive experience automatically.
         // Desktop retains its professional workspace.
-        if(window.matchMedia("(pointer:coarse)").matches) {
+        if(
+          window.matchMedia("(pointer:coarse)").matches ||
+          new URLSearchParams(window.location.search).get("demo")==="1"
+        ) {
           setLaunchDemoV54(true);
         }
 

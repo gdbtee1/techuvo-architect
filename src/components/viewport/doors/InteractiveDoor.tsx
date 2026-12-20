@@ -17,6 +17,7 @@ interface InteractiveDoorProps {
   width?: number;
   height?: number;
   disableInteraction?: boolean;
+  openingId?:string;
   finish?: Opening["doorFinish"];
   design?: Opening["doorDesignV48"];
 }
@@ -90,6 +91,7 @@ function LegacyInteractiveDoor({
   width,
   height,
   disableInteraction = false,
+  openingId,
   finish = "original",
 }: InteractiveDoorProps) {
   const { scene } = useGLTF(modelUrl);
@@ -116,6 +118,30 @@ function LegacyInteractiveDoor({
     return clone;
   }, [scene, finish, kind]);
   const [open, setOpen] = useState(initiallyOpen);
+
+  useEffect(()=>{
+    if(!openingId)return;
+
+    const handler = (event:Event)=>{
+      const detail = (event as CustomEvent<{
+        id:string
+      }>).detail;
+
+      if(detail?.id===openingId){
+        setOpen(previous=>!previous);
+      }
+    };
+
+    window.addEventListener(
+      "techuvo:toggle-door-v57",handler
+    );
+
+    return ()=>window.removeEventListener(
+      "techuvo:toggle-door-v57",handler
+    );
+
+  },[openingId]);
+
   const pivotRef = useRef<THREE.Object3D | null>(null);
 
   useEffect(() => {
@@ -198,6 +224,7 @@ export function InteractiveDoor(props:InteractiveDoorProps) {
       rotation={props.rotation}
       scale={props.scale}
       initiallyOpen={props.initiallyOpen}
+      openingId={props.openingId}
       disableInteraction={props.disableInteraction}
     />;
   }

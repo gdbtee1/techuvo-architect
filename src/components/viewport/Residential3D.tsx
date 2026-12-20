@@ -218,6 +218,7 @@ function ArchitecturalWall({
             kind="hinged"
             width={opening.width}
             height={opening.height}
+            openingId={opening.id}
             disableInteraction={edit3D}
             finish={opening.doorFinish}
             design={opening.doorDesignV48 ?? "classic"}
@@ -1930,7 +1931,10 @@ export default function Residential3D({
 
   // TECHUVO_MOBILE_EDIT_V52B
   useEffect(()=>{
-    if(explore && window.matchMedia("(pointer:coarse)").matches) {
+    if(explore && (
+      window.matchMedia("(pointer:coarse)").matches ||
+      new URLSearchParams(window.location.search).get("demo")==="1"
+    )) {
       setEdit3D(true);
     }
   },[explore]);

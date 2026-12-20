@@ -23,6 +23,7 @@ type Props = {
   scale?:number;
   initiallyOpen?:boolean;
   disableInteraction?:boolean;
+  openingId?:string;
 };
 
 type Piece = {
@@ -349,10 +350,35 @@ export default function ParametricDoorV8016B48({
   rotation=[0,0,0],
   scale=1,
   initiallyOpen=false,
+  openingId,
   disableInteraction=false
 }:Props) {
 
   const [open,setOpen] = useState(initiallyOpen);
+
+  useEffect(()=>{
+    if(!openingId)return;
+
+    const handler = (event:Event)=>{
+      const detail = (event as CustomEvent<{
+        id:string
+      }>).detail;
+
+      if(detail?.id===openingId){
+        setOpen(previous=>!previous);
+      }
+    };
+
+    window.addEventListener(
+      "techuvo:toggle-door-v57",handler
+    );
+
+    return ()=>window.removeEventListener(
+      "techuvo:toggle-door-v57",handler
+    );
+
+  },[openingId]);
+
   const pivot = useRef<THREE.Group>(null);
 
   const w = width-.024;

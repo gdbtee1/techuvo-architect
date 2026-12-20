@@ -395,6 +395,27 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
       <button style={smallBtn} type="button" onClick={()=>selectWall(null)}>Deselect</button>
     </div>:opening ? <div key={`opening-${opening.id}`} style={{display:"grid",gap:10}}>
       <strong style={{textTransform:"capitalize"}}>{opening.type} properties</strong>
+
+      {opening.type==="door" && <button
+        type="button"
+        style={{
+          ...smallBtn,
+          padding:"12px",
+          minHeight:44,
+          background:"#225c65",
+          color:"white",
+          fontWeight:600
+        }}
+        onClick={()=>{
+          window.dispatchEvent(
+            new CustomEvent("techuvo:toggle-door-v57",{
+              detail:{id:opening.id}
+            })
+          );
+
+          selectOpening(null);
+        }}
+      >Open / Close door</button>}
       {owner&&<>
         {([['Position along wall (m)','offset'],['Width (m)','width'],['Height (m)','height'],...(opening.type==='window'?[['Sill height (m)','sillHeight']]:[])] as [string,keyof OpeningDimensionsV42][]).map(([label,key])=>
           <NumericEdit key={`${opening.id}-${key}-${opening[key]}`} label={label} value={opening[key]} min={key==='sillHeight'?0:0.3} max={key==='offset'?wallLengthV42(owner):10}

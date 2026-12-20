@@ -1,5 +1,5 @@
 // TECHUVO_MASTER_CATALOG_GUIDED_V6
-import { useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import type { CSSProperties } from "react";
 import { useArchitectStore } from "../../store/useArchitectStore";
 import type { FloorPlan } from "../../types/architecture";
@@ -72,7 +72,14 @@ function withFinish(plan: FloorPlan, finish: Finish): FloorPlan {
   return copy;
 }
 
-export default function TechuvoMasterCatalog() {
+export default function TechuvoMasterCatalog({
+  onDemoLoaded
+}:{
+  onDemoLoaded?:()=>void;
+}) {
+  const [quick,setQuick] = useState(false);
+  const [loadingCatalog,setLoadingCatalog] = useState(false);
+
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState<Step>(1);
   const [entries, setEntries] = useState<Entry[]>([]);
@@ -95,7 +102,8 @@ export default function TechuvoMasterCatalog() {
     };
   }, [preview]);
 
-  async function show() {
+  const show = useCallback(async () => {
+    setLoadingCatalog(true);
     setOpen(true); setError(""); setStep(1);
     try {
       const response = await fetch(`${BASE}templates/templates.json`, { cache: "no-store" });
@@ -105,7 +113,134 @@ export default function TechuvoMasterCatalog() {
       setEntries(data.templates);
       setMasterId(current => current || data.templates.find(e => e.category === "residential")?.masterId || "");
     } catch (e) { setError(String(e)); }
+    finally { setLoadingCatalog(false); }
+  },[]);
+
+  useEffect(()=>{
+    const handler = ()=>{
+      setQuick(true);
+      void show();
+    };
+
+    window.addEventListener(
+      "techuvo:master-projects-v57",
+      handler
+    );
+
+    return ()=>window.removeEventListener(
+      "techuvo:master-projects-v57",
+      handler
+    );
+  },[show]);
+
+  const quickEntries = useMemo(()=>{
+    const available = entries.filter(e=>Boolean(e.planFile));
+
+    const rank = (entry:Entry)=>{
+      const tier = entry.tier.toLowerCase();
+      return tier==="deluxe" ? 3 :
+        tier==="premium" ? 2 : 1;
+    };
+
+    const map = new Map<string,Entry>();
+
+    for(const entry of available){
+      const old = map.get(entry.masterId);
+
+      if(!old || rank(entry)>rank(old)){
+        map.set(entry.masterId,entry);
+      }
+    }
+
+    return Array.from(map.values());
+  },[entries]);
+
+  async function quickLoad(entry:Entry){
+    if(busy || !entry.planFile)return;
+
+    setBusy(true);
+    setError("");
+
+    try{
+      const path = entry.planFile.replace(/^\\/+/, "");
+
+      if(!/^templates\\/[a-z0-9_-]+\\.json$/.test(path)){
+        throw new Error("Invalid template path");
+      }
+
+      const response = await fetch(
+        BASE+path,
+        {cache:"no-store"}
+      );
+
+      if(!response.ok){
+        throw new Error("Template HTTP "+response.status);
+      }
+
+      const next:unknown = await response.json();
+
+      if(!isPlan(next)){
+        throw new Error("Invalid architectural plan");
+      }
+
+      const state = useArchitectStore.getState();
+
+      if(state.plan.walls.length){
+        if(!window.confirm(
+          "Open "+entry.name+"? Your existing project will be backed up."
+        ))return;
+
+        exportBackup(state.plan);
+      }
+
+      const key = "techuvo-architect-projects-v1";
+
+      const activeCategory =
+        localStorage.getItem(
+          "techuvo-architect-active-category-v1"
+        ) || "residential";
+
+      const projects = JSON.parse(
+        localStorage.getItem(key) || "{}"
+      );
+
+      if(!projects || typeof projects!=="object" ||
+         Array.isArray(projects)){
+        throw new Error("Invalid saved project cache");
+      }
+
+      projects[activeCategory] = next;
+
+      localStorage.setItem(
+        key,JSON.stringify(projects)
+      );
+
+      state.clearSelection();
+
+      useArchitectStore.setState({
+        plan:next,
+        past:[],
+        future:[],
+        selectedWallId:null,
+        selectedOpeningId:null,
+        selectedObjectId:null,
+        selectedSpaceId:null,
+        activeTool:"select",
+        editorMode:"3d"
+      });
+
+      setOpen(false);
+      setQuick(false);
+
+      onDemoLoaded?.();
+
+    }catch(e){
+      setError(String(e));
+    }finally{
+      setBusy(false);
+    }
   }
+
   async function nextPreview() {
     if (!selected?.planFile) { setError("Select an available style and tier."); return; }
     setBusy(true); setError("");
@@ -148,8 +283,125 @@ export default function TechuvoMasterCatalog() {
   }
 
   return <>
-    <button type="button" title="Create an editable architectural project from a validated concept template" onClick={show} style={action}>Create project</button>
-    {open && <div role="presentation" onMouseDown={e => { if (e.target === e.currentTarget) setOpen(false); }} style={{ position: "fixed", inset: 0, zIndex: 10010, background: "#000c", display: "grid", placeItems: "center", padding: 12 }}>
+    <button type="button" title="Create an editable architectural project from a validated concept template" onClick={()=>{
+      setQuick(false);
+      void show();
+    }} style={action}>Create project</button>
+
+    {open && quick && <div
+      role="presentation"
+      style={{
+        position:"fixed",
+        inset:0,
+        zIndex:10020,
+        background:"#000a",
+        display:"flex",
+        justifyContent:"flex-end"
+      }}
+      onClick={e=>{
+        if(e.target===e.currentTarget && !busy)
+          setOpen(false);
+      }}
+    >
+      <section
+        role="dialog"
+        aria-modal="true"
+        aria-label="Browse architectural projects"
+        style={{
+          width:"min(480px,100%)",
+          height:"100%",
+          background:"#202b32",
+          color:"white",
+          display:"flex",
+          flexDirection:"column",
+          padding:16,
+          gap:12,
+          boxSizing:"border-box"
+        }}
+      >
+        <header style={{
+          display:"flex",
+          justifyContent:"space-between",
+          alignItems:"center"
+        }}>
+          <strong style={{fontSize:20}}>
+            Projects
+          </strong>
+
+          <button
+            disabled={busy}
+            style={action}
+            onClick={()=>setOpen(false)}
+          >Close</button>
+        </header>
+
+        <div style={{
+          flex:1,
+          minHeight:0,
+          overflowY:"auto",
+          display:"grid",
+          alignContent:"start",
+          gap:12
+        }}>
+          {loadingCatalog && <p>Loading buildings...</p>}
+
+          {!loadingCatalog && quickEntries.map(entry=>
+            <button
+              key={entry.id}
+              disabled={busy}
+              onClick={()=>void quickLoad(entry)}
+              style={{
+                ...action,
+                textAlign:"left",
+                display:"grid",
+                gridTemplateColumns:entry.previewImage
+                  ?"96px 1fr":"1fr",
+                alignItems:"center",
+                gap:14,
+                minHeight:82
+              }}
+            >
+              {entry.previewImage && <img
+                src={BASE+entry.previewImage.replace(/^\\/+/, "")}
+                alt=""
+                loading="lazy"
+                style={{
+                  width:"100%",
+                  aspectRatio:"4/3",
+                  objectFit:"contain",
+                  background:"#efefeb"
+                }}
+              />}
+
+              <span>
+                <strong>{entry.name}</strong>
+                <div style={{
+                  marginTop:8,
+                  color:"#a9d8d2"
+                }}>
+                  {busy?"Loading...":"Explore building"}
+                </div>
+              </span>
+
+            </button>
+          )}
+
+          {!loadingCatalog && !quickEntries.length &&
+            <p>No available buildings found.</p>}
+
+          {error && <p role="alert"
+            style={{color:"#ff9999"}}>{error}</p>}
+        </div>
+
+        <button style={action}
+          disabled={busy}
+          onClick={()=>setQuick(false)}>
+          Advanced project builder
+        </button>
+
+      </section>
+    </div>}
+    {open && !quick && <div role="presentation" onMouseDown={e => { if (e.target === e.currentTarget) setOpen(false); }} style={{ position: "fixed", inset: 0, zIndex: 10010, background: "#000c", display: "grid", placeItems: "center", padding: 12 }}>
       <section role="dialog" aria-modal="true" aria-label="Techuvo guided project builder" style={{ ...panel, width: "min(820px, 98vw)", maxHeight: "88vh", display: "flex", flexDirection: "column", boxShadow: "0 16px 60px #000c" }}>
         <header style={{ padding: "16px 20px", borderBottom: "1px solid #555", display: "flex", justifyContent: "space-between", gap: 12 }}>
           <div><strong style={{ fontSize: 17 }}>Create architectural concept</strong><div style={{ color: "#aaa", marginTop: 5 }}>Step {step} of 3 — {step === 1 ? "Style & silhouette" : step === 2 ? "Configure" : "Review & open studio"}</div></div>
