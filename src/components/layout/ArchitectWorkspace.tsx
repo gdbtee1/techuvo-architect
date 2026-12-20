@@ -1,3 +1,6 @@
+// TECHUVO_PRICE_ESTIMATOR_V66
+import PriceEstimatorV66 from "../estimating/PriceEstimatorV66";
+
 import {
   useSyncExternalStore as useSyncExternalStoreV65,
   useLayoutEffect as useLayoutEffectV65,
@@ -150,6 +153,9 @@ function ArchitectWorkspaceEditor({
     useState<"scene"|"lighting"|null>(null);
 
   const [printPlanOpenV78, setPrintPlanOpenV78] = useState(false);
+  const [priceEstimatorOpenV66,setPriceEstimatorOpenV66] =
+    useState(false);
+
   const [userModeV80,setUserModeV80]=useState(false);
   const [guideModeV802,setGuideModeV802]=useState(false);
   const [userToolV80Active,setUserToolV80Active]=useState<UserToolV80|null>(null);
@@ -558,6 +564,12 @@ function ArchitectWorkspaceEditor({
           <details className="ta-blender-menu"><summary>File</summary>
             <div className="ta-blender-menu-items">
               <button type="button" onClick={onNewConcept}>New concept…</button>
+              <button type="button" onClick={event=>{
+                event.currentTarget.closest("details")
+                  ?.removeAttribute("open");
+                setPriceEstimatorOpenV66(true);
+              }}>Price Estimator</button>
+
               <button type="button" onClick={exportPlan}>Export JSON…</button>
               <button type="button" onClick={() => setPrintPlanOpenV78(true)}>Print / Save Floor Plans…</button>
             </div>
@@ -701,6 +713,12 @@ function ArchitectWorkspaceEditor({
                   new Event("techuvo:master-projects-v57")
                 );
               }}>Projects / Browse buildings</button>
+              <button type="button" onClick={event=>{
+                event.currentTarget.closest("details")
+                  ?.removeAttribute("open");
+                setPriceEstimatorOpenV66(true);
+              }}>Price Estimator</button>
+
 
               <button type="button" onClick={event=>{
                 event.currentTarget.closest("details")?.removeAttribute("open");
@@ -1668,6 +1686,11 @@ function ArchitectWorkspaceEditor({
           </button>
         </div>
       )}
+      {priceEstimatorOpenV66 && <PriceEstimatorV66
+        key={plan.id}
+        plan={plan}
+        onClose={()=>setPriceEstimatorOpenV66(false)}
+      />}
       {printPlanOpenV78 && <PrintPlanDialogV78 plan={plan} onClose={() => setPrintPlanOpenV78(false)} />}
     </div>
   );

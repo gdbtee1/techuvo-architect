@@ -1,0 +1,141 @@
+.ta-estimator-v66 {
+  box-sizing: border-box;
+  width: min(1100px, 96vw);
+  max-height: 94dvh;
+  padding: 24px;
+  color: #e7eeeb;
+  background: #202926;
+  border: 1px solid #53645d;
+  border-radius: 14px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  font-family: inherit;
+}
+
+.ta-estimator-v66::backdrop {
+  background: rgba(0,0,0,.7);
+}
+
+.ta-estimator-header-v66 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.ta-estimator-header-v66 h2 {
+  margin: 5px 0;
+  font-size: 26px;
+}
+
+.ta-estimator-v66 button,
+.ta-estimator-v66 input,
+.ta-estimator-v66 select {
+  font: inherit;
+  padding: 12px;
+  border: 1px solid #60736a;
+  border-radius: 7px;
+  background: #303e38;
+  color: #edf5f0;
+}
+
+.ta-estimator-v66 button {
+  cursor: pointer;
+}
+
+.ta-estimator-v66 button[aria-pressed="true"] {
+  background: #286458;
+  border-color: #6bb39c;
+}
+
+.ta-estimator-tabs-v66 {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.ta-estimator-summary-v66 {
+  display: grid;
+  gap: 5px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #29463b;
+  margin-bottom: 16px;
+}
+
+.ta-estimator-summary-v66 strong {
+  font-size: clamp(26px, 5vw, 42px);
+  color: #a1e4c4;
+  overflow-wrap: anywhere;
+}
+
+.ta-estimator-items-v66 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%,220px),1fr));
+  gap: 12px;
+}
+
+.ta-estimator-items-v66 article {
+  background: #303b36;
+  border: 1px solid #4c5f55;
+  border-radius: 8px;
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ta-estimator-v66 label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ta-estimator-v66 input,
+.ta-estimator-v66 select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+.ta-estimator-v66 a {
+  color: #9edbc8;
+  font-size: 12px;
+}
+
+.ta-estimator-manual-v66 {
+  display: grid;
+  gap: 14px;
+}
+
+.ta-estimator-v66 footer,
+.ta-estimator-v66 details {
+  font-size: 12px;
+  color: #abbdb4;
+  margin-top: 20px;
+}
+
+@media(max-width: 900px), (pointer:coarse) and (max-height:600px) {
+  .ta-estimator-v66 {
+    margin: auto;
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 100dvh;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+    padding: max(12px, env(safe-area-inset-top))
+             max(12px, env(safe-area-inset-right))
+             max(12px, env(safe-area-inset-bottom))
+             max(12px, env(safe-area-inset-left));
+  }
+
+  .ta-estimator-header-v66 h2 {
+    font-size: 22px;
+  }
+
+  .ta-estimator-tabs-v66 button {
+    flex: 1;
+  }
+}

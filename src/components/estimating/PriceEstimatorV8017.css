@@ -1,0 +1,215 @@
+.ta-estimator-v17 {
+  width: min(1080px, calc(100% - 24px));
+  max-width: 1080px;
+  max-height: 92dvh;
+  overflow: auto;
+  color: #20343d;
+  background: #f5f7f8;
+  box-sizing: border-box;
+}
+
+.ta-cost-summary-v17 {
+  background: #172f38;
+  color: white;
+  padding: 22px;
+  border-radius: 10px;
+  display: grid;
+  gap: 7px;
+}
+
+.ta-cost-summary-v17 strong {
+  font-size: clamp(26px, 5vw, 40px);
+  font-variant-numeric: tabular-nums;
+  color: #bce6ce;
+  overflow-wrap: anywhere;
+}
+
+.ta-cost-summary-v17 span {
+  font-size: 12px;
+  color: #e0eaed;
+}
+
+.ta-cost-grid-v17 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.ta-cost-grid-v17 > div {
+  min-width: 0;
+  background: white;
+  padding: 14px;
+  border: 1px solid #dbe2e5;
+  border-radius: 8px;
+  display: grid;
+  gap: 6px;
+}
+
+.ta-cost-grid-v17 b {
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.ta-estimate-note-v17 {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5c6d74;
+}
+
+.ta-estimate-actions-v17 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.ta-estimator-v17 input,
+.ta-estimator-v17 select,
+.ta-estimator-v17 button {
+  font: inherit;
+  box-sizing: border-box;
+  min-height: 40px;
+  max-width: 100%;
+}
+
+.ta-estimator-v17 input,
+.ta-estimator-v17 select {
+  width: 100%;
+  min-width: 0;
+  background: white;
+  color: #20343d;
+  border: 1px solid #cbd5da;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.ta-estimator-v17 button {
+  cursor: pointer;
+  padding: 8px 12px;
+}
+
+.ta-estimator-v17 label {
+  font-size: 12px;
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ta-cost-lines-v17 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 10px;
+}
+
+.ta-cost-lines-v17 article,
+.ta-compare-v17 article {
+  min-width: 0;
+  background: white;
+  border: 1px solid #dce4e7;
+  border-radius: 8px;
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+
+.ta-cost-line-header-v17 {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.ta-cost-line-header-v17 > div {
+  display: grid;
+  gap: 4px;
+  flex: 1 1 160px;
+  min-width: 0;
+}
+
+.ta-cost-line-header-v17 strong {
+  overflow-wrap: anywhere;
+}
+
+.ta-cost-line-header-v17 b {
+  color: #267052;
+}
+
+.ta-cost-line-header-v17 small {
+  color: #74858b;
+}
+
+.ta-rate-grid-v17 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 8px;
+}
+
+.ta-estimate-section-v17 {
+  background: white;
+  border: 1px solid #dce4e7;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+.ta-estimate-section-v17 summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 6px 0;
+}
+
+.ta-estimate-section-v17 label {
+  margin: 12px 0;
+}
+
+.ta-compare-v17 {
+  display: grid;
+  gap: 12px;
+}
+
+.ta-compare-grid-v17 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+
+.ta-compare-grid-v17 b {
+  font-size: 25px;
+  color: #267052;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .ta-cost-grid-v17 {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .ta-cost-lines-v17 {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .ta-estimator-v17 {
+    width: 100%;
+    max-width: 100%;
+    max-height: 100dvh;
+    height: 100dvh;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    padding: 12px;
+    padding-bottom: max(16px,env(safe-area-inset-bottom));
+  }
+
+  .ta-estimator-v17 input,
+  .ta-estimator-v17 select {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .ta-compare-grid-v17 {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
