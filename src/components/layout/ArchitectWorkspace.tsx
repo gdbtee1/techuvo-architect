@@ -1,6 +1,11 @@
 import "./TechuvoMobileDemoV8016B52.css";
 import "./TechuvoWorkspaceV8016B44A.css";
-import TechuvoMasterCatalog from "../generation/TechuvoMasterCatalog";
+import TechuvoMasterCatalog, {
+  withOutdoorDemoSceneV60
+} from "../generation/TechuvoMasterCatalog";
+
+import {SceneQuickControlsV60}
+  from "../viewport/environment/SiteControlsV74";
 import "./TechuvoIPadFoundation.css";
 import RoofDesigner from "../editor/RoofDesigner";
 import PrebuiltDesignGallery, { type PrebuiltChoice } from "../generation/PrebuiltDesignGallery";
@@ -111,6 +116,10 @@ function ArchitectWorkspaceEditor({
   launchDemoV54: boolean;
   onDemoEnteredV54: () => void;
 }) {
+  // TECHUVO_SCENE_MENU_V60
+  const [sceneMenuV60,setSceneMenuV60]=
+    useState<"scene"|"lighting"|null>(null);
+
   const [printPlanOpenV78, setPrintPlanOpenV78] = useState(false);
   const [userModeV80,setUserModeV80]=useState(false);
   const [guideModeV802,setGuideModeV802]=useState(false);
@@ -617,8 +626,20 @@ function ArchitectWorkspaceEditor({
 
               <button onClick={event=>{
                 event.currentTarget.closest("details")?.removeAttribute("open");
-                onNewConcept();
+                window.dispatchEvent(
+                  new Event("techuvo:master-projects-v57")
+                );
               }}>Projects / Browse buildings</button>
+
+              <button type="button" onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                setSceneMenuV60("scene");
+              }}>Scene</button>
+
+              <button type="button" onClick={event=>{
+                event.currentTarget.closest("details")?.removeAttribute("open");
+                setSceneMenuV60("lighting");
+              }}>Lighting</button>
 
               <button onClick={event=>{
                 event.currentTarget.closest("details")?.removeAttribute("open");
@@ -683,6 +704,12 @@ function ArchitectWorkspaceEditor({
           </button>
         </div>
       </header>
+
+      {sceneMenuV60 && <SceneQuickControlsV60
+        mode={sceneMenuV60}
+        onMode={setSceneMenuV60}
+        onClose={()=>setSceneMenuV60(null)}
+      />}
 
       {compactV52 && mobileNoticeV52 &&
         <div className="techuvo-mobile-notice-v52" role="status">
@@ -1657,6 +1684,8 @@ export default function ArchitectWorkspace() {
              useArchitectStore.getState().plan!==currentPlan){
             return;
           }
+
+          demo=withOutdoorDemoSceneV60(demo);
 
           const nextProjects=readStoredProjects();
 

@@ -247,3 +247,121 @@ export default function SiteControlsV74({onCapture,capturing,captureStatus,displ
     ? createPortal(controls,portalTargetV44F)
     : null;
 }
+
+
+// TECHUVO_SCENE_MENU_V60
+export function SceneQuickControlsV60({
+  mode,onClose,onMode
+}:{
+  mode:"scene"|"lighting";
+  onClose:()=>void;
+  onMode:(value:"scene"|"lighting")=>void;
+}){
+
+  const plan=useArchitectStore(s=>s.plan);
+  const update=useArchitectStore(s=>s.updateSiteV74);
+  const [notice,setNotice]=useState("");
+
+  const site=useMemo(
+    ()=>plan.siteV74??
+      defaultSiteV74(sitePlanWallsV74(plan)),
+    [plan]
+  );
+
+  const visuals=resolvedSiteVisualsV75(site.visualsV75);
+
+  function apply(changes:Partial<SiteConfigV74>){
+    const success=update(changes);
+
+    setNotice(success
+      ?""
+      :"Unable to apply scene change.");
+
+    return success;
+  }
+
+  return <section
+    className="techuvo-scene-menu-v60"
+    aria-label="Scene and lighting settings"
+    onPointerDown={event=>event.stopPropagation()}
+  >
+
+    <header>
+      <strong>
+        {mode==="scene"?"Scene":"Lighting"}
+      </strong>
+
+      <button
+        type="button"
+        aria-label="Close scene settings"
+        onClick={onClose}
+      >×</button>
+    </header>
+
+    <div className="techuvo-scene-tabs-v60">
+      <button type="button"
+        aria-pressed={mode==="scene"}
+        onClick={()=>onMode("scene")}>Scene</button>
+
+      <button type="button"
+        aria-pressed={mode==="lighting"}
+        onClick={()=>onMode("lighting")}>Lighting</button>
+    </div>
+
+    {mode==="scene" && <>
+
+      {PRESETS.map(preset=>
+        <button
+          type="button"
+          key={preset.value}
+          aria-pressed={site.preset===preset.value}
+          onClick={()=>{
+            if(apply({preset:preset.value})){
+              onClose();
+            }
+          }}
+        >
+          {preset.label}
+        </button>
+      )}
+
+      <label style={labelStyle}>
+        Sky environment
+
+        <select
+          style={inputStyle}
+          value={visuals.skyPresetV772}
+          onChange={event=>apply({
+            visualsV75:{
+              ...visuals,
+              skyPresetV772:event.target.value as
+                SiteVisualSettingsV75["skyPresetV772"]
+            }
+          })}
+        >
+          <option value="clear">Clear sky</option>
+          <option value="partly-cloudy">Partly cloudy</option>
+          <option value="golden-hour">Golden hour</option>
+          <option value="overcast">Overcast</option>
+        </select>
+
+      </label>
+
+    </>}
+
+    {mode==="lighting" &&
+      <LightingStudioV8016B45
+        visuals={visuals}
+        onChange={changes=>apply({
+          visualsV75:{...visuals,...changes}
+        })}
+      />
+    }
+
+    {notice && <small role="status">{notice}</small>}
+
+    <button type="button"
+      onClick={onClose}>Done</button>
+
+  </section>;
+}

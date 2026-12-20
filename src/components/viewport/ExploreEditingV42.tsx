@@ -261,7 +261,7 @@ function NumericEdit({label,value,apply,min=0.1,max=1000}: {label:string;value:n
   </label>;
 }
 
-export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=>void}) {
+function AdvancedExploreEditPanelV59({feedback,close}: {feedback:string;close:()=>void}) {
   const plan=useArchitectStore(s=>s.plan);
   const selectedWallId=useArchitectStore(s=>s.selectedWallId);
   const selectedOpeningId=useArchitectStore(s=>s.selectedOpeningId);
@@ -500,4 +500,249 @@ export function ExploreEditPanelV42({feedback,close}: {feedback:string;close:()=
     {feedback&&<p role="status" style={{margin:0,fontSize:11,color:feedback.includes('rejected')?'#ae3f36':'#31735f'}}>{feedback}</p>}
     <div style={{display:"flex",gap:8}}><button type="button" style={{...smallBtn,flex:1}} onClick={undo}>↶ Undo</button><button type="button" style={{...smallBtn,flex:1}} onClick={redo}>↷ Redo</button></div>
   </div>;
+}
+
+
+// TECHUVO_CONTEXTUAL_EDIT_V59
+type QuickKindV59 = "wall" | "floor" | "door" | "window";
+
+type QuickPropsV59 = {
+  feedback:string;
+  close:()=>void;
+};
+
+const previewMapsV59:Record<string,string> = {
+  "oak-natural":"oak",
+  "oak-dark":"oak",
+  "oak-panel":"oak",
+  "walnut-panel":"oak",
+  "plaster-white":"plaster",
+  "plaster-warm":"plaster",
+  "brick-red":"brick",
+  "limestone":"limestone",
+  "marble-white":"marble",
+  "concrete":"concrete",
+  "concrete-polished":"concrete",
+  "ceramic-tile":"tile",
+  "stone-travertine":"limestone",
+  "outdoor-pavers":"pavers",
+  "siding-charcoal":"siding"
+};
+
+function QuickSurfaceEditorV59({
+  kind,id,feedback,close
+}:QuickPropsV59 & {
+  kind:QuickKindV59;
+  id:string;
+}){
+
+  const [mode,setMode]=useState<
+    "actions"|"materials"|"advanced"
+  >("actions");
+
+  const dismiss=()=>{
+    useArchitectStore.getState().clearSelection();
+  };
+
+  if(mode==="advanced"){
+    return <AdvancedExploreEditPanelV59
+      feedback={feedback}
+      close={close}
+    />;
+  }
+
+  const materials=kind==="wall"
+    ? WALL_FINISHES
+    : FLOOR_FINISHES.filter(
+        item=>item.id!=="pool-water"
+      );
+
+  function applyMaterial(material:string){
+
+    const state=useArchitectStore.getState();
+
+    if(kind==="wall"){
+      const count=state.applyWallMaterialV73O(
+        id,
+        state.selectedWallFaceV73O,
+        material as WallMaterialId,
+        "face"
+      );
+
+      if(count>0)dismiss();
+
+    }else if(kind==="floor"){
+      state.updateFloorMaterial(
+        material as FloorMaterialId
+      );
+      dismiss();
+    }
+  }
+
+  return <section
+    className="techuvo-quick-edit-v59"
+    data-mode={mode}
+    aria-label="Contextual editing"
+    onPointerDown={event=>event.stopPropagation()}
+    onClick={event=>event.stopPropagation()}
+  >
+
+    <header>
+      <strong>
+        {kind==="floor"?"Floor":
+         kind==="wall"?"Wall":
+         kind==="door"?"Door":"Window"}
+        {mode==="materials"?" materials":""}
+      </strong>
+
+      <button
+        type="button"
+        aria-label="Dismiss selection"
+        onClick={dismiss}
+      >×</button>
+
+    </header>
+
+    {mode==="actions" && <div
+      className="techuvo-quick-actions-v59"
+    >
+
+      {kind==="door" && <button
+        type="button"
+        onClick={()=>{
+          window.dispatchEvent(
+            new CustomEvent(
+              "techuvo:toggle-door-v57",
+              {detail:{id}}
+            )
+          );
+          dismiss();
+        }}
+      >Open / Close</button>}
+
+      {(kind==="wall" || kind==="floor") &&
+        <button
+          type="button"
+          onClick={()=>setMode("materials")}
+        >Materials</button>}
+
+      <button type="button"
+        onClick={()=>setMode("advanced")}>
+        {kind==="door" || kind==="window"
+          ?"Customize":"Advanced"}
+      </button>
+
+    </div>}
+
+    {mode==="materials" && <>
+
+      <div className="techuvo-swatches-v59">
+
+        {materials.map(item=>{
+
+          const asset=previewMapsV59[item.id];
+
+          return <button
+            type="button"
+            key={item.id}
+            onClick={()=>applyMaterial(item.id)}
+          >
+
+            {asset && <img
+              alt=""
+              loading="lazy"
+              src={
+                import.meta.env.BASE_URL+
+                "materials/scanned/"+
+                asset+"/color.jpg"
+              }
+            />}
+
+            <span>{item.name}</span>
+
+          </button>;
+        })}
+
+      </div>
+
+      <button type="button"
+        onClick={()=>setMode("advanced")}>
+        Browse all materials
+      </button>
+
+      <button type="button"
+        onClick={()=>setMode("actions")}>
+        Back
+      </button>
+
+    </>}
+
+    {feedback && mode==="actions" &&
+      <small role="status">{feedback}</small>}
+
+  </section>;
+}
+
+export function ExploreEditPanelV42(
+  props:QuickPropsV59
+){
+
+  const wall=useArchitectStore(
+    s=>s.selectedWallId
+  );
+
+  const floor=useArchitectStore(
+    s=>s.selectedSpaceId
+  );
+
+  const opening=useArchitectStore(
+    s=>s.plan.openings.find(
+      item=>item.id===s.selectedOpeningId
+    )
+  );
+
+  const stair=useArchitectStore(
+    s=>s.selectedStairId
+  );
+
+  const surface=useArchitectStore(
+    s=>s.selectedBuildingSurfaceV44
+  );
+
+  // Preserve specialized structural editing.
+  if(stair || surface){
+    return <AdvancedExploreEditPanelV59 {...props}/>;
+  }
+
+  if(opening && (
+    opening.type==="door" ||
+    opening.type==="window"
+  )){
+    return <QuickSurfaceEditorV59
+      key={opening.id}
+      kind={opening.type}
+      id={opening.id}
+      {...props}
+    />;
+  }
+
+  if(wall){
+    return <QuickSurfaceEditorV59
+      key={wall}
+      kind="wall"
+      id={wall}
+      {...props}
+    />;
+  }
+
+  if(floor){
+    return <QuickSurfaceEditorV59
+      key={floor}
+      kind="floor"
+      id={floor}
+      {...props}
+    />;
+  }
+
+  return <AdvancedExploreEditPanelV59 {...props}/>;
 }

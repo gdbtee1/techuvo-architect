@@ -4,6 +4,29 @@ import type { CSSProperties } from "react";
 import { useArchitectStore } from "../../store/useArchitectStore";
 import type { FloorPlan } from "../../types/architecture";
 
+import {
+  defaultSiteV74,
+  sitePlanWallsV74
+} from "../../engine/site/siteModelV74";
+
+export function withOutdoorDemoSceneV60(
+  plan:FloorPlan
+):FloorPlan {
+
+  const site=plan.siteV74??
+    defaultSiteV74(sitePlanWallsV74(plan));
+
+  return {
+    ...plan,
+    siteV74:{
+      ...site,
+      preset:!plan.siteV74 || site.preset==="studio"
+        ?"pasture"
+        :site.preset
+    }
+  };
+}
+
 type Entry = {
   id: string;
   name: string;
@@ -177,11 +200,13 @@ export default function TechuvoMasterCatalog({
         throw new Error("Template HTTP "+response.status);
       }
 
-      const next:unknown = await response.json();
+      const candidate:unknown = await response.json();
 
-      if(!isPlan(next)){
+      if(!isPlan(candidate)){
         throw new Error("Invalid architectural plan");
       }
+
+      const next=withOutdoorDemoSceneV60(candidate);
 
       const state = useArchitectStore.getState();
 
